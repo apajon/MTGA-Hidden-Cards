@@ -207,3 +207,32 @@ test('Long server cooldown aborts instead of retrying early',async()=>{
  const client=scryfall(async()=>new Response(null,{status:429,headers:{'Retry-After':'600'}}),assert.fail)
  await assert.rejects(client('test'),/429/)
 })
+
+test('Read wildcard costs from list and table markup, ignore unrelated lists',()=>{
+ const sample=String.raw`
+from wildcards import parse
+intro='<h2>Special Guests</h2><p>Craft with wildcards</p>'
+item='<li><auto-card>A</auto-card> - Uncommon</li>'
+table='<tr><td><auto-card>B</auto-card></td><td>Mythic&nbsp;Rare<sup>*</sup></td></tr>'
+assert list(parse(intro+item+table+'<hr>'+item))==[('A','uncommon'),('B','mythic')]
+assert not list(parse(item))
+`
+ require('node:child_process').execFileSync('python3',['-c',sample],{cwd:__dirname})
+})
+test('Compare only Arena printings with the same Oracle ID and flag promo-only evidence',()=>{
+ const sample=String.raw`
+from wildcards import index
+def card(oid, code, rarity, games=['arena'], promo=False):
+    return dict(oracle_id=oid,name='Synthetic',set=code,collector_number='1',rarity=rarity,games=games,promo=promo)
+rows=[card('a','spg','mythic'),card('a','old','rare'),card('a','other','common',['paper']),
+      card('b','promo','common',promo=True),card('c','spg','mythic')]
+def run(costs):
+    return index({'example':rows},set('abc'),costs)['cards']
+data=run({'Synthetic':[('uncommon','source')]})
+assert data['a']['cost']=='uncommon' and data['c']['source']=='wizards'
+assert data['b']['cost']=='common' and data['b']['promoOnly']
+assert run({})['a']['cost']=='rare' and run({})['c']['cost']=='mythic'
+assert run({'Synthetic':[('mythic','source')]})['a']['cost']=='rare'
+`
+ require('node:child_process').execFileSync('python3',['-c',sample],{cwd:__dirname})
+})

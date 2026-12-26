@@ -14486,7 +14486,2119 @@
       "trouble in pairs",
       "umezawas jitte",
       "waves of aggression"
-    ]
+    ],
+    "wildcards": {
+      "cards": {
+        "008cb342-79f5-4df6-a6b7-0e9e22ed693f": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fut/161/coalition-relic",
+          "printing": "FUT #161"
+        },
+        "00e35322-1a9a-41e3-9ce1-359c8eaa3bc7": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/aa1/24/talisman-of-progress",
+          "printing": "AA1 #24"
+        },
+        "01546b7d-a233-4176-8843-d732074dc5b6": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fdn/216/doubling-season",
+          "printing": "FDN #216"
+        },
+        "0177b410-b559-491f-b393-ac3ed774653c": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tdc/5/kotis-sibsig-champion",
+          "printing": "TDC #5"
+        },
+        "02090581-61aa-4348-ad57-451be8ee91c2": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/j21/782/ponder",
+          "printing": "J21 #782"
+        },
+        "021b91ea-18d8-4b50-97da-dd003380cd68": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m3c/2/omo-queen-of-vesuva",
+          "printing": "M3C #2"
+        },
+        "025939a0-424a-41bf-8fc9-2ef9ea5485f7": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ice/289/fire-covenant",
+          "printing": "ICE #289"
+        },
+        "026ef98e-4f0a-4a6d-b74f-d17ac8b10e37": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pza/5/cytoplast-manipulator",
+          "printing": "PZA #5"
+        },
+        "032b8a0d-491a-4a12-ab9f-689010054d5b": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/38/prismatic-vista",
+          "printing": "SPG #38"
+        },
+        "043370fd-9cfe-47ce-8019-e915cee1ae95": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/dgm/124/breaking-entering",
+          "printing": "DGM #124"
+        },
+        "068b3692-411b-44d4-a7e9-005262760cfc": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/69/sacrifice",
+          "printing": "SPG #69"
+        },
+        "06f42f49-32f0-413b-8437-b8efa4d647c2": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/iko/189/genesis-ultimatum",
+          "printing": "IKO #189"
+        },
+        "0836c8d1-c453-4a3a-a52a-eb66839b8542": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/6/tifa-martial-artist",
+          "printing": "FIC #6"
+        },
+        "08cb8a30-9cb4-4517-bee5-8848aa60d1a2": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/300/zuran-orb",
+          "printing": "MH2 #300"
+        },
+        "08d80efc-9542-4ba2-824c-c8615d8d07f2": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mkm/270/undercity-sewers",
+          "printing": "MKM #270"
+        },
+        "09cc8709-fe10-472a-b05c-e89f3523018d": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/160/austere-command",
+          "printing": "SPG #160"
+        },
+        "09dd85aa-47bc-4713-a9b9-8b52ff2285ed": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/250/misty-rainforest",
+          "printing": "MH2 #250"
+        },
+        "09ff28b1-b6c9-48e6-b12e-2f0e644f709f": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/dka/64/gravecrawler",
+          "printing": "DKA #64"
+        },
+        "0accfb04-bc8b-4cab-997a-2337ac42db8f": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/nem/17/parallax-wave",
+          "printing": "NEM #17"
+        },
+        "0bbcb563-09b3-499d-a9cc-3a6d7501dd81": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/akr/186/collected-company",
+          "printing": "AKR #186"
+        },
+        "0c23fefe-9891-4dd8-9bb1-eebdb3274e31": {
+          "cost": "rare",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/mtg-arena-announcements-november-4-2024",
+          "printing": "SPG #79"
+        },
+        "0c952586-e522-4982-bebd-96f1db73053d": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/102/tourach-dread-cantor",
+          "printing": "MH2 #102"
+        },
+        "0ce47c8b-1e1f-463f-94f0-35ca00be89e6": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ha7/10/inferno-titan",
+          "printing": "HA7 #10"
+        },
+        "0d6b89dc-23fb-48e9-a54b-cea2838ae7c8": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/46/grief",
+          "printing": "SPG #46"
+        },
+        "0d96b60b-a060-48ee-bb83-93f1c4a10669": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mbs/81/green-suns-zenith",
+          "printing": "MBS #81"
+        },
+        "0ee14128-3bec-4b65-8ee4-619337d4ed45": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/wwk/107/leatherback-baloth",
+          "printing": "WWK #107"
+        },
+        "0eecdfb3-3b05-4051-a660-060ff6df80ef": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/iko/185/emergent-ultimatum",
+          "printing": "IKO #185"
+        },
+        "0f264e5b-264e-4e97-9a8d-8ae1d6a286ce": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/eld/188/drown-in-the-loch",
+          "printing": "ELD #188"
+        },
+        "0f93d88c-9d2e-416d-a10b-99483360b1fb": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tdc/10/zurgo-stormrender",
+          "printing": "TDC #10"
+        },
+        "104ea189-14cd-420f-afdc-57b0f827ab8e": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/57/relentless-rats",
+          "printing": "SPG #57"
+        },
+        "10821e37-8a83-4d8e-a12f-249a10933a22": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/arb/75/qasali-pridemage",
+          "printing": "ARB #75"
+        },
+        "10991b1a-7dd3-4fbf-a4c8-200dc62fc605": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pza/13/waves-of-aggression",
+          "printing": "PZA #13"
+        },
+        "10d13ff6-c4d0-4753-8939-a8a90f0e92bb": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/159/eye-of-ugin",
+          "printing": "SPG #159"
+        },
+        "119d719d-e965-45b4-9bc9-ac03211b10c2": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/exo/129/survival-of-the-fittest",
+          "printing": "EXO #129"
+        },
+        "12a6cad9-eb42-43bd-9e68-aaf862cd83db": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/156/adrix-and-nev-twincasters",
+          "printing": "SPG #156"
+        },
+        "134dfb35-0c32-4143-aa63-7701f406b59e": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/106/unmarked-grave",
+          "printing": "MH2 #106"
+        },
+        "152b91c9-cc07-4ca8-944f-9bc2242a2283": {
+          "cost": "rare",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-february-10-2025",
+          "printing": "SPG #86"
+        },
+        "155422a0-a0cd-4399-8ed9-fa68ac2c80a6": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ajmp/137/doomed-necromancer",
+          "printing": "AJMP #137"
+        },
+        "158db438-52ba-4c30-b7bf-d1c4f76da917": {
+          "cost": "uncommon",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/mtg-arena-announcements-november-4-2024",
+          "printing": "SPG #75"
+        },
+        "161b6d06-e6a7-488e-9f9c-d266c1402a3a": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/35/mystic-snake",
+          "printing": "SPG #35"
+        },
+        "16c39265-72d9-4c86-a961-8dd38ff9adcd": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh3/54/consign-to-memory",
+          "printing": "MH3 #54"
+        },
+        "17dbbca3-ac1c-4d4e-9618-3e66ac3ccd24": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ana/38/urzas-bauble",
+          "printing": "ANA #38"
+        },
+        "1869eb1e-7786-4fea-8a92-2bd839de47df": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/161/flesh-duplicate",
+          "printing": "SPG #161"
+        },
+        "195107ad-879d-4b02-a44a-a3ba70fedf88": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/37/desert",
+          "printing": "SPG #37"
+        },
+        "1990012e-2a92-4e76-917a-f90fb7a4ed66": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/moc/446/katilda-and-lier",
+          "printing": "MOC #446",
+          "promoOnly": true
+        },
+        "1ae88ba6-4973-45d1-a251-4d924ab4bc73": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/dka/4/burden-of-guilt",
+          "printing": "DKA #4"
+        },
+        "1b162dd3-3be6-406d-bf86-f7cc9eff098d": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tdc/3/eshki-temurs-roar",
+          "printing": "TDC #3"
+        },
+        "1cea6439-7ae5-4887-8c33-7da9fb36e2d4": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/49/lose-focus",
+          "printing": "MH2 #49"
+        },
+        "1d9aeaaa-66f6-41cb-9bac-162d6fd8662c": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/aa1/23/talisman-of-indulgence",
+          "printing": "AA1 #23"
+        },
+        "1da10d5c-36a8-473f-a5d4-782ad61d8057": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/aa3/23/umezawas-jitte",
+          "printing": "AA3 #23"
+        },
+        "1f3c3365-7dc8-47e1-b304-2a09aa229292": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/eoc/4/szarel-genesis-shepherd",
+          "printing": "EOC #4"
+        },
+        "1f91297a-ec2b-4ea8-9198-aa1daac20ff8": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/klr/251/metallic-mimic",
+          "printing": "KLR #251"
+        },
+        "20aecb7b-7e37-4efe-ac27-f9f9042203f4": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fem/56c/goblin-grenade",
+          "printing": "FEM #56c"
+        },
+        "20f602b3-814f-406c-b7eb-2d1fc98f8cf1": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/drc/3/saheeli-radiant-creator",
+          "printing": "DRC #3"
+        },
+        "2111588d-9af5-4a33-989e-b074d83f0463": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/158a/library-of-alexandria",
+          "printing": "SPG #158a"
+        },
+        "23467047-6dba-4498-b783-1ebc4f74b8c2": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/uma/236/ancient-tomb",
+          "printing": "UMA #236"
+        },
+        "23d3e5fe-3f82-44cf-91a1-6646a12a0255": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ana/39/echo-of-eons",
+          "printing": "ANA #39"
+        },
+        "240e85d3-e495-4877-8609-4b4056c402f7": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh3/278/victimize",
+          "printing": "MH3 #278"
+        },
+        "245469ff-72b6-4846-8a82-a1d29f4d09bb": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lrw/267/aunties-hovel",
+          "printing": "LRW #267"
+        },
+        "25d40d28-1b46-4055-959a-45719040ed30": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/4/terra-herald-of-hope",
+          "printing": "FIC #4"
+        },
+        "27e0948b-9916-473b-8d8c-a51bdfbc7457": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/thb/161/underworld-breach",
+          "printing": "THB #161"
+        },
+        "2837be10-23ad-49d2-943e-b1e00edbbbd9": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ltc/7/sam-loyal-attendant",
+          "printing": "LTC #7"
+        },
+        "283bfc53-afd3-4d21-b7d5-5baba4232422": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m3c/1/disa-the-restless",
+          "printing": "M3C #1"
+        },
+        "29356966-652d-4456-84c8-7aeab5fc8d05": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/blc/356/flubs-the-fool",
+          "printing": "BLC #356",
+          "promoOnly": true
+        },
+        "29cf1dc2-3a6a-4a8b-8d61-4b6f0e74f271": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/82/estinien-varlineau",
+          "printing": "FIC #82"
+        },
+        "2ac2d483-2d2a-4912-8db4-04a5a2080831": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/dmc/27/greensleeves-maro-sorcerer",
+          "printing": "DMC #27"
+        },
+        "2ae71e86-4400-4a30-9077-4d57a43e7395": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m20/217/risen-reef",
+          "printing": "M20 #217"
+        },
+        "2b166d97-c2c1-4642-b151-9bb1ad32e362": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/25/crashing-footfalls",
+          "printing": "SPG #25"
+        },
+        "2b3f791a-d672-46fb-a03a-96e19f2c3121": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tdc/4/felothar-the-steadfast",
+          "printing": "TDC #4"
+        },
+        "2b62a716-7831-4c76-8f2d-b99b04e33350": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lcc/2/clavile%C3%B1o-first-of-the-blessed",
+          "printing": "LCC #2"
+        },
+        "2bade11e-04e0-42a2-8861-9257c99a7c08": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ltc/8/saruman-the-white-hand",
+          "printing": "LTC #8"
+        },
+        "2c0fc559-857f-4239-97fa-379ced3dfc1f": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lcc/8/xolatoyac-the-smiling-flood",
+          "printing": "LCC #8"
+        },
+        "2cb98ca9-d7bb-416b-a17e-ee5f8e4d78f2": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/soa/7/prismatic-ending",
+          "printing": "SOA #7"
+        },
+        "2ccdc60a-49a9-44b9-a7af-0ebf18b26785": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ha7/20/sword-of-fire-and-ice",
+          "printing": "HA7 #20"
+        },
+        "2df3187b-4b91-4de9-9b26-d48a30700cec": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/167/splinter-twin",
+          "printing": "SPG #167"
+        },
+        "2f4abc5e-5aad-455e-b1ec-137d7ac4a10c": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/168/root-maze",
+          "printing": "SPG #168"
+        },
+        "2f70f1bb-29fa-4abb-afc2-653acd0a08b9": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/shm/135/woodfall-primus",
+          "printing": "SHM #135"
+        },
+        "30cd69a8-7893-4075-94ca-04450ff821d3": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/eve/14/spirit-of-the-hearth",
+          "printing": "EVE #14"
+        },
+        "31cb87bf-1020-4fd5-95f7-8ecb197d823b": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/drc/2/pia-nalaar-chief-mechanic",
+          "printing": "DRC #2"
+        },
+        "322f44f0-e6da-4ee0-b474-e7d5e9a461c5": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/278/morbid-opportunist",
+          "printing": "FIC #278"
+        },
+        "324824cb-f938-401c-b9b5-d8908b431ef0": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/gvl/53/snuff-out",
+          "printing": "GVL #53"
+        },
+        "3268251a-8292-44f9-9267-c961b182f739": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/7/yshtola-nights-blessed",
+          "printing": "FIC #7"
+        },
+        "358789f9-7d87-411d-919e-d597da665cbd": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/wwk/20/stoneforge-mystic",
+          "printing": "WWK #20"
+        },
+        "367d4cf2-270f-4236-af10-7d5e8ea8c9fe": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/96/persist",
+          "printing": "MH2 #96"
+        },
+        "368b4052-174e-4458-a6e6-eaf8093aa0fe": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/jmp/324/goblin-chieftain",
+          "printing": "JMP #324"
+        },
+        "36937483-30cb-449a-8028-75017a124922": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/chk/273/boseiju-who-shelters-all",
+          "printing": "CHK #273"
+        },
+        "36cd2364-d113-47d1-b2c4-b088d9eb88dd": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tle/155/brainstorm",
+          "printing": "TLE #155"
+        },
+        "37688720-03de-4eca-a82d-a0afe8d58adc": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/blc/86/baleful-strix",
+          "printing": "BLC #86"
+        },
+        "377179d5-ac83-4d34-b5b1-f3d8caa60f79": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/45/subtlety",
+          "printing": "SPG #45"
+        },
+        "377d31b5-0a48-4d5b-91bd-b5a62d4f7899": {
+          "cost": "uncommon",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/mtg-arena-announcements-november-4-2024",
+          "printing": "SPG #74"
+        },
+        "3984e5f6-8643-4104-aa9c-18d474e07801": {
+          "cost": "rare",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-february-10-2025",
+          "printing": "SPG #87"
+        },
+        "39b67a4d-6a87-41f0-a86f-b66671ccc20d": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ecc/4/the-reaper-king-no-more",
+          "printing": "ECC #4"
+        },
+        "3b008c71-e2a0-4f56-83d3-655c5dd58e0e": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pana/105/hanna-ships-navigator",
+          "printing": "PANA #105",
+          "promoOnly": true
+        },
+        "3b0694ff-aa92-4a2e-a366-69fdf5a57c4b": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pa1/5/kazuuls-toll-collector",
+          "printing": "PA1 #5"
+        },
+        "3b1c6c1e-e298-4f45-8ab7-e0bb5358e11f": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/dmc/47/torsten-founder-of-benalia",
+          "printing": "DMC #47"
+        },
+        "3c1fe86a-3696-4634-bc26-cd45846529ec": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ogw/170/crumbling-vestige",
+          "printing": "OGW #170"
+        },
+        "3c939ea6-68b7-4965-b1d3-af1d3dc79778": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/nph/33/deceiver-exarch",
+          "printing": "NPH #33"
+        },
+        "3d63ad3a-4e9f-4968-a576-4be063f4ecbf": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/aer/53/battle-at-the-bridge",
+          "printing": "AER #53"
+        },
+        "3dc43ffe-f6b0-4cdc-86b3-01c0f41df0ae": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/drc/4/temmet-naktamuns-will",
+          "printing": "DRC #4"
+        },
+        "40ed32a6-ad56-48c7-aecf-b4238c34c212": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tdc/7/shiko-and-narset-unified",
+          "printing": "TDC #7"
+        },
+        "416f49e2-feb1-43e7-befc-b0e02181b202": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/121/robe-of-stars",
+          "printing": "SPG #121"
+        },
+        "422e1869-134f-463d-9fa1-86b66a998b3e": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/20/fabricate",
+          "printing": "SPG #20"
+        },
+        "43144f06-079b-4515-a03a-01ea3e90d586": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ana/6b/encroaching-wastes",
+          "printing": "ANA #6b"
+        },
+        "43b8456a-3333-4936-a09c-324327619c36": {
+          "cost": "mythic",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/mtg-arena-announcements-november-4-2024",
+          "printing": "SPG #83"
+        },
+        "44cf5ef4-2b0f-4d9d-bf87-8835424721d0": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ori/176/evolutionary-leap",
+          "printing": "ORI #176"
+        },
+        "4500131b-7417-4f30-a1b0-97d51b2e6458": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mrd/99/mass-hysteria",
+          "printing": "MRD #99"
+        },
+        "454a8902-8120-4373-96ee-bbf352b04e8d": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tdc/119/hero-of-bladehold",
+          "printing": "TDC #119"
+        },
+        "464c0150-3dbc-403b-9ada-fef25ab1f29d": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/scg/29/brain-freeze",
+          "printing": "SCG #29"
+        },
+        "477374dc-042c-48f7-9ebe-99c15d8ae04f": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/one/118/all-will-be-one",
+          "printing": "ONE #118"
+        },
+        "499a4715-6776-461b-bee4-22ed172d455e": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ana/42/winds-of-abandon",
+          "printing": "ANA #42"
+        },
+        "4bc79fb3-81bb-42ed-9bbb-93f8cede3094": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/clu/26/carnage-interpreter",
+          "printing": "CLU #26"
+        },
+        "4c0a0448-b9d6-43a0-8549-64066dac63f0": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/aa1/20/talisman-of-dominance",
+          "printing": "AA1 #20"
+        },
+        "4c9bcba6-87b5-4fb3-97ee-6fe5b739337d": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mid/388/consider",
+          "printing": "MID #388"
+        },
+        "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728": {
+          "cost": "mythic",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/mtg-arena-announcements-november-4-2024",
+          "printing": "SPG #77"
+        },
+        "4d74d12b-1ffb-482f-8bac-635a8d4d32e9": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ori/151/goblin-piledriver",
+          "printing": "ORI #151"
+        },
+        "4dc5726e-2f7e-4c2b-9616-c3301d212f78": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lrw/263/thousand-year-elixir",
+          "printing": "LRW #263"
+        },
+        "4df179b4-7c6b-4e63-9d7d-62f4df377989": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lcc/1/admiral-brass-unsinkable",
+          "printing": "LCC #1"
+        },
+        "4e5e0b22-ee5a-4c19-be95-2f9bd50641bc": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/otc/2/olivia-opulent-outlaw",
+          "printing": "OTC #2"
+        },
+        "50b14338-9318-4327-a1dd-c0ef38903cc4": {
+          "cost": "mythic",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-february-10-2025",
+          "printing": "SPG #93"
+        },
+        "50de88d4-0beb-45e5-9664-d4f0e280e652": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/blc/80/ant-queen",
+          "printing": "BLC #80"
+        },
+        "51b55057-8b14-4277-894b-4813b4f7eb39": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ala/202/tidehollow-sculler",
+          "printing": "ALA #202"
+        },
+        "51c511c0-783a-456d-a7e2-959f6e8ddfc8": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m3c/7/coram-the-undertaker",
+          "printing": "M3C #7"
+        },
+        "527e4eec-0983-46a9-a4f7-451080200aea": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ajmp/57/carnifex-demon",
+          "printing": "AJMP #57"
+        },
+        "554df866-3dbb-4811-8573-6033481591aa": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/eoc/2/inspirit-flagship-vessel",
+          "printing": "EOC #2"
+        },
+        "55bc7f55-f73b-40b5-8912-9bf76c129ccc": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m3c/5/azlask-the-swelling-scourge",
+          "printing": "M3C #5"
+        },
+        "56148ae7-a9df-4771-8d53-d9ffb815c884": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/271/sublime-epiphany",
+          "printing": "FIC #271"
+        },
+        "56508ae7-6013-4149-8935-96b8d5091baa": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lrw/102/boggart-harbinger",
+          "printing": "LRW #102"
+        },
+        "5674f6ae-ed5d-441e-a534-b5dd415165fd": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/iko/184/eerie-ultimatum",
+          "printing": "IKO #184"
+        },
+        "57c9ff89-dd30-467b-bb3e-499eeea8cb94": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mor/12/idyllic-tutor",
+          "printing": "MOR #12"
+        },
+        "58ee8c10-7be8-4889-944d-13cae0a4166d": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ltc/2/frodo-adventurous-hobbit",
+          "printing": "LTC #2"
+        },
+        "59154c04-6bc5-4b95-af1f-6de5fed05649": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ltc/493/legolass-quick-reflexes",
+          "printing": "LTC #493"
+        },
+        "5a343a5f-3f9b-43c3-8532-8391de7a5443": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/blc/9/jacked-rabbit",
+          "printing": "BLC #9"
+        },
+        "5a6f4181-f5ad-4ecf-9566-e52870af14d0": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/moc/447/slimefoot-and-squee",
+          "printing": "MOC #447",
+          "promoOnly": true
+        },
+        "5c80d39e-f3af-4d24-bca0-19f0bd0f5082": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lrw/175/heat-shimmer",
+          "printing": "LRW #175"
+        },
+        "5d520476-740a-4005-801e-472b24fa6497": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/blc/77/ink-eyes-servant-of-oni",
+          "printing": "BLC #77"
+        },
+        "5d96170f-14dd-496e-a485-bd3b9eedfe02": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/70/maddening-hex",
+          "printing": "SPG #70"
+        },
+        "5e62b51d-faec-4aa0-9504-cf2c282d08ea": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/c16/218/rakdos-charm",
+          "printing": "C16 #218"
+        },
+        "5f808e3b-6b69-4b46-8a92-36d960527acc": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/hou/123/nissas-defeat",
+          "printing": "HOU #123"
+        },
+        "6284ef01-d17d-4584-aecb-1b841ae638e5": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/eld/10/deafening-silence",
+          "printing": "ELD #10"
+        },
+        "62e7e7b1-9887-4d15-b0e5-a8ddc711bd88": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pza/14/arcbound-ravager",
+          "printing": "PZA #14"
+        },
+        "634475d9-a1d7-4146-9a37-645d3d162af1": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/81/emet-selch-of-the-third-seat",
+          "printing": "FIC #81"
+        },
+        "63c1ac21-e3d8-40c2-8c09-3f31c52992ef": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/apc/126/vindicate",
+          "printing": "APC #126"
+        },
+        "64bf8929-f5f2-4d50-8667-13b1d007bcfc": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mrd/104/seething-song",
+          "printing": "MRD #104"
+        },
+        "653e4b68-3184-4352-ac91-127f7e6d7c12": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/33/port-razer",
+          "printing": "SPG #33"
+        },
+        "653f0452-5802-4639-86c2-1500c3964fcb": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/2/cloud-ex-soldier",
+          "printing": "FIC #2"
+        },
+        "67a9357c-4713-4e01-a60d-532bf0dd80b6": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/stx/253/codie-vociferous-codex",
+          "printing": "STX #253"
+        },
+        "67b2cd0c-ecc8-4129-b1ac-820c9924190c": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/rav/277/duskmantle-house-of-shadow",
+          "printing": "RAV #277"
+        },
+        "67d60b24-d429-4ded-90d9-06e49f28c396": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/260/verdant-catacombs",
+          "printing": "MH2 #260"
+        },
+        "67f0cef6-8ef4-4c39-b306-2b580036894e": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m3c/8/jyoti-moag-ancient",
+          "printing": "M3C #8"
+        },
+        "6800d01c-345d-4932-a2a4-8df0fb1902f2": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/125/magus-of-the-moon",
+          "printing": "SPG #125"
+        },
+        "69266cb7-50eb-43d2-96d6-fc3c85be49f7": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/154/magus-of-the-library",
+          "printing": "SPG #154"
+        },
+        "69bc2afd-9f53-47f2-b9c8-f12732784e10": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh1/168/hexdrinker",
+          "printing": "MH1 #168"
+        },
+        "69c674c7-48a5-49c8-b0be-3f2b5c6a548c": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ltc/4/sauron-lord-of-the-rings",
+          "printing": "LTC #4"
+        },
+        "6a1e0dfd-2dd1-4372-966e-e28b48ae0115": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/clb/85/mystery-key",
+          "printing": "CLB #85"
+        },
+        "6a9031b6-3f4d-4a36-90e1-ac77b8518cee": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ori/155/magmatic-insight",
+          "printing": "ORI #155"
+        },
+        "6b6ac99a-7548-4cad-9fe5-ea611618ab9e": {
+          "cost": "mythic",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/mtg-arena-announcements-november-4-2024",
+          "printing": "SPG #82"
+        },
+        "6c1d22d4-f28e-4041-a9b6-1575e8929b61": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m19/306/nexus-of-fate",
+          "printing": "M19 #306"
+        },
+        "6df1c314-b97b-4bbc-8b7e-a07785347a49": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/voc/14/occult-epiphany",
+          "printing": "VOC #14"
+        },
+        "6ec24c24-7e87-4c12-b94e-3cd5b184beb5": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/apc/117/putrid-warrior",
+          "printing": "APC #117"
+        },
+        "6f98c1eb-0f52-4d21-a266-e8d52f98c1b3": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/som/98/molten-psyche",
+          "printing": "SOM #98"
+        },
+        "70486bee-6ee7-41ea-b834-8caf4699302b": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/nem/30/daze",
+          "printing": "NEM #30"
+        },
+        "70dd5013-f18f-4501-882f-70590c424e20": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/30/tataru-taru",
+          "printing": "FIC #30"
+        },
+        "71a60247-17e5-44bd-9fed-f7d550b09ef3": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/jou/56/triton-shorestalker",
+          "printing": "JOU #56"
+        },
+        "72aef1d8-11df-4bc2-af83-907b05df73a8": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ktk/73y/grim-haruspex",
+          "printing": "KTK #73y"
+        },
+        "72cb5dcd-9b24-435c-921a-3766108374c4": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/bfz/242/sanctum-of-ugin",
+          "printing": "BFZ #242"
+        },
+        "72e8d67a-41e6-4074-bcbd-b54ead995237": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/5dn/143/pentad-prism",
+          "printing": "5DN #143"
+        },
+        "74d3277a-38e5-4732-afed-084a56148f20": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ima/65/mana-drain",
+          "printing": "IMA #65"
+        },
+        "762d864b-69bc-43ac-af2f-e18186010169": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/128/sliver-overlord",
+          "printing": "SPG #128"
+        },
+        "76ca315a-4979-4fda-8d3f-b7f4e5d3a622": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/iko/191/inspired-ultimatum",
+          "printing": "IKO #191"
+        },
+        "7714af0e-41d9-4609-967f-27233b46055f": {
+          "cost": "rare",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-february-10-2025",
+          "printing": "SPG #88"
+        },
+        "77a9e7cf-76e9-4323-8504-a5b831de00be": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ecc/1/ashling-the-limitless",
+          "printing": "ECC #1"
+        },
+        "78826359-fe63-44ad-adc4-a17ffcd710e4": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/p02/135/natures-lore",
+          "printing": "P02 #135"
+        },
+        "78f9c223-9982-4282-a496-a6f892f0a5bf": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ana/41/mind-twist",
+          "printing": "ANA #41"
+        },
+        "7923ef4a-b1be-4f6a-b17b-4eab101390de": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/otc/1/gonti-canny-acquisitor",
+          "printing": "OTC #1"
+        },
+        "79ba18fd-f184-43c1-86df-56ee18ce806c": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fdn/267/secluded-courtyard",
+          "printing": "FDN #267"
+        },
+        "7a884166-de5a-43ba-8855-4999f39f2059": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/eoc/3/kilo-apogee-mind",
+          "printing": "EOC #3"
+        },
+        "7c520355-1ab8-4d6d-9a29-0f63d6b60024": {
+          "cost": "mythic",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-february-10-2025",
+          "printing": "SPG #84"
+        },
+        "7cafc972-a6f5-4cac-a3d3-8a3ae36ffb1e": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/270/upheaval",
+          "printing": "MH2 #270"
+        },
+        "7e52e91b-70e6-4f26-a5d4-b8e33d1debbf": {
+          "cost": "rare",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-february-10-2025",
+          "printing": "SPG #91"
+        },
+        "7f77a84e-5a4b-4834-aefa-3cecc175ae8e": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/blc/75/jace-the-mind-sculptor",
+          "printing": "BLC #75"
+        },
+        "81abb451-5ee0-4f90-bacc-a8ff69726a27": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/moc/30/death-greeters-champion",
+          "printing": "MOC #30"
+        },
+        "81ba75af-eddc-4344-befb-419ebfb855a3": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/41/rikku-resourceful-guardian",
+          "printing": "FIC #41"
+        },
+        "8305d576-21d8-4ce7-8eda-a7cd9793aca5": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/261/archmage-emeritus",
+          "printing": "FIC #261"
+        },
+        "83df0f44-86ca-4adb-9f3a-da1ba6dd7a6d": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/135/mine-collapse",
+          "printing": "MH2 #135"
+        },
+        "83f776d9-f3b6-40c2-8008-1ace4d110825": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/79/barret-avalanche-leader",
+          "printing": "FIC #79"
+        },
+        "854bdd4a-d549-41d5-af43-0e2154ed017e": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/moc/445/goro-goro-and-satoru",
+          "printing": "MOC #445",
+          "promoOnly": true
+        },
+        "8586169f-cb8c-4424-ba64-a7c1cc00680e": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/dgm/34/possibility-storm",
+          "printing": "DGM #34"
+        },
+        "878b6808-48af-4047-ac35-bfc58bf92e7d": {
+          "cost": "common",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/mtg-arena-announcements-november-4-2024",
+          "printing": "SPG #78"
+        },
+        "88b50194-bc39-47a6-968b-983553d89cf9": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/akh/85/cursed-minotaur",
+          "printing": "AKH #85"
+        },
+        "88cf4c1a-5863-45fc-b76d-7ad33b175b2b": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/126/burgeoning",
+          "printing": "SPG #126"
+        },
+        "89c83a6d-f6c8-4984-a888-0db62dfb93b1": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/2xm/208/manamorphose",
+          "printing": "2XM #208"
+        },
+        "8b27326f-e7b8-4a4d-b589-df459246d19a": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/thb/236/shadowspear",
+          "printing": "THB #236"
+        },
+        "8d6f82d9-5c5b-4c41-8857-c0936f2d894c": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/eoc/1/hearthhull-the-worldseed",
+          "printing": "EOC #1"
+        },
+        "8e720216-a980-4a34-8aef-62ac3ef15a6e": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mbs/10/leonin-relic-warder",
+          "printing": "MBS #10"
+        },
+        "8eb7c0a5-6190-40de-b473-2d1daa3bbe28": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/jmp/313/dualcaster-mage",
+          "printing": "JMP #313"
+        },
+        "8f2c8498-5b10-4ec7-8678-598c90987556": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m13/88/disciple-of-bolas",
+          "printing": "M13 #88"
+        },
+        "90b98aa7-c8d0-4853-887c-164f8160c3f3": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ons/89/ixidor-reality-sculptor",
+          "printing": "ONS #89"
+        },
+        "92eed395-62ca-4293-882b-8565c40daab5": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/155/sylvan-library",
+          "printing": "SPG #155"
+        },
+        "932708ae-9d5c-4561-aa8b-0d2222d37fdc": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/124/darkness",
+          "printing": "SPG #124"
+        },
+        "935e0cac-51ee-4cb7-a209-f085e0f099ed": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/59/sylvan-tutor",
+          "printing": "SPG #59"
+        },
+        "956381ba-6d37-4a8a-846c-bad79222dbee": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/dmr/50/force-of-will",
+          "printing": "DMR #50"
+        },
+        "967e8b3f-8266-4d9a-a38b-d0e10184e1e4": {
+          "cost": "mythic",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/mtg-arena-announcements-november-4-2024",
+          "printing": "SPG #81"
+        },
+        "969fa9b9-161f-461e-8878-9ebcff5a2669": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/38/lulu-stern-guardian",
+          "printing": "FIC #38"
+        },
+        "97cabeda-9fe3-490d-99b4-4c8d87c17157": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/73/noxious-revival",
+          "printing": "SPG #73"
+        },
+        "98492d7d-3b9e-4ae1-ac45-1b508d6d2670": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/c18/54/coveted-jewel",
+          "printing": "C18 #54"
+        },
+        "990b5e12-6e04-4832-9d64-87278f12cbda": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tdc/1/betor-ancestors-voice",
+          "printing": "TDC #1"
+        },
+        "992d9a72-d34d-47d7-96fb-37f0efb515ef": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/vma/122/hymn-to-tourach",
+          "printing": "VMA #122"
+        },
+        "99c2d3ef-e5b4-48cd-b3f5-de9b02c7c36a": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tdc/9/ureni-of-the-unwritten",
+          "printing": "TDC #9"
+        },
+        "9aace0d3-89e6-4254-b96f-ee3a878f2f91": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pza/15/conquerors-flail",
+          "printing": "PZA #15"
+        },
+        "9ab36915-b600-4970-961a-403f5da0dba1": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lrw/95/wanderwine-prophets",
+          "printing": "LRW #95"
+        },
+        "9b6d3dcf-aa5a-4516-bd48-a0723e86bfd1": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mor/143/door-of-destinies",
+          "printing": "MOR #143"
+        },
+        "9cc69ea5-42a2-4306-ac6d-cff5adb20bcb": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pza/6/ashcoat-of-the-shadow-swarm",
+          "printing": "PZA #6"
+        },
+        "9d4b1e44-3c66-4b1b-8a1d-308aa4f841f8": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/vma/247/dack-fayden",
+          "printing": "VMA #247"
+        },
+        "9dd7f27a-e862-47d7-9158-034cf4d353b8": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/vma/159/fireblast",
+          "printing": "VMA #159"
+        },
+        "9ddc5a06-b4e1-459a-9e39-7cd1aa994fe1": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/eve/68/helix-pinnacle",
+          "printing": "EVE #68"
+        },
+        "9f6828e3-39d9-45d9-9bf1-0e3737a0321e": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m3c/4/ulalek-fused-atrocity",
+          "printing": "M3C #4"
+        },
+        "a09da13e-f8a3-410e-941a-9912d2cfe7de": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/g18/GP2/angler-turtle",
+          "printing": "G18 #GP2",
+          "promoOnly": true
+        },
+        "a10b3e35-8cc4-450e-9e30-0fce8df0fea4": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh3/102/necrodominance",
+          "printing": "MH3 #102"
+        },
+        "a34b7416-cfe3-4a1e-a8c1-a3056b747519": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/chk/175/kiki-jiki-mirror-breaker",
+          "printing": "CHK #175"
+        },
+        "a3e51a35-09df-4189-b131-08a21e6a557d": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fca/29/cryptic-command",
+          "printing": "FCA #29"
+        },
+        "a46f9136-b904-403e-b263-e99c9a2fe2ec": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ecc/16/ferrafor-young-yew",
+          "printing": "ECC #16"
+        },
+        "a498bc70-36e7-4454-bc44-906893df38b8": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/shm/192/murderous-redcap",
+          "printing": "SHM #192"
+        },
+        "a54f0869-94c8-42af-9080-166efb9486a4": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tle/312/gamble",
+          "printing": "TLE #312"
+        },
+        "a5ae93e9-0385-47fd-9d8f-306e9a6b7fe6": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/35/timeless-dragon",
+          "printing": "MH2 #35"
+        },
+        "a5e54d2b-aad8-4ddd-af4b-13668913762b": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/blc/88/the-gitrog-monster",
+          "printing": "BLC #88"
+        },
+        "a69265b2-0e37-4d86-866e-e4a923233b4d": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/66/expropriate",
+          "printing": "SPG #66"
+        },
+        "a6f38908-aa4f-4f99-a28e-85d11dab52e4": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/329/ruinous-ultimatum",
+          "printing": "FIC #329"
+        },
+        "a800bec4-bacc-43f9-a773-dd795959935b": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/87/locke-treasure-hunter",
+          "printing": "FIC #87"
+        },
+        "a8e707ec-ce77-4bc5-8c76-5ea3e81e8c7f": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/khm/197/toski-bearer-of-secrets",
+          "printing": "KHM #197"
+        },
+        "a91a3266-cadd-47a0-9b20-160307f14c07": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/j25/285/archaeomancer",
+          "printing": "J25 #285"
+        },
+        "a927fd33-f183-48d9-b582-55d379d70e13": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/61/frogmite",
+          "printing": "SPG #61"
+        },
+        "aa959340-c869-4caa-92c7-572bd8d23eef": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m20/247/field-of-the-dead",
+          "printing": "M20 #247"
+        },
+        "ac641490-ca14-48d7-8cc4-b69ce984befa": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m11/70/preordain",
+          "printing": "M11 #70"
+        },
+        "acdcbb49-9d71-4c36-8ccb-650fb11c3a58": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/65/yuffie-materia-hunter",
+          "printing": "FIC #65"
+        },
+        "ace8e88e-ca6a-4bdf-8c6d-1b914fc00259": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/c21/19/monologue-tax",
+          "printing": "C21 #19"
+        },
+        "acfa77fd-3610-4f12-9c3c-bd860ce91700": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/rna/201/rhythm-of-the-wild",
+          "printing": "RNA #201"
+        },
+        "aea8345a-191d-4c62-8d15-a716a9934b66": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/1/celes-rune-knight",
+          "printing": "FIC #1"
+        },
+        "afa49a09-146f-4439-850e-dd1938c93cef": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/blc/87/derevi-empyrial-tactician",
+          "printing": "BLC #87"
+        },
+        "b1544f21-7e98-461b-aed5-e748b0168c52": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/256/swords-to-plowshares",
+          "printing": "FIC #256"
+        },
+        "b215196a-3716-451f-bdbd-d16c05ace5b4": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pls/60/flametongue-kavu",
+          "printing": "PLS #60"
+        },
+        "b23cba46-6ed2-442d-bc39-7c4933f6b083": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/j21/529/unholy-heat",
+          "printing": "J21 #529"
+        },
+        "b3aa5889-0d98-4a8c-a8b1-ada1e9b169e1": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/rix/115/silverclad-ferocidons",
+          "printing": "RIX #115"
+        },
+        "b582b696-17fa-4eea-8124-293f9bd3a208": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lrw/123/mad-auntie",
+          "printing": "LRW #123"
+        },
+        "b5e60a85-2f31-47ec-a95b-2e69b2d2c00e": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/dtk/151/roast",
+          "printing": "DTK #151"
+        },
+        "b693c3de-2eaf-4850-b405-e79d00adefda": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/aa1/21/talisman-of-hierarchy",
+          "printing": "AA1 #21"
+        },
+        "b7505737-1fc8-4ee8-8b1d-5dde73b6a76d": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/gtc/147/borborygmos-enraged",
+          "printing": "GTC #147"
+        },
+        "b828ba28-e98d-498b-9ab4-d4aa7143e407": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lcc/4/pantlaza-sun-favored",
+          "printing": "LCC #4"
+        },
+        "b83a3ba0-249e-4c39-bbf0-cb005413f7d2": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mar/60/show-and-tell",
+          "printing": "MAR #60"
+        },
+        "b8a0b967-3b5b-46f5-830b-5c8f1037784a": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/otc/4/yuma-proud-protector",
+          "printing": "OTC #4"
+        },
+        "b9f4f96b-6e54-4fe6-8df7-623e0fc72409": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/2x2/17/mentor-of-the-meek",
+          "printing": "2X2 #17"
+        },
+        "ba72d4a9-6f36-4796-bd71-2342fa9b4a30": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/8/yuna-grand-summoner",
+          "printing": "FIC #8"
+        },
+        "ba995901-bb32-45ed-8af8-f98784b5a9b0": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/sok/84/one-with-nothing",
+          "printing": "SOK #84"
+        },
+        "baf93873-35e6-4bf2-bdcc-78a5206422fb": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/shm/257/painters-servant",
+          "printing": "SHM #257"
+        },
+        "bb5c1817-ac22-4779-9005-251bc354f181": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/shm/275/mistveil-plains",
+          "printing": "SHM #275"
+        },
+        "bb7cebb7-a979-4879-b834-deab13f2a22c": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/onc/6/glimmer-lens",
+          "printing": "ONC #6"
+        },
+        "bc891258-2f22-4248-9972-4f41905744c6": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/uma/138/magmaw",
+          "printing": "UMA #138"
+        },
+        "bde94af8-faea-41ff-8eed-ba642eac9968": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m12/72/phantasmal-image",
+          "printing": "M12 #72"
+        },
+        "c151e8b7-4b28-4f03-8a81-9bf623f893d7": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m12/109/sorin-markov",
+          "printing": "M12 #109"
+        },
+        "c1cbbda0-e02b-4b9c-8669-ea87ca629520": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/39/dress-down",
+          "printing": "MH2 #39"
+        },
+        "c207aaee-0b67-4520-ad02-2c289228be2a": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/chk/193/through-the-breach",
+          "printing": "CHK #193"
+        },
+        "c22cc70a-9533-4bfc-b3ce-b2d43a73f0c1": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pana/104/bladewing-the-risen",
+          "printing": "PANA #104",
+          "promoOnly": true
+        },
+        "c235015e-a7a9-4f8d-bf4a-cf68b3847f83": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mor/136/scapeshift",
+          "printing": "MOR #136"
+        },
+        "c53ba31a-ba27-4e17-9a92-311acb1cab29": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/som/180/myr-battlesphere",
+          "printing": "SOM #180"
+        },
+        "c5acf2a5-40f4-433d-a74d-1cb56c521464": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/244/arid-mesa",
+          "printing": "MH2 #244"
+        },
+        "c61fe162-2202-4e56-9ba0-393547f9875f": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/aa2/4/mana-leak",
+          "printing": "AA2 #4"
+        },
+        "c6c2f370-fc33-4907-975c-a07af3dc664d": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/soi/262/shard-of-broken-glass",
+          "printing": "SOI #262"
+        },
+        "c786a0aa-d86f-42c3-a7ea-5cb6ab72b5ec": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/afr/39/teleportation-circle",
+          "printing": "AFR #39"
+        },
+        "c7aecca5-2f67-4245-ab2d-e723d8b23a67": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/stx/186/expressive-iteration",
+          "printing": "STX #186"
+        },
+        "c7b044c3-3cfa-407e-bf20-2875e8e04b7b": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/eld/39/brazen-borrower-petty-theft",
+          "printing": "ELD #39"
+        },
+        "c7d8beb6-472c-4758-9876-e8cbf98f4f72": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/shm/66/faerie-macabre",
+          "printing": "SHM #66"
+        },
+        "c85d824b-c190-4d04-ab99-918ad0e6516c": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/48/endurance",
+          "printing": "SPG #48"
+        },
+        "c8b9fa02-0a0c-4a87-9a00-3c1c7e2f4bfd": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ogw/12/warping-wail",
+          "printing": "OGW #12"
+        },
+        "c8cbf0ec-ec98-4cb3-8068-60e92bbd740d": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tdc/8/teval-the-balanced-scale",
+          "printing": "TDC #8"
+        },
+        "c8f827d7-4740-43c8-b494-c9e0479e0bf7": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tdc/6/neriv-crackling-vanguard",
+          "printing": "TDC #6"
+        },
+        "c9b82110-7dfd-4617-9399-9510be449043": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tle/56/dark-depths",
+          "printing": "TLE #56"
+        },
+        "ca204b66-8d0c-431a-8d34-282f7c2d17da": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ltc/281/lightning-greaves",
+          "printing": "LTC #281"
+        },
+        "cb027150-848c-4a66-88ad-e20222304dd8": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/254/scalding-tarn",
+          "printing": "MH2 #254"
+        },
+        "cb814e16-acf7-41d5-a357-1323dcc369f3": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/shm/110/devoted-druid",
+          "printing": "SHM #110"
+        },
+        "ccab4509-f189-4610-9597-547e7f6b0775": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pza/18/sword-of-sinew-and-steel",
+          "printing": "PZA #18"
+        },
+        "cce9bbff-82dc-4b2f-addd-d6715588de20": {
+          "cost": "common",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-february-10-2025",
+          "printing": "SPG #85"
+        },
+        "cd51cc2d-0d39-4aba-b0ea-70e8118149bc": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/eve/139/figure-of-destiny",
+          "printing": "EVE #139"
+        },
+        "ce6a85b5-e249-4582-a6be-ce200da5fd53": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/blc/90/kwain-itinerant-meddler",
+          "printing": "BLC #90"
+        },
+        "ce8af7dd-49df-4419-9776-4157efc60b0f": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m3c/3/satya-aetherflux-genius",
+          "printing": "M3C #3"
+        },
+        "cef7396d-2168-4282-bf38-670ca9eebd91": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ea2/3/thought-knot-seer",
+          "printing": "EA2 #3"
+        },
+        "d001febc-d511-4e65-a631-91dc9415056b": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ddl/32/pyrokinesis",
+          "printing": "DDL #32"
+        },
+        "d07b4bb6-0c8d-44ea-a5b3-eeb6e36f3631": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ajmp/88/lightning-serpent",
+          "printing": "AJMP #88"
+        },
+        "d0ade00d-a496-441d-9b7e-7dc033d3292c": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/287/titania-protector-of-argoth",
+          "printing": "MH2 #287"
+        },
+        "d18a014e-16a0-4641-9546-ff3729437eed": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/m3c/6/cayth-famed-mechanist",
+          "printing": "M3C #6"
+        },
+        "d1946f91-0653-4647-b3de-95d78b9597c4": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lrw/75/mistbind-clique",
+          "printing": "LRW #75"
+        },
+        "d211c03a-03cd-40c5-b7c8-ada352fd01a6": {
+          "cost": "common",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-february-10-2025",
+          "printing": "SPG #90"
+        },
+        "d21a89eb-7c5b-459a-acc7-12b20b13bf79": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/vma/316/strip-mine",
+          "printing": "VMA #316"
+        },
+        "d3a0b660-358c-41bd-9cd2-41fbf3491b1a": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/blc/81/birds-of-paradise",
+          "printing": "BLC #81"
+        },
+        "d53d000f-c92f-4d70-ae60-8be3791da8a2": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lrw/256/dolmen-gate",
+          "printing": "LRW #256"
+        },
+        "d57a8f0b-7989-4db5-8756-6f2690097252": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/68/damnation",
+          "printing": "SPG #68"
+        },
+        "d5d91377-fd66-4dbe-a092-07f2ea379ca7": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/uma/202/leovold-emissary-of-trest",
+          "printing": "UMA #202"
+        },
+        "d683d985-9888-4d21-8b5f-69e69ce4a03b": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/248/path-to-exile",
+          "printing": "FIC #248"
+        },
+        "d6c7d7a6-2d38-4c06-ab83-bee9cc18de52": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/moc/16/guardian-scalelord",
+          "printing": "MOC #16"
+        },
+        "d6cba688-faff-4d9f-8148-37d389fa5fb3": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/76/aerith-last-ancient",
+          "printing": "FIC #76"
+        },
+        "d81285b7-a718-411a-8be3-ecc0cfe0bcb0": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/136/goblin-sharpshooter",
+          "printing": "SPG #136"
+        },
+        "d8ccbd72-6429-43cb-a0a9-ab56e97a2d53": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/tdc/2/elsha-threefold-master",
+          "printing": "TDC #2"
+        },
+        "dab520d0-20b4-4273-ba6b-eb07f85ea433": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/248/marsh-flats",
+          "printing": "MH2 #248"
+        },
+        "daff0e7b-08f2-435f-97b9-9b000e94ffa8": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/123/paradox-haze",
+          "printing": "SPG #123"
+        },
+        "db266661-f783-4907-9e52-6963eec05431": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/drc/1/hashaton-scarabs-fist",
+          "printing": "DRC #1"
+        },
+        "dba3dcc1-2177-4a8c-8cf3-7d4fb83c7a16": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/eoc/13/baloth-prime",
+          "printing": "EOC #13"
+        },
+        "dcb9c2a7-ae54-4ddc-a567-640bf4bf4366": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/44/solitude",
+          "printing": "SPG #44"
+        },
+        "dcd4da46-5438-4454-8b1b-43ca51bda1f9": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/grn/45/murmuring-mystic",
+          "printing": "GRN #45"
+        },
+        "e0c00a74-bdf8-4fee-8042-42c5878e9e3c": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/aa3/11/broadside-bombardiers",
+          "printing": "AA3 #11"
+        },
+        "e119869d-1f66-402b-8251-d351965cf0d3": {
+          "cost": "uncommon",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/mtg-arena-announcements-november-4-2024",
+          "printing": "SPG #80"
+        },
+        "e21ed0d0-26b1-4ffe-971a-babf37f4492c": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ha1/3/kinsbaile-cavalier",
+          "printing": "HA1 #3"
+        },
+        "e264ffe3-0252-49d6-b990-dbb3654325a5": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/aa4/24/regal-force",
+          "printing": "AA4 #24"
+        },
+        "e310ab58-180e-4840-bc8d-9f9b06f1b478": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/64/hallowed-haunting",
+          "printing": "SPG #64"
+        },
+        "e3cd53c1-86bd-4177-adb0-a1fa693b44c6": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ecc/2/auntie-ool-cursewretch",
+          "printing": "ECC #2"
+        },
+        "e62f8d69-a559-4f13-a5c9-5fb750b4af2c": {
+          "cost": "mythic",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/mtg-arena-announcements-november-4-2024",
+          "printing": "SPG #76"
+        },
+        "e6555cca-e608-4c87-b835-9cd47fd1f543": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ea1/14/tireless-tracker",
+          "printing": "EA1 #14"
+        },
+        "e7aee670-e6ac-4b3a-b3d1-7b7013db8f3d": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/usg/218/sneak-attack",
+          "printing": "USG #218"
+        },
+        "e7c67480-1816-4071-9eab-a1d1b535a344": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/unf/166/comet-stellar-pup",
+          "printing": "UNF #166"
+        },
+        "e80772e2-8623-4094-81a2-70828b2b151c": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mbs/99/blightsteel-colossus",
+          "printing": "MBS #99"
+        },
+        "e828b189-0e8f-43b8-b909-4c23e742e028": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/19/ghostly-prison",
+          "printing": "SPG #19"
+        },
+        "e8d78a83-c932-4b55-8f75-7094c672c3a9": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/c13/25/unexpectedly-absent",
+          "printing": "C13 #25"
+        },
+        "e8fbcafd-3617-4cd7-b55d-457fb7b60162": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/5/tidus-yunas-guardian",
+          "printing": "FIC #5"
+        },
+        "e9117015-1050-44dd-a46b-e7ffe2085fae": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/snc/46/ledger-shredder",
+          "printing": "SNC #46"
+        },
+        "e97f9c2b-b41e-4f36-9245-77c0ac125647": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/dft/77/bloodghast",
+          "printing": "DFT #77"
+        },
+        "e9f4d669-d915-4984-bd3c-12202c366e9b": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/g18/GP3/vengeant-vampire",
+          "printing": "G18 #GP3",
+          "promoOnly": true
+        },
+        "eab71e4e-27c3-4c41-b95f-259c1d14b97a": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fdn/621/dragon-mage",
+          "printing": "FDN #621"
+        },
+        "eb0b5b5f-54d3-49c6-9ad8-d44a5551acdb": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/58/kindred-charge",
+          "printing": "SPG #58"
+        },
+        "ec3d4466-547c-4e02-b1b5-a156ec4637e9": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mrd/152/chrome-mox",
+          "printing": "MRD #152"
+        },
+        "ec77d23b-0165-450d-9aae-73b755163753": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/dom/101/rat-colony",
+          "printing": "DOM #101"
+        },
+        "eced76b8-b29a-4c89-b77a-cbae99f56cb7": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/c16/47/treacherous-terrain",
+          "printing": "C16 #47"
+        },
+        "ee3d1f44-e0ca-4ce9-be76-4b675a115156": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/31/desertion",
+          "printing": "SPG #31"
+        },
+        "ef693b9f-11e3-49bf-8387-b8f480b9007a": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/dmu/167/leaf-crowned-visionary",
+          "printing": "DMU #167"
+        },
+        "efc12acf-ffef-40a6-b2ce-fe93e89ad840": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pza/7/plague-of-vermin",
+          "printing": "PZA #7"
+        },
+        "f07b821c-bbc1-4def-b009-6c03689478d0": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/lrw/194/tarfire",
+          "printing": "LRW #194"
+        },
+        "f18cce8c-8fb6-49a7-8f79-2529c0ee3ecc": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/89/mog-moogle-warrior",
+          "printing": "FIC #89"
+        },
+        "f349f58b-8cc8-45e4-9565-2b46fdf976c9": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pza/3/trouble-in-pairs",
+          "printing": "PZA #3"
+        },
+        "f36d1d8b-8303-44a9-ab56-531931641ea2": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/219/academy-manufactor",
+          "printing": "MH2 #219"
+        },
+        "f3abd4d1-a975-4e85-8684-aa0fce029670": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ha7/6/grave-titan",
+          "printing": "HA7 #6"
+        },
+        "f3e28778-0149-4dbd-badb-ba5aeacacd76": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/som/96/kuldotha-rebirth",
+          "printing": "SOM #96"
+        },
+        "f3fad295-1af2-4ecc-8546-b121ad6be27b": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ha1/2/soul-warden",
+          "printing": "HA1 #2"
+        },
+        "f558c758-8f12-45f9-8683-eee33ba1fb0d": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/3/graha-tia-scion-reborn",
+          "printing": "FIC #3"
+        },
+        "f61680da-606e-4d16-b0a0-361aa5210901": {
+          "cost": "rare",
+          "source": "wizards",
+          "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-february-10-2025",
+          "printing": "SPG #89"
+        },
+        "f64878c1-1fba-44f7-a24f-d24bef2e03ae": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/144/slippery-bogle",
+          "printing": "SPG #144"
+        },
+        "f759d112-76db-4091-a22b-b9f19ab6fa5f": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/sis/31/griselbrand",
+          "printing": "SIS #31"
+        },
+        "f8dab16e-1d50-443e-9431-8b6f1cf61c9c": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/pio/235/notion-thief",
+          "printing": "PIO #235"
+        },
+        "fa6e2a47-a8cb-4224-ae3e-f61c90477285": {
+          "cost": "common",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/j25/496/tragic-slip",
+          "printing": "J25 #496"
+        },
+        "fb868840-09fa-49b1-85cb-b08ad065e972": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mor/58/bitterblossom",
+          "printing": "MOR #58"
+        },
+        "fbd37284-35ff-4409-b6d5-f813c06c4931": {
+          "cost": "rare",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/fic/97/wakka-devoted-guardian",
+          "printing": "FIC #97"
+        },
+        "fbf9f8c5-849f-45d5-8129-5fc683c21a04": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/spg/47/fury",
+          "printing": "SPG #47"
+        },
+        "fcb2a95b-cef0-4b29-8b2b-538f380aff2b": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/zen/114/vampire-hexmage",
+          "printing": "ZEN #114"
+        },
+        "fd547632-a29a-4dad-a9da-155882391815": {
+          "cost": "mythic",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/mh2/234/scion-of-draco",
+          "printing": "MH2 #234"
+        },
+        "fd74f8eb-0253-42dd-8277-186d4934da38": {
+          "cost": "uncommon",
+          "source": "scryfall",
+          "url": "https://scryfall.com/card/ana/40/dismember",
+          "printing": "ANA #40"
+        }
+      }
+    }
   },
   "exclusion": "-e:aa1 -e:aa2 -e:aa3 -e:aa4 -e:afr -e:akr -e:anb -e:big -e:blb -e:bro -e:brr -e:dft -e:dmu -e:dom -e:dsk -e:ea1 -e:ea2 -e:ea3 -e:ecl -e:eld -e:eoe -e:eos -e:fca -e:fdn -e:fin -e:fra -e:frc -e:grn -e:ha1 -e:ha2 -e:ha3 -e:ha4 -e:ha5 -e:ha6 -e:ha7 -e:hbg -e:hob -e:hoc -e:iko -e:j21 -e:j25 -e:jmp -e:khm -e:klr -e:ktk -e:lci -e:ltr -e:m19 -e:m20 -e:m21 -e:mar -e:mat -e:mh3 -e:mid -e:mkm -e:mom -e:msc -e:msh -e:mul -e:neo -e:one -e:otj -e:otp -e:pio -e:pza -e:rix -e:rna -e:sds -e:sir -e:sis -e:snc -e:soa -e:soc -e:sos -e:spg -e:spm -e:sta -e:stx -e:tdm -e:thb -e:tla -e:tle -e:tmc -e:tmt -e:trc -e:trk -e:vow -e:war -e:woe -e:wot -e:xln -e:yblb -e:ybro -e:ydft -e:ydmu -e:ydsk -e:yecl -e:yeoe -e:yfra -e:ylci -e:ymid -e:ymkm -e:yneo -e:yone -e:yotj -e:ysnc -e:ysos -e:ytdm -e:ywoe -e:znr"
 }

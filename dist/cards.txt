@@ -14,7 +14,7 @@ Fireblast|R|4RR
 Fire Covenant|BR|1BR
 Force of Will|U|3UU
 Glimmer Lens|W|1W
-Hymn to Tourach|B|BB|2026-09-08|uncommon
+Hymn to Tourach|B|BB|2026-09-08
 Leovold, Emissary of Trest|BUG|BGU
 Library of Alexandria|C|Terrain
 Mine Collapse|R|3R

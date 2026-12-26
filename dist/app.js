@@ -4,7 +4,7 @@ const language=document.getElementById('lang')
 language.value=english?'en':'fr'
 language.onchange=()=>{
  localStorage.setItem('atlasLanguage',language.value)
- sessionStorage.setItem('atlasView',JSON.stringify([tab,$('search').value,$('color').value,$('rar').value]))
+ sessionStorage.setItem('atlasView',JSON.stringify([tab,$('search').value,$('color').value,$('rar').value,$('wild').value]))
  location.reload()
 }
 if(english){
@@ -15,7 +15,10 @@ if(english){
  labels('h1','Special releases')
  labels('h1 + p','Arena cards that are easy to miss. Open a card to read its rules and see its printings.')
  labels('#color option','All colours','White','Blue','Black','Red','Green','Colourless','Lands','Multicolour / Gold')
- labels('#rar option','All rarities','Common','Uncommon','Rare','Mythic','Unknown')
+ labels('#wild option','Arena wildcard','Common','Uncommon','Rare','Mythic','Check in Arena')
+ labels('#craftHelp','Arena wildcard · Lowest rarity found for Arena. Estimates can differ from actual costs. Check the client before crafting.')
+ document.getElementById('wild').setAttribute('aria-label','Arena wildcard')
+ labels('#rar option','Reference rarity','Common','Uncommon','Rare','Mythic','Unknown')
  labels('#tabs button','All','Cube','Special releases','New to the atlas','★ Favourites','Available via filters','Special Guests','Arena arrivals · 30 days')
  labels('#guestStatus','Syncing…')
  labels('#guestsInfo a','View on Scryfall')
@@ -110,6 +113,28 @@ function mark(){
 for(let k of cards.keys())seen[k]??=initial?0:Date.now()
 try{put('seen',seen)}catch{}}
 function fresh(k){return Date.now()-seen[k]<2592000000}
+let wildcardIndex={}
+function showCost(article,entry){
+ const label=english?{common:'Common',uncommon:'Uncommon',rare:'Rare',mythic:'Mythic'}:
+  {common:'Commun',uncommon:'Peu commun',rare:'Rare',mythic:'Mythique'}
+ const line=document.createElement('small')
+ line.className='craft '+(entry?.promoOnly?'promo':entry?.source||'unknown')
+ const cost=label[entry?.cost]||t('À vérifier','Check in Arena')
+ line.textContent=t('Joker · ','Wildcard · ')+cost
+ if(entry){
+  line.textContent+=t(' (estimé) · ',' (est.) · ')
+  const source=document.createElement('a')
+  if(/^https:\/\/(magic\.wizards\.com|scryfall\.com)\//.test(entry.url)){
+   source.href=entry.url
+   source.target='_blank'
+   source.rel='noopener'
+  }
+  source.textContent=entry.source==='wizards'?'Wizards':entry.printing
+  line.append(source)
+  if(entry.promoOnly)line.append(t(' · Promo uniquement, vérifier en jeu',' · Promo only, check in Arena'))
+ }
+ article.append(line)
+}
 function draw(){
 captions=[];let q=fold($('search').value.trim()),col=$('color').value,r=$('rar').value
 $('guestsInfo').hidden=tab!==6
@@ -119,7 +144,9 @@ if(tab===6)pool=new Map(guests)
 else if([0,3,4,7].includes(tab))for(const [k,c] of guests){
  if(tab===7&&AtlasOrder.recent(c)||!pool.has(k))pool.set(k,c)
 }
-list=[...pool].filter(([k,c])=>(tab===6||[3,7].includes(tab)&&c.spg||visible(k))&&(!tab||[false,c.group==='Cube',c.group!=='Cube',fresh(k),fav[k],true,true,AtlasOrder.recent(c)][tab])&&(!col||c.col===col)&&(!r||r===(c.r||'unknown'))&&fold((c.fullName||c.name)+' '+(fr[k]||'')+' '+(c.text||'')+' '+(sources[k]||[]).join(' ')).includes(q)).sort(order.value!=='auto'||tab===7?AtlasOrder.compare(order.value,english?'en':'fr',title):([i,a],[j,b])=>(tab===6?(b.date||'').localeCompare(a.date||''):(seen[j]-seen[i]))||(b.date||'').localeCompare(a.date||'')||a.name.localeCompare(b.name))
+const wildcard=$('wild').value
+const costOf=c=>wildcardIndex.cards?.[c.oracle_id]
+list=[...pool].filter(([k,c])=>(tab===6||[3,7].includes(tab)&&c.spg||visible(k))&&(!tab||[false,c.group==='Cube',c.group!=='Cube',fresh(k),fav[k],true,true,AtlasOrder.recent(c)][tab])&&(!col||c.col===col)&&(!wildcard||wildcard===(costOf(c)?.cost||'unknown'))&&(!r||r===(c.r||'unknown'))&&fold((c.fullName||c.name)+' '+(fr[k]||'')+' '+(c.text||'')+' '+(sources[k]||[]).join(' ')).includes(q)).sort(order.value!=='auto'||tab===7?AtlasOrder.compare(order.value,english?'en':'fr',title):([i,a],[j,b])=>(tab===6?(b.date||'').localeCompare(a.date||''):(seen[j]-seen[i]))||(b.date||'').localeCompare(a.date||'')||a.name.localeCompare(b.name))
 const dated=['new','old'].includes(order.value)||tab===7
 $('orderNote').textContent=[
  tab===3?t('Découvertes sur cet appareil depuis 30 jours, même pour les cartes anciennes.','First detected on this device in the last 30 days, including older cards.'): '',
@@ -154,9 +181,10 @@ link.children[4].textContent=t('Brawl compétitif · ','Competitive Brawl · ')+
 if(!['legal','not_legal','banned'].includes(c.legal))link.children[4].textContent=t('Brawl compétitif à vérifier','Competitive Brawl legality unknown')
 star.textContent=fav[k]?'★':'☆';star.setAttribute('aria-pressed',!!fav[k])
 star.onclick=()=>{fav[k]=!fav[k];put('stars',fav);if(tab===4)draw();else{star.textContent=fav[k]?'★':'☆';star.setAttribute('aria-pressed',!!fav[k])}}
+showCost(a,costOf(c))
 box.append(a)
 }}
-for(let i of ['search','color','rar'])$(i).oninput=draw
+for(let i of ['search','color','rar','wild'])$(i).oninput=draw
 Array.from($('tabs').children).forEach((b,i)=>b.onclick=()=>{tab=i;draw()})
 $('refresh').onclick=()=>location.reload()
 $('copy').onclick=async()=>{let payload=list.map(([,c])=>'1 '+c.name).join('\n');if(!payload)return;try{await navigator.clipboard.writeText(payload);$('copy').textContent=t('Liste copiée','List copied');setTimeout(()=>$('copy').textContent=t('Copier la liste filtrée','Copy filtered list'),1800)}catch{prompt(t('Liste à copier','Copy list'),payload)}}
@@ -182,7 +210,7 @@ async function start(){
  const view=sessionStorage.getItem('atlasView')
  if(view){
   sessionStorage.removeItem('atlasView')
-  ;[tab,$('search').value,$('color').value,$('rar').value]=JSON.parse(view)
+  ;[tab,$('search').value,$('color').value,$('rar').value,$('wild').value='']=JSON.parse(view)
  }
  const msg=$('status')
  const s=await fetch('cards.txt',{cache:'no-store'}).then(r=>r.text())
@@ -199,6 +227,7 @@ async function start(){
  $('query').value=data.exclusion||''
  $('exclude').disabled=!data.exclusion
  const overlay=data.discovery
+ wildcardIndex=overlay?.wildcards||{}
  Object.assign(commonSets,data.regular,overlay?.regular)
  for(const k of overlay?.protected||[])delete commonSets[k]
  for(const {c,cube,extra} of Object.values(data.items||get('cards')))ingest(c,cube,extra)

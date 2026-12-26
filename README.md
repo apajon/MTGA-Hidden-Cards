@@ -86,7 +86,7 @@ MTGA Hidden Cards was created to make those discoveries easier.
 | ⭐ **Favourites** | Save interesting cards for your next deckbuilding session. |
 | 🔍 **Search** | Search by English or French card name and English rules text. |
 | 🎨 **Colour Filters** | Filter by colour, multicolour, colourless or lands. |
-| 💠 **Rarity Filters** | Find cards according to their rarity and wildcard budget. |
+| 💠 **Rarity Filters** | Filter reference rarity and estimated Arena wildcard cost independently. |
 | 📋 **Arena Export** | Copy filtered card lists in an MTGA-compatible format. |
 | **Sorting** | Sort by the displayed English or French name or by documented Arena release waves. Unknown dates stay last. |
 | **Arena exclusion filter** | Copy experimental search syntax generated from the Android filter registry. Verify client length limits and anthology aliases before interpreting results. |
@@ -224,7 +224,10 @@ The catalogue is an ongoing project and does not guarantee exhaustive coverage o
 - Some cards may already be available through regular expansions.
 - Reprints and alternative illustrations may occasionally appear.
 - Displayed artwork may differ from the Arena printing.
-- Displayed rarity may differ from the wildcard cost in Arena.
+- Reference rarity and Arena wildcard cost can differ. [Wizards explains how crafting works across reprints](https://magic.wizards.com/en/news/mtg-arena/dev-diary-improving-reprints).
+- Each sync compares eligible Arena printings by Oracle ID against crafting tables retrieved from Wizards announcements for Foundations and Aetherdrift. The lowest known rarity wins. There are no per-card overrides. If a source fails, the workflow logs a warning and uses available data.
+- Estimates link to the winning source. Promo-only records are flagged because the client may charge a different wildcard. The estimate is neither a guarantee of craftability nor a description of the set symbol in Arena.
+
 - Some French translations may be unavailable.
 - Release dates may differ from the actual date of availability on Arena.
 - Card availability does not guarantee legality in a particular format.

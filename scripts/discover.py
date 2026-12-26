@@ -3,6 +3,7 @@ import json, sys
 from collections import defaultdict
 from pathlib import Path
 from arena_bulk import cards
+from wildcards import index, download
 def key(n):return n.split(' // ')[0].lower().replace("'","").replace('’','')
 d=json.load(sys.stdin)
 v1=set(d['items'])|{key(l.split('|')[0]) for l in Path('dist/cards.txt').read_text().splitlines() if l and not l.startswith('#')}
@@ -82,6 +83,10 @@ for k,prints in sorted(groups.items()):
 result=dict(extra=extra,filtered=filtered,pendingCards=pending_cards,regular=regular,sources=sources,review=review,
             unknown=sorted(unknown),protected=sorted(guests|cube),
             reclassified=sorted(regular.keys()&visible))
+catalogue = [x['c'] for x in d['items'].values()] + list(d['guests']['results'].values())
+for section in (extra, filtered, pending_cards):
+    catalogue.extend(section.values())
+result['wildcards'] = index(groups, {c.get('oracle_id') for c in catalogue}, download() if d.get("fetchWizardCosts") else {})
 print(f'{len(groups)} Arena names, +{len(extra)} discoveries, {len(result["reclassified"])} reclassified',file=sys.stderr)
 if unknown:
     print('::warning::Check Arena filters for '+', '.join(sorted(unknown)),file=sys.stderr)

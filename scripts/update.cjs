@@ -19,7 +19,7 @@ async function build(){
  data.exclusion=require("./filter.cjs")()
  const bulk=process.env.SCRYFALL_BULK
  data.discovery=JSON.parse(execFileSync('python3',['scripts/discover.py',...(bulk?[bulk]:[])],{
-   input:JSON.stringify({...data,discovery:old.discovery}),maxBuffer:16*1024*1024,stdio:['pipe','pipe','inherit']
+   input:JSON.stringify({...data,discovery:old.discovery,fetchWizardCosts:!process.argv.includes("--offline")}),maxBuffer:16*1024*1024,stdio:['pipe','pipe','inherit']
  }))
  fs.writeFileSync(file+'.tmp',JSON.stringify(data,null,2)+'\n')
  fs.renameSync(file+'.tmp',file)
