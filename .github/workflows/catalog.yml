@@ -24,14 +24,19 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/filter.cjs
-      - run: node --test scripts/test.cjs scripts/review.test.cjs
+      - run: node --test scripts/test.cjs scripts/review.test.cjs scripts/pages.test.cjs
       - name: Check browser scripts
         run: |
           for file in dist/*.js; do node --check "$file"; done
+      - name: Prepare GitHub Pages
+        if: github.event_name == 'push' && vars.PUBLISH_PAGES == 'true'
+        env:
+          CF_WEB_ANALYTICS_TOKEN: ${{ vars.CF_WEB_ANALYTICS_TOKEN }}
+        run: node scripts/pages.cjs
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name == 'push' && vars.PUBLISH_PAGES == 'true'
         with:
-          path: dist
+          path: _site
   sync:
     needs: check
     if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
@@ -60,7 +65,7 @@ jobs:
       - run: node scripts/update.cjs
         env:
           SCRYFALL_BULK: ${{ runner.temp }}/arena.gz
-      - run: node --test scripts/test.cjs scripts/review.test.cjs
+      - run: node --test scripts/test.cjs scripts/review.test.cjs scripts/pages.test.cjs
       - name: Conserver le catalogue
         run: |
           git config user.name "github-actions[bot]"
@@ -68,10 +73,15 @@ jobs:
           git add -f dist/catalog.json dist/fr.js
           git diff --cached --quiet || git commit -m "Actualiser le catalogue Arena"
           git push
+      - name: Prepare GitHub Pages
+        if: vars.PUBLISH_PAGES == 'true'
+        env:
+          CF_WEB_ANALYTICS_TOKEN: ${{ vars.CF_WEB_ANALYTICS_TOKEN }}
+        run: node scripts/pages.cjs
       - uses: actions/upload-pages-artifact@v3
         if: vars.PUBLISH_PAGES == 'true'
         with:
-          path: dist
+          path: _site
   review:
     needs: sync
     if: >-
