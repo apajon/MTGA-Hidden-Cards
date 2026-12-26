@@ -81,7 +81,7 @@ function ingest(c,cube=false,extra=false){
 let name=c.name.split(' // ')[0],k=key(name),legal=Object.entries(c.legalities||{}).find(([x])=>/comp.*brawl|brawl.*comp/i.test(x))?.[1]
 if(!cards.has(k)&&!cube&&!extra)return
 let old=cards.get(k)||{name,group:'Hors série',source:'Scryfall'}
-cards.set(k,{...old,oracle_id:c.oracle_id,...(cube?{group:'Cube',source:old.source||'Scryfall'}:{}),col:c.category||old.col||'?',r:old.r||c.rarity,cost:c.mana_cost?.replace(/[{}]/g,'')||old.cost,text:c.oracle_text,images:c.images,img:c.image_uris?.normal||c.card_faces?.[0]?.image_uris?.normal,legal,uri:c.scryfall_uri})
+cards.set(k,{...old,fullName:c.name,oracle_id:c.oracle_id,...(cube?{group:'Cube',source:old.source||'Scryfall'}:{}),col:c.category||old.col||'?',r:old.r||c.rarity,cost:c.mana_cost?.replace(/[{}]/g,'')||old.cost,text:c.oracle_text,images:c.images,img:c.image_uris?.normal||c.card_faces?.[0]?.image_uris?.normal,legal,uri:c.scryfall_uri})
 }
 function mark(){
 for(let k of cards.keys())seen[k]??=initial?0:Date.now()
@@ -95,7 +95,7 @@ if(tab===6)pool=new Map(guests)
 else if([0,3,4].includes(tab))for(const [k,c] of guests){
  if(tab===3&&AtlasSync.recentGuest(c)||!pool.has(k))pool.set(k,c)
 }
-list=[...pool].filter(([k,c])=>(tab===6||tab===3&&c.spg||visible(k))&&(!tab||[false,c.group==='Cube',c.group!=='Cube',c.spg?AtlasSync.recentGuest(c):fresh(k),fav[k],true,true][tab])&&(!col||c.col===col)&&(!r||r===(c.r||'unknown'))&&fold(c.name+' '+(fr[k]||'')+' '+(c.text||'')+' '+(sources[k]||[]).join(' ')).includes(q)).sort(([i,a],[j,b])=>(tab===6?(b.date||'').localeCompare(a.date||''):(seen[j]-seen[i]))||(b.date||'').localeCompare(a.date||'')||a.name.localeCompare(b.name))
+list=[...pool].filter(([k,c])=>(tab===6||tab===3&&c.spg||visible(k))&&(!tab||[false,c.group==='Cube',c.group!=='Cube',c.spg?AtlasSync.recentGuest(c):fresh(k),fav[k],true,true][tab])&&(!col||c.col===col)&&(!r||r===(c.r||'unknown'))&&fold((c.fullName||c.name)+' '+(fr[k]||'')+' '+(c.text||'')+' '+(sources[k]||[]).join(' ')).includes(q)).sort(([i,a],[j,b])=>(tab===6?(b.date||'').localeCompare(a.date||''):(seen[j]-seen[i]))||(b.date||'').localeCompare(a.date||'')||a.name.localeCompare(b.name))
 $('count').textContent=list.length+t(' CARTES · ',' CARDS · ')+[...cards.keys()].filter(k=>commonSets[k]).length+t(' VIA LES FILTRES',' IN FILTERED SETS')
 Array.from($('tabs').children).forEach((b,i)=>b.setAttribute('aria-pressed',tab===i))
 let box=$('grid');box.replaceChildren()
@@ -166,6 +166,7 @@ async function start(){
  Object.assign(commonSets,data.regular,overlay?.regular)
  for(const k of overlay?.protected||[])delete commonSets[k]
  for(const {c,cube,extra} of Object.values(data.items||get('cards')))ingest(c,cube,extra)
+ for(const c of Object.values(overlay?.filtered||{}))ingest(c,false,true)
  for(const c of Object.values(overlay?.extra||{}))ingest(c,false,true)
  sources=overlay?.sources||{}
  mark();draw();translate()

@@ -106,3 +106,42 @@ test('Android filters distinguish anthologies, Commander sets and Special Guests
  for(const s of ['AA3','HA3','SOC','PZA'])assert.equal(sets[s].status,'visible')
  assert.equal(sets.SPG.status,'special')
 })
+
+test('Bulk discovery keeps both faces and preserves reprints across weekly runs',t=>{
+ const fs=require('node:fs'),path=require('node:path')
+ const {execFileSync}=require('node:child_process')
+ const tmp=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'mtga-review-'))
+ t.after(()=>fs.rmSync(tmp,{recursive:true,force:true}))
+ const bulk=path.join(tmp,'cards.jsonl.gz')
+ const base={games:['arena'],set:'dgm',legalities:{brawl:'legal'},rarity:'rare',
+   type_line:'Sorcery',released_at:'2020-01-01',scryfall_uri:'https://example.org'}
+ const split={...base,name:'Breaking // Entering',card_faces:[
+   {oracle_text:'Target player mills eight cards.'},{oracle_text:'It gains haste.'}]}
+ // Keep the production minimum-size check enabled.
+ const padding=Array.from({length:15000},(_,i)=>JSON.stringify({
+   name:'Sample '+i,set:'fdn',games:['arena'],legalities:{}
+ })).join('\n')
+ const seed=require('node:fs').readFileSync('dist/cards.txt','utf8').split('\n')
+    .filter(x=>x&&!x.startsWith('#')).map(x=>JSON.stringify({...base,name:x.split('|')[0]}))
+ function run(discovery,reprint){
+  const printings=[split,{...base,name:'Original',oracle_text:'Full rules',card_faces:split.card_faces}]
+  if(reprint)printings.push({...split,set:'fdn'})
+  const lines=[padding,...seed,...printings.map(c=>JSON.stringify(c))]
+  fs.writeFileSync(bulk,require('node:zlib').gzipSync(lines.join('\n')))
+  return JSON.parse(execFileSync('python3',['scripts/discover.py',bulk],{
+   input:JSON.stringify({items:{},guests:{results:{}},regular:{},discovery}),
+   stdio:['pipe','pipe','pipe']
+  }))
+ }
+ const first=run(undefined,false)
+ assert.match(first.extra.breaking.oracle_text,/mills.*gains haste/s)
+ assert.equal(first.extra.original.oracle_text,'Full rules')
+ const second=run(first,true)
+ for(const current of [second,run(second,true)]){
+  assert.equal(current.extra.breaking,undefined)
+  assert.equal(current.regular.breaking,'FDN')
+  assert.deepEqual(current.filtered.breaking,first.extra.breaking)
+ }
+ const restored=run(second,false)
+ assert(!restored.filtered.breaking && restored.extra.breaking)
+})

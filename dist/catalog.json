@@ -11218,7 +11218,7 @@
         "rarity": "rare",
         "oracle_id": "043370fd-9cfe-47ce-8019-e915cee1ae95",
         "mana_cost": "{U}{B} // {4}{B}{R}",
-        "oracle_text": "Target player mills eight cards.\nFuse (You may cast one or both halves of this card from your hand.)",
+        "oracle_text": "Target player mills eight cards.\nFuse (You may cast one or both halves of this card from your hand.)\n//\nPut a creature card from a graveyard onto the battlefield under your control. It gains haste until end of turn.\nFuse (You may cast one or both halves of this card from your hand.)",
         "images": [
           "https://cards.scryfall.io/normal/front/6/6/66724f4e-59dd-4c70-b09b-49947320e6d1.jpg?1796744503",
           "https://cards.scryfall.io/large/front/6/6/66724f4e-59dd-4c70-b09b-49947320e6d1.jpg?1796744503",
@@ -11949,7 +11949,7 @@
         "rarity": "uncommon",
         "oracle_id": "0ee14128-3bec-4b65-8ee4-619337d4ed45",
         "mana_cost": "{G}{G}{G}",
-        "oracle_text": null,
+        "oracle_text": "",
         "images": [
           "https://cards.scryfall.io/normal/front/5/5/55f97b4c-42c7-4986-a150-0b8de11f0537.jpg?1783942043",
           "https://cards.scryfall.io/large/front/5/5/55f97b4c-42c7-4986-a150-0b8de11f0537.jpg?1783942043",
@@ -12998,6 +12998,7 @@
         "scryfall_uri": "https://scryfall.com/card/tdc/10/zurgo-stormrender?utm_source=api"
       }
     },
+    "filtered": {},
     "regular": {
       "all will be one": "ONE, PZA",
       "ancient tomb": "EOS",

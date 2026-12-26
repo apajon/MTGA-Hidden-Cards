@@ -43,18 +43,26 @@ def playable(c):
                ('timeless','competitivebrawl','brawl','historic','standard','alchemy','pioneer'))
 
 def compact(c):
-    front=(c.get('card_faces') or [{}])[0]
+    faces=c.get('card_faces') or []
+    front=faces[0] if faces else {}
+    rules=c.get('oracle_text') or '\n//\n'.join(
+        face['oracle_text'] for face in faces if face.get('oracle_text')
+    )
     colors=c.get('colors',front.get('colors',[]))
     art=c.get('image_uris') or front.get('image_uris',{})
     category='L' if 'Land' in c['type_line'] else 'M' if len(colors)>1 else next(iter(colors),'C')
     return dict(name=c['name'],category=category,rarity=c['rarity'],oracle_id=c.get('oracle_id'),
                 mana_cost=c.get('mana_cost') or front.get('mana_cost'),
-                oracle_text=c.get('oracle_text') or front.get('oracle_text'),
+                oracle_text=rules,
                 images=[art[x] for x in ('normal','large','small') if x in art],
                 legalities={'competitivebrawl':c['legalities'].get('competitivebrawl')},
                 scryfall_uri=c['scryfall_uri'])
 
 extra,regular,sources,review={},{},{},{}
+# Keep both generations so a reprint remains available on later runs.
+previous=d.get('discovery') or {}
+published={**previous.get('filtered',{}),**previous.get('extra',{})}
+filtered={}
 unknown=set()
 for k,prints in sorted(groups.items()):
     codes={c['set'].upper() for c in prints}
@@ -68,6 +76,11 @@ for k,prints in sorted(groups.items()):
         elif pending and not mapped:
             review[k]=sorted(pending)
         continue
+    if mapped and k in published:
+        filtered[k]=published[k]
+        regular[k]=', '.join(sorted(mapped))
+        sources[k]=sorted(codes)
+        continue
     valid=[c for c in prints if playable(c)]
     if mapped or not valid or k.startswith('a-'):
         continue
@@ -77,7 +90,7 @@ for k,prints in sorted(groups.items()):
     extra[k]=compact(max(valid,key=lambda c:c['released_at']))
     sources[k]=sorted(codes)
 
-result=dict(extra=extra,regular=regular,sources=sources,review=review,
+result=dict(extra=extra,filtered=filtered,regular=regular,sources=sources,review=review,
             unknown=sorted(unknown),protected=sorted(guests|cube),
             reclassified=sorted(regular.keys()&visible))
 print(f'{len(groups)} Arena names, +{len(extra)} discoveries, {len(result["reclassified"])} reclassified',file=sys.stderr)
