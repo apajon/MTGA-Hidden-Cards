@@ -1,4 +1,4 @@
-const english=localStorage.getItem('atlasLanguage')==='en'
+const english=localStorage.getItem('atlasLanguage')!=='fr'
 const t=(fr,en)=>english?en:fr
 const language=document.getElementById('lang')
 language.value=english?'en':'fr'
