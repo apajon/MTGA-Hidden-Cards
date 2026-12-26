@@ -1,13 +1,24 @@
 const fs=require('node:fs'),atlas=require('../dist/sync.js')
+const {execFileSync}=require('node:child_process')
 const file='dist/catalog.json',old=JSON.parse(fs.readFileSync(file))
 const names=fs.readFileSync('dist/cards.txt','utf8').split('\n').filter(l=>l&&!l.startsWith('#')).map(l=>l.split('|')[0])
-atlas.guests().then(async guests=>{
+async function targeted(){
+ const guests=await atlas.guests()
  const data=await atlas.refresh(names,old)
  data.guests=guests
  data.fr={...old.fr}
  const pool=[...Object.values(data.items).map(x=>x.c),...Object.values(guests.results)]
  try{Object.assign(data.fr,await atlas.french(pool))}catch(e){console.warn('FR',e.message)}
  if(Object.keys(data.items).length<names.length/2)throw Error('Données insuffisantes')
+ return data
+}
+async function build(){
+ const data=process.argv.includes('--reuse-targeted')?old:await targeted()
+ const bulk=process.env.SCRYFALL_BULK
+ data.discovery=JSON.parse(execFileSync('python3',['scripts/discover.py',...(bulk?[bulk]:[])],{
+   input:JSON.stringify(data),maxBuffer:16*1024*1024,stdio:['pipe','pipe','inherit']
+ }))
  fs.writeFileSync(file+'.tmp',JSON.stringify(data,null,2)+'\n')
  fs.renameSync(file+'.tmp',file)
-}).catch(err=>{console.error(err.message);process.exitCode=1})
+}
+build().catch(err=>{console.error(err.message);process.exitCode=1})

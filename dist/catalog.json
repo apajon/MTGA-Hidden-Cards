@@ -10903,5 +10903,3587 @@
     "victimize": "Brimades",
     "fabricate": "Fabrication",
     "ghostly prison": "Prison fantomale"
+  },
+  "discovery": {
+    "extra": {
+      "academy manufactor": {
+        "name": "Academy Manufactor",
+        "category": "C",
+        "rarity": "rare",
+        "oracle_id": "f36d1d8b-8303-44a9-ab56-531931641ea2",
+        "mana_cost": "{3}",
+        "oracle_text": "If you would create a Clue, Food, or Treasure token, instead create one of each.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/9/0/90744c2c-6dd7-4623-8cbf-b138b83ee88f.jpg?1783926807",
+          "https://cards.scryfall.io/large/front/9/0/90744c2c-6dd7-4623-8cbf-b138b83ee88f.jpg?1783926807",
+          "https://cards.scryfall.io/small/front/9/0/90744c2c-6dd7-4623-8cbf-b138b83ee88f.jpg?1783926807"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/mh2/219/academy-manufactor?utm_source=api"
+      },
+      "admiral brass, unsinkable": {
+        "name": "Admiral Brass, Unsinkable",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "4df179b4-7c6b-4e63-9d7d-62f4df377989",
+        "mana_cost": "{2}{U}{B}{R}",
+        "oracle_text": "When Admiral Brass enters, mill four cards.\nAt the beginning of combat on your turn, you may return target Pirate creature card from your graveyard to the battlefield with a finality counter on it. It has base power and toughness 4/4. It gains haste until end of turn. (If a creature with a finality counter on it would die, exile it instead.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/b/d/bdc2d492-9d1e-4543-8b9c-c66ee67992ce.jpg?1783913937",
+          "https://cards.scryfall.io/large/front/b/d/bdc2d492-9d1e-4543-8b9c-c66ee67992ce.jpg?1783913937",
+          "https://cards.scryfall.io/small/front/b/d/bdc2d492-9d1e-4543-8b9c-c66ee67992ce.jpg?1783913937"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/lcc/1/admiral-brass-unsinkable?utm_source=api"
+      },
+      "aerith, last ancient": {
+        "name": "Aerith, Last Ancient",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "d6cba688-faff-4d9f-8148-37d389fa5fb3",
+        "mana_cost": "{2}{G}{W}",
+        "oracle_text": "Lifelink\nRaise — At the beginning of your end step, if you gained life this turn, return target creature card from your graveyard to your hand. If you gained 7 or more life this turn, return that card to the battlefield instead.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/d/0/d041a51c-9a28-4b32-9da3-0f06807959f1.jpg?1783906349",
+          "https://cards.scryfall.io/large/front/d/0/d041a51c-9a28-4b32-9da3-0f06807959f1.jpg?1783906349",
+          "https://cards.scryfall.io/small/front/d/0/d041a51c-9a28-4b32-9da3-0f06807959f1.jpg?1783906349"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/76/aerith-last-ancient?utm_source=api"
+      },
+      "angler turtle": {
+        "name": "Angler Turtle",
+        "category": "U",
+        "rarity": "rare",
+        "oracle_id": "a09da13e-f8a3-410e-941a-9912d2cfe7de",
+        "mana_cost": "{5}{U}{U}",
+        "oracle_text": "Hexproof\nCreatures your opponents control attack each combat if able.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/8/6/86caf85d-7fb3-4e28-b8ba-a8857f0268a4.jpg?1783933996",
+          "https://cards.scryfall.io/large/front/8/6/86caf85d-7fb3-4e28-b8ba-a8857f0268a4.jpg?1783933996",
+          "https://cards.scryfall.io/small/front/8/6/86caf85d-7fb3-4e28-b8ba-a8857f0268a4.jpg?1783933996"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/g18/GP2/angler-turtle?utm_source=api"
+      },
+      "ant queen": {
+        "name": "Ant Queen",
+        "category": "G",
+        "rarity": "rare",
+        "oracle_id": "50de88d4-0beb-45e5-9664-d4f0e280e652",
+        "mana_cost": "{3}{G}{G}",
+        "oracle_text": "{1}{G}: Create a 1/1 green Insect creature token.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/6/565438a2-3b2f-4bfa-9af0-69fbcbcef99d.jpg?1783910712",
+          "https://cards.scryfall.io/large/front/5/6/565438a2-3b2f-4bfa-9af0-69fbcbcef99d.jpg?1783910712",
+          "https://cards.scryfall.io/small/front/5/6/565438a2-3b2f-4bfa-9af0-69fbcbcef99d.jpg?1783910712"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/blc/80/ant-queen?utm_source=api"
+      },
+      "ashling, the limitless": {
+        "name": "Ashling, the Limitless",
+        "category": "R",
+        "rarity": "mythic",
+        "oracle_id": "77a9e7cf-76e9-4323-8504-a5b831de00be",
+        "mana_cost": "{2}{R}",
+        "oracle_text": "Elemental permanent spells you cast from your hand gain evoke {4} as you cast them. (If you cast a spell for its evoke cost, it's sacrificed when it enters.)\nWhenever you sacrifice a nontoken Elemental, create a token that's a copy of it. The token gains haste until end of turn. At the beginning of your next end step, sacrifice it unless you pay {W}{U}{B}{R}{G}.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/9/5924c01f-2815-4e37-b700-3ba6cc81e0e4.jpg?1783904607",
+          "https://cards.scryfall.io/large/front/5/9/5924c01f-2815-4e37-b700-3ba6cc81e0e4.jpg?1783904607",
+          "https://cards.scryfall.io/small/front/5/9/5924c01f-2815-4e37-b700-3ba6cc81e0e4.jpg?1783904607"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ecc/1/ashling-the-limitless?utm_source=api"
+      },
+      "auntie ool, cursewretch": {
+        "name": "Auntie Ool, Cursewretch",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "e3cd53c1-86bd-4177-adb0-a1fa693b44c6",
+        "mana_cost": "{1}{B}{R}{G}",
+        "oracle_text": "Ward—Blight 2. (To blight 2, a player puts two -1/-1 counters on a creature they control.)\nWhenever one or more -1/-1 counters are put on a creature, draw a card if you control that creature. If you don't control it, its controller loses 1 life.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/9/a/9a2e4252-9fbc-4d43-8935-db2cafaa7b5f.jpg?1783904606",
+          "https://cards.scryfall.io/large/front/9/a/9a2e4252-9fbc-4d43-8935-db2cafaa7b5f.jpg?1783904606",
+          "https://cards.scryfall.io/small/front/9/a/9a2e4252-9fbc-4d43-8935-db2cafaa7b5f.jpg?1783904606"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ecc/2/auntie-ool-cursewretch?utm_source=api"
+      },
+      "aunties hovel": {
+        "name": "Auntie's Hovel",
+        "category": "L",
+        "rarity": "rare",
+        "oracle_id": "245469ff-72b6-4846-8a82-a1d29f4d09bb",
+        "mana_cost": null,
+        "oracle_text": "As this land enters, you may reveal a Goblin card from your hand. If you don't, this land enters tapped.\n{T}: Add {B} or {R}.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/0/9/098685c9-cd85-4279-a3b5-b495485bba35.jpg?1783942848",
+          "https://cards.scryfall.io/large/front/0/9/098685c9-cd85-4279-a3b5-b495485bba35.jpg?1783942848",
+          "https://cards.scryfall.io/small/front/0/9/098685c9-cd85-4279-a3b5-b495485bba35.jpg?1783942848"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/lrw/267/aunties-hovel?utm_source=api"
+      },
+      "azlask, the swelling scourge": {
+        "name": "Azlask, the Swelling Scourge",
+        "category": "C",
+        "rarity": "mythic",
+        "oracle_id": "55bc7f55-f73b-40b5-8912-9bf76c129ccc",
+        "mana_cost": "{3}",
+        "oracle_text": "Whenever Azlask or another colorless creature you control dies, you get an experience counter.\n{W}{U}{B}{R}{G}: Creatures you control get +X/+X until end of turn, where X is the number of experience counters you have. Scions and Spawns you control gain indestructible and annihilator 1 until end of turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/c/e/ced9db11-ba95-4b09-89b6-0b49ffb1fa82.jpg?1783911437",
+          "https://cards.scryfall.io/large/front/c/e/ced9db11-ba95-4b09-89b6-0b49ffb1fa82.jpg?1783911437",
+          "https://cards.scryfall.io/small/front/c/e/ced9db11-ba95-4b09-89b6-0b49ffb1fa82.jpg?1783911437"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/m3c/5/azlask-the-swelling-scourge?utm_source=api"
+      },
+      "baleful strix": {
+        "name": "Baleful Strix",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "37688720-03de-4eca-a82d-a0afe8d58adc",
+        "mana_cost": "{U}{B}",
+        "oracle_text": "Flying, deathtouch\nWhen this creature enters, draw a card.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/4/a/4ae1ec4a-5367-4663-841b-4038ae30a690.jpg?1797089505",
+          "https://cards.scryfall.io/large/front/4/a/4ae1ec4a-5367-4663-841b-4038ae30a690.jpg?1797089505",
+          "https://cards.scryfall.io/small/front/4/a/4ae1ec4a-5367-4663-841b-4038ae30a690.jpg?1797089505"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/318/baleful-strix?utm_source=api"
+      },
+      "barret, avalanche leader": {
+        "name": "Barret, Avalanche Leader",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "83f776d9-f3b6-40c2-8008-1ace4d110825",
+        "mana_cost": "{2}{R}{G}",
+        "oracle_text": "Reach\nAvalanche! — Whenever an Equipment you control enters, create a 2/2 red Rebel creature token.\nAt the beginning of combat on your turn, attach up to one target Equipment you control to target Rebel you control.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/2/e/2e37fd36-84f0-4869-bfae-da4b97c9725d.jpg?1783906346",
+          "https://cards.scryfall.io/large/front/2/e/2e37fd36-84f0-4869-bfae-da4b97c9725d.jpg?1783906346",
+          "https://cards.scryfall.io/small/front/2/e/2e37fd36-84f0-4869-bfae-da4b97c9725d.jpg?1783906346"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/79/barret-avalanche-leader?utm_source=api"
+      },
+      "battle at the bridge": {
+        "name": "Battle at the Bridge",
+        "category": "B",
+        "rarity": "rare",
+        "oracle_id": "3d63ad3a-4e9f-4968-a576-4be063f4ecbf",
+        "mana_cost": "{X}{B}",
+        "oracle_text": "Improvise (Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)\nTarget creature gets -X/-X until end of turn. You gain X life.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/6/e/6ed06252-ee22-4300-90ce-9f51daa09528.jpg?1783906727",
+          "https://cards.scryfall.io/large/front/6/e/6ed06252-ee22-4300-90ce-9f51daa09528.jpg?1783906727",
+          "https://cards.scryfall.io/small/front/6/e/6ed06252-ee22-4300-90ce-9f51daa09528.jpg?1783906727"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/pa1/2/battle-at-the-bridge?utm_source=api"
+      },
+      "betor, ancestors voice": {
+        "name": "Betor, Ancestor's Voice",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "990b5e12-6e04-4832-9d64-87278f12cbda",
+        "mana_cost": "{2}{W}{B}{G}",
+        "oracle_text": "Flying, lifelink\nAt the beginning of your end step, put a number of +1/+1 counters on up to one other target creature you control equal to the amount of life you gained this turn. Return up to one target creature card with mana value less than or equal to the amount of life you lost this turn from your graveyard to the battlefield.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/2/e/2e261489-8dde-4594-8868-69f432f03d03.jpg?1783907191",
+          "https://cards.scryfall.io/large/front/2/e/2e261489-8dde-4594-8868-69f432f03d03.jpg?1783907191",
+          "https://cards.scryfall.io/small/front/2/e/2e261489-8dde-4594-8868-69f432f03d03.jpg?1783907191"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tdc/1/betor-ancestors-voice?utm_source=api"
+      },
+      "birds of paradise": {
+        "name": "Birds of Paradise",
+        "category": "G",
+        "rarity": "rare",
+        "oracle_id": "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+        "mana_cost": "{G}",
+        "oracle_text": "Flying\n{T}: Add one mana of any color.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/4/c/4c72e177-d95d-41df-91b3-4e489175b6aa.jpg?1783910712",
+          "https://cards.scryfall.io/large/front/4/c/4c72e177-d95d-41df-91b3-4e489175b6aa.jpg?1783910712",
+          "https://cards.scryfall.io/small/front/4/c/4c72e177-d95d-41df-91b3-4e489175b6aa.jpg?1783910712"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/blc/81/birds-of-paradise?utm_source=api"
+      },
+      "bladewing the risen": {
+        "name": "Bladewing the Risen",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "c22cc70a-9533-4bfc-b3ce-b2d43a73f0c1",
+        "mana_cost": "{3}{B}{B}{R}{R}",
+        "oracle_text": "Flying\nWhen Bladewing enters, you may return target Dragon permanent card from your graveyard to the battlefield.\n{B}{R}: Dragon creatures get +1/+1 until end of turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/1/0/10b93890-25e3-4bc9-9768-4adbcca19fcf.jpg?1783931241",
+          "https://cards.scryfall.io/large/front/1/0/10b93890-25e3-4bc9-9768-4adbcca19fcf.jpg?1783931241",
+          "https://cards.scryfall.io/small/front/1/0/10b93890-25e3-4bc9-9768-4adbcca19fcf.jpg?1783931241"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/pana/104/bladewing-the-risen?utm_source=api"
+      },
+      "boggart harbinger": {
+        "name": "Boggart Harbinger",
+        "category": "B",
+        "rarity": "uncommon",
+        "oracle_id": "56508ae7-6013-4149-8935-96b8d5091baa",
+        "mana_cost": "{2}{B}",
+        "oracle_text": "When this creature enters, you may search your library for a Goblin card, reveal it, then shuffle and put that card on top.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/8/e/8ea8d2b8-bcac-410d-aa5a-e4a74f7d5315.jpg?1783942893",
+          "https://cards.scryfall.io/large/front/8/e/8ea8d2b8-bcac-410d-aa5a-e4a74f7d5315.jpg?1783942893",
+          "https://cards.scryfall.io/small/front/8/e/8ea8d2b8-bcac-410d-aa5a-e4a74f7d5315.jpg?1783942893"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/lrw/102/boggart-harbinger?utm_source=api"
+      },
+      "borborygmos enraged": {
+        "name": "Borborygmos Enraged",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "b7505737-1fc8-4ee8-8b1d-5dde73b6a76d",
+        "mana_cost": "{4}{R}{R}{G}{G}",
+        "oracle_text": "Trample\nWhenever Borborygmos Enraged deals combat damage to a player, reveal the top three cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.\nDiscard a land card: Borborygmos Enraged deals 3 damage to any target.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/f/d/fd53c33a-8b87-4e69-9bbe-36de5a495717.jpg?1783906724",
+          "https://cards.scryfall.io/large/front/f/d/fd53c33a-8b87-4e69-9bbe-36de5a495717.jpg?1783906724",
+          "https://cards.scryfall.io/small/front/f/d/fd53c33a-8b87-4e69-9bbe-36de5a495717.jpg?1783906724"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/pa1/8/borborygmos-enraged?utm_source=api"
+      },
+      "boseiju, who shelters all": {
+        "name": "Boseiju, Who Shelters All",
+        "category": "L",
+        "rarity": "rare",
+        "oracle_id": "36937483-30cb-449a-8028-75017a124922",
+        "mana_cost": null,
+        "oracle_text": "Boseiju enters tapped.\n{T}, Pay 2 life: Add {C}. If that mana is spent on an instant or sorcery spell, that spell can't be countered.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/0/1/0180d9a8-992c-4d55-8ac4-33a587786993.jpg?1796776713",
+          "https://cards.scryfall.io/large/front/0/1/0180d9a8-992c-4d55-8ac4-33a587786993.jpg?1796776713",
+          "https://cards.scryfall.io/small/front/0/1/0180d9a8-992c-4d55-8ac4-33a587786993.jpg?1796776713"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/chk/273/boseiju-who-shelters-all?utm_source=api"
+      },
+      "breaking": {
+        "name": "Breaking // Entering",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "043370fd-9cfe-47ce-8019-e915cee1ae95",
+        "mana_cost": "{U}{B} // {4}{B}{R}",
+        "oracle_text": "Target player mills eight cards.\nFuse (You may cast one or both halves of this card from your hand.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/6/6/66724f4e-59dd-4c70-b09b-49947320e6d1.jpg?1796744503",
+          "https://cards.scryfall.io/large/front/6/6/66724f4e-59dd-4c70-b09b-49947320e6d1.jpg?1796744503",
+          "https://cards.scryfall.io/small/front/6/6/66724f4e-59dd-4c70-b09b-49947320e6d1.jpg?1796744503"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/dgm/124/breaking-entering?utm_source=api"
+      },
+      "burden of guilt": {
+        "name": "Burden of Guilt",
+        "category": "W",
+        "rarity": "common",
+        "oracle_id": "1ae88ba6-4973-45d1-a251-4d924ab4bc73",
+        "mana_cost": "{W}",
+        "oracle_text": "Enchant creature\n{1}: Tap enchanted creature.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/d/7/d7440288-6c55-4502-bf20-3c5b50a2de5a.jpg?1783940857",
+          "https://cards.scryfall.io/large/front/d/7/d7440288-6c55-4502-bf20-3c5b50a2de5a.jpg?1783940857",
+          "https://cards.scryfall.io/small/front/d/7/d7440288-6c55-4502-bf20-3c5b50a2de5a.jpg?1783940857"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/dka/4/burden-of-guilt?utm_source=api"
+      },
+      "carnifex demon": {
+        "name": "Carnifex Demon",
+        "category": "B",
+        "rarity": "rare",
+        "oracle_id": "527e4eec-0983-46a9-a4f7-451080200aea",
+        "mana_cost": "{4}{B}{B}",
+        "oracle_text": "Flying\nThis creature enters with two -1/-1 counters on it.\n{B}, Remove a -1/-1 counter from this creature: Put a -1/-1 counter on each other creature.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/0/d/0d02db50-315a-4b15-b9bd-7feb20e3bae0.jpg?1783930323",
+          "https://cards.scryfall.io/large/front/0/d/0d02db50-315a-4b15-b9bd-7feb20e3bae0.jpg?1783930323",
+          "https://cards.scryfall.io/small/front/0/d/0d02db50-315a-4b15-b9bd-7feb20e3bae0.jpg?1783930323"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ajmp/57/carnifex-demon?utm_source=api"
+      },
+      "cayth, famed mechanist": {
+        "name": "Cayth, Famed Mechanist",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "d18a014e-16a0-4641-9546-ff3729437eed",
+        "mana_cost": "{1}{U}{R}{W}",
+        "oracle_text": "Fabricate 1 (When this creature enters, put a +1/+1 counter on it or create a 1/1 colorless Servo artifact creature token.)\nOther nontoken creatures you control have fabricate 1.\n{2}, {T}: Choose one —\n• Populate.\n• Proliferate.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/f/5f8e6e5d-63d8-48c3-93a0-e7de1d75f5ca.jpg?1783911437",
+          "https://cards.scryfall.io/large/front/5/f/5f8e6e5d-63d8-48c3-93a0-e7de1d75f5ca.jpg?1783911437",
+          "https://cards.scryfall.io/small/front/5/f/5f8e6e5d-63d8-48c3-93a0-e7de1d75f5ca.jpg?1783911437"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/m3c/6/cayth-famed-mechanist?utm_source=api"
+      },
+      "celes, rune knight": {
+        "name": "Celes, Rune Knight",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "aea8345a-191d-4c62-8d15-a716a9934b66",
+        "mana_cost": "{1}{R}{W}{B}",
+        "oracle_text": "When Celes enters, discard any number of cards, then draw that many cards plus one.\nWhenever one or more other creatures you control enter, if one or more of them entered from a graveyard or was cast from a graveyard, put a +1/+1 counter on each creature you control.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/3/0/30584c53-533b-4dc7-b07c-8600164a99b3.jpg?1783906375",
+          "https://cards.scryfall.io/large/front/3/0/30584c53-533b-4dc7-b07c-8600164a99b3.jpg?1783906375",
+          "https://cards.scryfall.io/small/front/3/0/30584c53-533b-4dc7-b07c-8600164a99b3.jpg?1783906375"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/1/celes-rune-knight?utm_source=api"
+      },
+      "clavileño, first of the blessed": {
+        "name": "Clavileño, First of the Blessed",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "2b62a716-7831-4c76-8f2d-b99b04e33350",
+        "mana_cost": "{1}{W}{B}",
+        "oracle_text": "Whenever you attack, target attacking Vampire that isn't a Demon becomes a Demon in addition to its other types. It gains \"When this creature dies, draw a card and create a tapped 4/3 white and black Vampire Demon creature token with flying.\"",
+        "images": [
+          "https://cards.scryfall.io/normal/front/9/f/9f55b648-b1ec-407a-a0c7-7647755793d1.jpg?1783913936",
+          "https://cards.scryfall.io/large/front/9/f/9f55b648-b1ec-407a-a0c7-7647755793d1.jpg?1783913936",
+          "https://cards.scryfall.io/small/front/9/f/9f55b648-b1ec-407a-a0c7-7647755793d1.jpg?1783913936"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/lcc/2/clavile%C3%B1o-first-of-the-blessed?utm_source=api"
+      },
+      "cloud, ex-soldier": {
+        "name": "Cloud, Ex-SOLDIER",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "653f0452-5802-4639-86c2-1500c3964fcb",
+        "mana_cost": "{2}{R}{G}{W}",
+        "oracle_text": "Haste\nWhen Cloud enters, attach up to one target Equipment you control to it.\nWhenever Cloud attacks, draw a card for each equipped attacking creature you control. Then if Cloud has power 7 or greater, create two Treasure tokens.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/0/7/07b4e4f8-6a31-4533-be51-668ce3ddc84f.jpg?1783906375",
+          "https://cards.scryfall.io/large/front/0/7/07b4e4f8-6a31-4533-be51-668ce3ddc84f.jpg?1783906375",
+          "https://cards.scryfall.io/small/front/0/7/07b4e4f8-6a31-4533-be51-668ce3ddc84f.jpg?1783906375"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/2/cloud-ex-soldier?utm_source=api"
+      },
+      "coram, the undertaker": {
+        "name": "Coram, the Undertaker",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "51c511c0-783a-456d-a7e2-959f6e8ddfc8",
+        "mana_cost": "{1}{B}{R}{G}",
+        "oracle_text": "Coram gets +X/+0, where X is the greatest power among creature cards in all graveyards.\nWhenever Coram attacks, each player mills a card.\nDuring each of your turns, you may play a land and cast a spell from among cards in graveyards that were put there from libraries this turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/a/b/ab5cfb0c-8e95-4d2d-9e23-cf58c1c7e51c.jpg?1783911437",
+          "https://cards.scryfall.io/large/front/a/b/ab5cfb0c-8e95-4d2d-9e23-cf58c1c7e51c.jpg?1783911437",
+          "https://cards.scryfall.io/small/front/a/b/ab5cfb0c-8e95-4d2d-9e23-cf58c1c7e51c.jpg?1783911437"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/m3c/7/coram-the-undertaker?utm_source=api"
+      },
+      "crumbling vestige": {
+        "name": "Crumbling Vestige",
+        "category": "L",
+        "rarity": "common",
+        "oracle_id": "3c1fe86a-3696-4634-bc26-cd45846529ec",
+        "mana_cost": null,
+        "oracle_text": "This land enters tapped.\nWhen this land enters, add one mana of any color.\n{T}: Add {C}. ({C} represents colorless mana.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/d/4/d491c13c-43e3-4ca3-b888-4edd34dfe14a.jpg?1783937893",
+          "https://cards.scryfall.io/large/front/d/4/d491c13c-43e3-4ca3-b888-4edd34dfe14a.jpg?1783937893",
+          "https://cards.scryfall.io/small/front/d/4/d491c13c-43e3-4ca3-b888-4edd34dfe14a.jpg?1783937893"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ogw/170/crumbling-vestige?utm_source=api"
+      },
+      "cursed minotaur": {
+        "name": "Cursed Minotaur",
+        "category": "B",
+        "rarity": "common",
+        "oracle_id": "88b50194-bc39-47a6-968b-983553d89cf9",
+        "mana_cost": "{2}{B}",
+        "oracle_text": "Menace (This creature can't be blocked except by two or more creatures.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/a/3/a3990d2f-39d9-49f9-936f-1d40adcf295c.jpg?1783936509",
+          "https://cards.scryfall.io/large/front/a/3/a3990d2f-39d9-49f9-936f-1d40adcf295c.jpg?1783936509",
+          "https://cards.scryfall.io/small/front/a/3/a3990d2f-39d9-49f9-936f-1d40adcf295c.jpg?1783936509"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/akh/85/cursed-minotaur?utm_source=api"
+      },
+      "derevi, empyrial tactician": {
+        "name": "Derevi, Empyrial Tactician",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "afa49a09-146f-4439-850e-dd1938c93cef",
+        "mana_cost": "{G}{W}{U}",
+        "oracle_text": "Flying\nWhen Derevi enters and whenever a creature you control deals combat damage to a player, you may tap or untap target permanent.\n{1}{G}{W}{U}: Put Derevi onto the battlefield from the command zone.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/f/5f538b4e-6ad4-4d30-8699-88bcbde8bf69.jpg?1783910711",
+          "https://cards.scryfall.io/large/front/5/f/5f538b4e-6ad4-4d30-8699-88bcbde8bf69.jpg?1783910711",
+          "https://cards.scryfall.io/small/front/5/f/5f538b4e-6ad4-4d30-8699-88bcbde8bf69.jpg?1783910711"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/blc/87/derevi-empyrial-tactician?utm_source=api"
+      },
+      "disa the restless": {
+        "name": "Disa the Restless",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "283bfc53-afd3-4d21-b7d5-5baba4232422",
+        "mana_cost": "{2}{B}{R}{G}",
+        "oracle_text": "Whenever a Lhurgoyf permanent card is put into your graveyard from anywhere other than the battlefield, put it onto the battlefield.\nWhenever one or more creatures you control deal combat damage to a player, create a Tarmogoyf token.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/c/9/c976edeb-0fa1-4647-a16c-870d8a3c30c6.jpg?1783911438",
+          "https://cards.scryfall.io/large/front/c/9/c976edeb-0fa1-4647-a16c-870d8a3c30c6.jpg?1783911438",
+          "https://cards.scryfall.io/small/front/c/9/c976edeb-0fa1-4647-a16c-870d8a3c30c6.jpg?1783911438"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/m3c/1/disa-the-restless?utm_source=api"
+      },
+      "disciple of bolas": {
+        "name": "Disciple of Bolas",
+        "category": "B",
+        "rarity": "rare",
+        "oracle_id": "8f2c8498-5b10-4ec7-8678-598c90987556",
+        "mana_cost": "{3}{B}",
+        "oracle_text": "When this creature enters, sacrifice another creature. You gain X life and draw X cards, where X is that creature's power.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/c/4/c4dd57f8-27bc-4ad9-a79e-48a68af33b02.jpg?1783940496",
+          "https://cards.scryfall.io/large/front/c/4/c4dd57f8-27bc-4ad9-a79e-48a68af33b02.jpg?1783940496",
+          "https://cards.scryfall.io/small/front/c/4/c4dd57f8-27bc-4ad9-a79e-48a68af33b02.jpg?1783940496"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/m13/88/disciple-of-bolas?utm_source=api"
+      },
+      "duskmantle, house of shadow": {
+        "name": "Duskmantle, House of Shadow",
+        "category": "L",
+        "rarity": "uncommon",
+        "oracle_id": "67b2cd0c-ecc8-4129-b1ac-820c9924190c",
+        "mana_cost": null,
+        "oracle_text": "{T}: Add {C}.\n{U}{B}, {T}: Target player mills a card.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/2/d/2d3c85e2-58a5-4469-85ea-7e89268f310c.jpg?1783943591",
+          "https://cards.scryfall.io/large/front/2/d/2d3c85e2-58a5-4469-85ea-7e89268f310c.jpg?1783943591",
+          "https://cards.scryfall.io/small/front/2/d/2d3c85e2-58a5-4469-85ea-7e89268f310c.jpg?1783943591"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/rav/277/duskmantle-house-of-shadow?utm_source=api"
+      },
+      "elsha, threefold master": {
+        "name": "Elsha, Threefold Master",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "d8ccbd72-6429-43cb-a0a9-ab56e97a2d53",
+        "mana_cost": "{U}{R}{W}",
+        "oracle_text": "Trample\nProwess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nWhenever Elsha deals combat damage to a player, create that many 1/1 white Monk creature tokens with prowess.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/e/e/eee11606-5902-41d3-aec6-d6a3da01091b.jpg?1783907192",
+          "https://cards.scryfall.io/large/front/e/e/eee11606-5902-41d3-aec6-d6a3da01091b.jpg?1783907192",
+          "https://cards.scryfall.io/small/front/e/e/eee11606-5902-41d3-aec6-d6a3da01091b.jpg?1783907192"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tdc/2/elsha-threefold-master?utm_source=api"
+      },
+      "emet-selch of the third seat": {
+        "name": "Emet-Selch of the Third Seat",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "634475d9-a1d7-4146-9a37-645d3d162af1",
+        "mana_cost": "{2}{U}{B}",
+        "oracle_text": "Spells you cast from your graveyard cost {2} less to cast.\nWhenever one or more opponents lose life, you may cast target instant or sorcery card from your graveyard. If that spell would be put into your graveyard, exile it instead. Do this only once each turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/d/d/dd3141de-633e-48e3-a89f-a91339f5e882.jpg?1783906347",
+          "https://cards.scryfall.io/large/front/d/d/dd3141de-633e-48e3-a89f-a91339f5e882.jpg?1783906347",
+          "https://cards.scryfall.io/small/front/d/d/dd3141de-633e-48e3-a89f-a91339f5e882.jpg?1783906347"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/81/emet-selch-of-the-third-seat?utm_source=api"
+      },
+      "encroaching wastes": {
+        "name": "Encroaching Wastes",
+        "category": "L",
+        "rarity": "uncommon",
+        "oracle_id": "43144f06-079b-4515-a03a-01ea3e90d586",
+        "mana_cost": null,
+        "oracle_text": "{T}: Add {C}.\n{4}, {T}, Sacrifice this land: Destroy target nonbasic land.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/a/b/abfce47a-310a-4ca3-bd5b-746528415706.jpg?1783906724",
+          "https://cards.scryfall.io/large/front/a/b/abfce47a-310a-4ca3-bd5b-746528415706.jpg?1783906724",
+          "https://cards.scryfall.io/small/front/a/b/abfce47a-310a-4ca3-bd5b-746528415706.jpg?1783906724"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/pa1/10/encroaching-wastes?utm_source=api"
+      },
+      "eshki, temurs roar": {
+        "name": "Eshki, Temur's Roar",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "1b162dd3-3be6-406d-bf86-f7cc9eff098d",
+        "mana_cost": "{G}{U}{R}",
+        "oracle_text": "Whenever you cast a creature spell, put a +1/+1 counter on Eshki. If that spell's power is 4 or greater, draw a card. If that spell's power is 6 or greater, Eshki deals damage equal to Eshki's power to each opponent.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/f/f/ff9aa863-8773-452d-946c-ae334c632e11.jpg?1790528795",
+          "https://cards.scryfall.io/large/front/f/f/ff9aa863-8773-452d-946c-ae334c632e11.jpg?1790528795",
+          "https://cards.scryfall.io/small/front/f/f/ff9aa863-8773-452d-946c-ae334c632e11.jpg?1790528795"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tdc/3/eshki-temurs-roar?utm_source=api"
+      },
+      "estinien varlineau": {
+        "name": "Estinien Varlineau",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "29cf1dc2-3a6a-4a8b-8d61-4b6f0e74f271",
+        "mana_cost": "{2}{W}{B}",
+        "oracle_text": "Whenever you cast a noncreature spell, put a +1/+1 counter on Estinien Varlineau. It gains flying until end of turn.\nAt the beginning of your second main phase, you draw X cards and lose X life, where X is the number of your opponents who were dealt combat damage by Estinien Varlineau or a Dragon this turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/7/8/7812c768-8417-4689-9a51-f577c1cf5dc0.jpg?1783906346",
+          "https://cards.scryfall.io/large/front/7/8/7812c768-8417-4689-9a51-f577c1cf5dc0.jpg?1783906346",
+          "https://cards.scryfall.io/small/front/7/8/7812c768-8417-4689-9a51-f577c1cf5dc0.jpg?1783906346"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/82/estinien-varlineau?utm_source=api"
+      },
+      "evolutionary leap": {
+        "name": "Evolutionary Leap",
+        "category": "G",
+        "rarity": "rare",
+        "oracle_id": "44cf5ef4-2b0f-4d9d-bf87-8835424721d0",
+        "mana_cost": "{1}{G}",
+        "oracle_text": "{G}, Sacrifice a creature: Reveal cards from the top of your library until you reveal a creature card. Put that card into your hand and the rest on the bottom of your library in a random order.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/c/2/c27f3193-3083-409e-99d8-10f5b1afe9f1.jpg?1783938323",
+          "https://cards.scryfall.io/large/front/c/2/c27f3193-3083-409e-99d8-10f5b1afe9f1.jpg?1783938323",
+          "https://cards.scryfall.io/small/front/c/2/c27f3193-3083-409e-99d8-10f5b1afe9f1.jpg?1783938323"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ori/176/evolutionary-leap?utm_source=api"
+      },
+      "felothar the steadfast": {
+        "name": "Felothar the Steadfast",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "2b3f791a-d672-46fb-a03a-96e19f2c3121",
+        "mana_cost": "{1}{W}{B}{G}",
+        "oracle_text": "Each creature you control assigns combat damage equal to its toughness rather than its power.\nCreatures you control can attack as though they didn't have defender.\n{3}, {T}, Sacrifice another creature: Draw cards equal to the sacrificed creature's toughness, then discard cards equal to its power.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/2/c/2c3549f6-25df-4ea7-84ad-922ccd4af6b2.jpg?1783907190",
+          "https://cards.scryfall.io/large/front/2/c/2c3549f6-25df-4ea7-84ad-922ccd4af6b2.jpg?1783907190",
+          "https://cards.scryfall.io/small/front/2/c/2c3549f6-25df-4ea7-84ad-922ccd4af6b2.jpg?1783907190"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tdc/4/felothar-the-steadfast?utm_source=api"
+      },
+      "ferrafor, young yew": {
+        "name": "Ferrafor, Young Yew",
+        "category": "G",
+        "rarity": "rare",
+        "oracle_id": "a46f9136-b904-403e-b263-e99c9a2fe2ec",
+        "mana_cost": "{6}{G}",
+        "oracle_text": "When Ferrafor enters, create a number of 1/1 green Saproling creature tokens equal to the number of counters among creatures target player controls.\n{T}: Double the number of each kind of counter on target creature.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/d/6/d6313ef4-c1a0-4315-8db9-a3666e49daa8.jpg?1783904601",
+          "https://cards.scryfall.io/large/front/d/6/d6313ef4-c1a0-4315-8db9-a3666e49daa8.jpg?1783904601",
+          "https://cards.scryfall.io/small/front/d/6/d6313ef4-c1a0-4315-8db9-a3666e49daa8.jpg?1783904601"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ecc/16/ferrafor-young-yew?utm_source=api"
+      },
+      "flubs, the fool": {
+        "name": "Flubs, the Fool",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "29356966-652d-4456-84c8-7aeab5fc8d05",
+        "mana_cost": "{G}{U}{R}",
+        "oracle_text": "You may play an additional land on each of your turns.\nWhenever you play a land or cast a spell, draw a card if you have no cards in hand. Otherwise, discard a card.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/4/1/41e58eb8-e5b9-4ef6-be1f-00e28cebb998.jpg?1783910621",
+          "https://cards.scryfall.io/large/front/4/1/41e58eb8-e5b9-4ef6-be1f-00e28cebb998.jpg?1783910621",
+          "https://cards.scryfall.io/small/front/4/1/41e58eb8-e5b9-4ef6-be1f-00e28cebb998.jpg?1783910621"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/blc/356/flubs-the-fool?utm_source=api"
+      },
+      "frodo, adventurous hobbit": {
+        "name": "Frodo, Adventurous Hobbit",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "58ee8c10-7be8-4889-944d-13cae0a4166d",
+        "mana_cost": "{W}{B}",
+        "oracle_text": "Partner with Sam, Loyal Attendant\nVigilance\nWhenever Frodo attacks, if you gained 3 or more life this turn, the Ring tempts you. Then if Frodo is your Ring-bearer and the Ring has tempted you two or more times this game, draw a card.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/3/2/328df403-7428-4b17-bdd1-9759fc0f32d8.jpg?1783916041",
+          "https://cards.scryfall.io/large/front/3/2/328df403-7428-4b17-bdd1-9759fc0f32d8.jpg?1783916041",
+          "https://cards.scryfall.io/small/front/3/2/328df403-7428-4b17-bdd1-9759fc0f32d8.jpg?1783916041"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ltc/2/frodo-adventurous-hobbit?utm_source=api"
+      },
+      "goblin piledriver": {
+        "name": "Goblin Piledriver",
+        "category": "R",
+        "rarity": "rare",
+        "oracle_id": "4d74d12b-1ffb-482f-8bac-635a8d4d32e9",
+        "mana_cost": "{1}{R}",
+        "oracle_text": "Protection from blue (This creature can't be blocked, targeted, dealt damage, or enchanted by anything blue.)\nWhenever this creature attacks, it gets +2/+0 until end of turn for each other attacking Goblin.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/4/b/4b332e3d-dcf4-4f62-8130-124ec5d23b90.jpg?1783938329",
+          "https://cards.scryfall.io/large/front/4/b/4b332e3d-dcf4-4f62-8130-124ec5d23b90.jpg?1783938329",
+          "https://cards.scryfall.io/small/front/4/b/4b332e3d-dcf4-4f62-8130-124ec5d23b90.jpg?1783938329"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ori/151/goblin-piledriver?utm_source=api"
+      },
+      "gonti, canny acquisitor": {
+        "name": "Gonti, Canny Acquisitor",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "7923ef4a-b1be-4f6a-b17b-4eab101390de",
+        "mana_cost": "{2}{B}{G}{U}",
+        "oracle_text": "Spells you cast but don't own cost {1} less to cast.\nWhenever one or more creatures you control deal combat damage to a player, look at the top card of that player's library, then exile it face down. You may play that card for as long as it remains exiled, and mana of any type can be spent to cast that spell.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/0/3/03a7e79f-625a-49ac-9cb1-e1fe5f51f5a0.jpg?1783911972",
+          "https://cards.scryfall.io/large/front/0/3/03a7e79f-625a-49ac-9cb1-e1fe5f51f5a0.jpg?1783911972",
+          "https://cards.scryfall.io/small/front/0/3/03a7e79f-625a-49ac-9cb1-e1fe5f51f5a0.jpg?1783911972"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/otc/1/gonti-canny-acquisitor?utm_source=api"
+      },
+      "goro-goro and satoru": {
+        "name": "Goro-Goro and Satoru",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "854bdd4a-d549-41d5-af43-0e2154ed017e",
+        "mana_cost": "{U}{B}{R}",
+        "oracle_text": "Whenever one or more creatures you control that entered this turn deal combat damage to a player, create a 5/5 red Dragon Spirit creature token with flying.\n{1}{R}: Creatures you control gain haste until end of turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/b/5b661b53-2e58-4dcc-9100-fc00e0fdb606.jpg?1783917081",
+          "https://cards.scryfall.io/large/front/5/b/5b661b53-2e58-4dcc-9100-fc00e0fdb606.jpg?1783917081",
+          "https://cards.scryfall.io/small/front/5/b/5b661b53-2e58-4dcc-9100-fc00e0fdb606.jpg?1783917081"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/moc/445/goro-goro-and-satoru?utm_source=api"
+      },
+      "graha tia, scion reborn": {
+        "name": "G'raha Tia, Scion Reborn",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "f558c758-8f12-45f9-8683-eee33ba1fb0d",
+        "mana_cost": "{W}{U}{B}",
+        "oracle_text": "Lifelink\nThrow Wide the Gates — Whenever you cast a noncreature spell, you may pay X life, where X is that spell's mana value. If you do, create a 1/1 colorless Hero creature token and put X +1/+1 counters on it. Do this only once each turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/f/9/f90eb8ef-ad70-4d6c-9958-e6153f8599bc.jpg?1783906373",
+          "https://cards.scryfall.io/large/front/f/9/f90eb8ef-ad70-4d6c-9958-e6153f8599bc.jpg?1783906373",
+          "https://cards.scryfall.io/small/front/f/9/f90eb8ef-ad70-4d6c-9958-e6153f8599bc.jpg?1783906373"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/3/graha-tia-scion-reborn?utm_source=api"
+      },
+      "greensleeves, maro-sorcerer": {
+        "name": "Greensleeves, Maro-Sorcerer",
+        "category": "G",
+        "rarity": "mythic",
+        "oracle_id": "2ac2d483-2d2a-4912-8db4-04a5a2080831",
+        "mana_cost": "{3}{G}{G}",
+        "oracle_text": "Protection from planeswalkers and from Wizards\nGreensleeves's power and toughness are each equal to the number of lands you control.\nLandfall — Whenever a land you control enters, create a 3/3 green Badger creature token.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/0/9/0969d7f3-cec5-4118-adb1-ff957eedf6ab.jpg?1783921467",
+          "https://cards.scryfall.io/large/front/0/9/0969d7f3-cec5-4118-adb1-ff957eedf6ab.jpg?1783921467",
+          "https://cards.scryfall.io/small/front/0/9/0969d7f3-cec5-4118-adb1-ff957eedf6ab.jpg?1783921467"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/dmc/27/greensleeves-maro-sorcerer?utm_source=api"
+      },
+      "hanna, ships navigator": {
+        "name": "Hanna, Ship's Navigator",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "3b008c71-e2a0-4f56-83d3-655c5dd58e0e",
+        "mana_cost": "{1}{W}{U}",
+        "oracle_text": "{1}{W}{U}, {T}: Return target artifact or enchantment card from your graveyard to your hand.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/d/2/d29ce094-e373-42b8-8540-8fde33f8a2a4.jpg?1783930801",
+          "https://cards.scryfall.io/large/front/d/2/d29ce094-e373-42b8-8540-8fde33f8a2a4.jpg?1783930801",
+          "https://cards.scryfall.io/small/front/d/2/d29ce094-e373-42b8-8540-8fde33f8a2a4.jpg?1783930801"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/pana/105/hanna-ships-navigator?utm_source=api"
+      },
+      "hashaton, scarabs fist": {
+        "name": "Hashaton, Scarab's Fist",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "db266661-f783-4907-9e52-6963eec05431",
+        "mana_cost": "{W}{B}",
+        "oracle_text": "Whenever you discard a creature card, you may pay {2}{U}. If you do, create a tapped token that's a copy of that card, except it's a 4/4 black Zombie.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/0/2/02645651-cd55-4bd0-8a4d-fa257270a0e0.jpg?1783907754",
+          "https://cards.scryfall.io/large/front/0/2/02645651-cd55-4bd0-8a4d-fa257270a0e0.jpg?1783907754",
+          "https://cards.scryfall.io/small/front/0/2/02645651-cd55-4bd0-8a4d-fa257270a0e0.jpg?1783907754"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/drc/1/hashaton-scarabs-fist?utm_source=api"
+      },
+      "hearthhull, the worldseed": {
+        "name": "Hearthhull, the Worldseed",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "8d6f82d9-5c5b-4c41-8857-c0936f2d894c",
+        "mana_cost": "{1}{B}{R}{G}",
+        "oracle_text": "Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)\n2+ | {1}, {T}, Sacrifice a land: Draw two cards. You may play an additional land this turn.\n8+ | Flying, vigilance, haste\nWhenever you sacrifice a land, each opponent loses 2 life.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/6/b/6b913e79-a9f6-44d4-bb37-c4f6f66b8151.jpg?1783906067",
+          "https://cards.scryfall.io/large/front/6/b/6b913e79-a9f6-44d4-bb37-c4f6f66b8151.jpg?1783906067",
+          "https://cards.scryfall.io/small/front/6/b/6b913e79-a9f6-44d4-bb37-c4f6f66b8151.jpg?1783906067"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/eoc/1/hearthhull-the-worldseed?utm_source=api"
+      },
+      "ink-eyes, servant of oni": {
+        "name": "Ink-Eyes, Servant of Oni",
+        "category": "B",
+        "rarity": "rare",
+        "oracle_id": "5d520476-740a-4005-801e-472b24fa6497",
+        "mana_cost": "{4}{B}{B}",
+        "oracle_text": "Ninjutsu {3}{B}{B} ({3}{B}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)\nWhenever Ink-Eyes deals combat damage to a player, you may put target creature card from that player's graveyard onto the battlefield under your control.\n{1}{B}: Regenerate Ink-Eyes.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/2/e/2e8a6a7e-7628-4cd8-ac5b-f3be93caaf81.jpg?1783910713",
+          "https://cards.scryfall.io/large/front/2/e/2e8a6a7e-7628-4cd8-ac5b-f3be93caaf81.jpg?1783910713",
+          "https://cards.scryfall.io/small/front/2/e/2e8a6a7e-7628-4cd8-ac5b-f3be93caaf81.jpg?1783910713"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/blc/77/ink-eyes-servant-of-oni?utm_source=api"
+      },
+      "inspirit, flagship vessel": {
+        "name": "Inspirit, Flagship Vessel",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "554df866-3dbb-4811-8573-6033481591aa",
+        "mana_cost": "{U}{R}{W}",
+        "oracle_text": "Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)\n1+ | At the beginning of combat on your turn, put your choice of a +1/+1 counter or two charge counters on up to one other target artifact.\n8+ | Flying\nOther artifacts you control have hexproof and indestructible.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/4/6/46900ec7-eb18-45c4-8e90-a48b665cfdee.jpg?1783906067",
+          "https://cards.scryfall.io/large/front/4/6/46900ec7-eb18-45c4-8e90-a48b665cfdee.jpg?1783906067",
+          "https://cards.scryfall.io/small/front/4/6/46900ec7-eb18-45c4-8e90-a48b665cfdee.jpg?1783906067"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/eoc/2/inspirit-flagship-vessel?utm_source=api"
+      },
+      "ixidor, reality sculptor": {
+        "name": "Ixidor, Reality Sculptor",
+        "category": "U",
+        "rarity": "rare",
+        "oracle_id": "90b98aa7-c8d0-4853-887c-164f8160c3f3",
+        "mana_cost": "{3}{U}{U}",
+        "oracle_text": "Face-down creatures get +1/+1.\n{2}{U}: Turn target face-down creature face up.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/3/1/314d5e89-55f7-42b4-af19-d4d0f499a265.jpg?1783945082",
+          "https://cards.scryfall.io/large/front/3/1/314d5e89-55f7-42b4-af19-d4d0f499a265.jpg?1783945082",
+          "https://cards.scryfall.io/small/front/3/1/314d5e89-55f7-42b4-af19-d4d0f499a265.jpg?1783945082"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ons/89/ixidor-reality-sculptor?utm_source=api"
+      },
+      "jace, the mind sculptor": {
+        "name": "Jace, the Mind Sculptor",
+        "category": "U",
+        "rarity": "mythic",
+        "oracle_id": "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+        "mana_cost": "{2}{U}{U}",
+        "oracle_text": "+2: Look at the top card of target player's library. You may put that card on the bottom of that player's library.\n0: Draw three cards, then put two cards from your hand on top of your library in any order.\n−1: Return target creature to its owner's hand.\n−12: Exile all cards from target player's library, then that player shuffles their hand into their library.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/c/b/cbe639bb-5797-4bec-b55b-aed296337e92.jpg?1783910714",
+          "https://cards.scryfall.io/large/front/c/b/cbe639bb-5797-4bec-b55b-aed296337e92.jpg?1783910714",
+          "https://cards.scryfall.io/small/front/c/b/cbe639bb-5797-4bec-b55b-aed296337e92.jpg?1783910714"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/blc/75/jace-the-mind-sculptor?utm_source=api"
+      },
+      "jyoti, moag ancient": {
+        "name": "Jyoti, Moag Ancient",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "67f0cef6-8ef4-4c39-b306-2b580036894e",
+        "mana_cost": "{2}{G}{U}",
+        "oracle_text": "When Jyoti enters, create a 1/1 green Forest Dryad land creature token for each time you've cast your commander from the command zone this game. (They're affected by summoning sickness.)\nAt the beginning of each combat, land creatures you control get +X/+X until end of turn, where X is Jyoti's power.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/9/d/9d2cb8d1-6aaa-487f-bf5a-89d657c0f37e.jpg?1783911437",
+          "https://cards.scryfall.io/large/front/9/d/9d2cb8d1-6aaa-487f-bf5a-89d657c0f37e.jpg?1783911437",
+          "https://cards.scryfall.io/small/front/9/d/9d2cb8d1-6aaa-487f-bf5a-89d657c0f37e.jpg?1783911437"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/m3c/8/jyoti-moag-ancient?utm_source=api"
+      },
+      "katilda and lier": {
+        "name": "Katilda and Lier",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "1990012e-2a92-4e76-917a-f90fb7a4ed66",
+        "mana_cost": "{G}{W}{U}",
+        "oracle_text": "Whenever you cast a Human spell, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost. (You may cast that card from your graveyard for its flashback cost. Then exile it.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/3/a/3a30ee96-00a0-4da9-a2e3-f87dedf2698f.jpg?1783917078",
+          "https://cards.scryfall.io/large/front/3/a/3a30ee96-00a0-4da9-a2e3-f87dedf2698f.jpg?1783917078",
+          "https://cards.scryfall.io/small/front/3/a/3a30ee96-00a0-4da9-a2e3-f87dedf2698f.jpg?1783917078"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/moc/446/katilda-and-lier?utm_source=api"
+      },
+      "kazuuls toll collector": {
+        "name": "Kazuul's Toll Collector",
+        "category": "R",
+        "rarity": "uncommon",
+        "oracle_id": "3b0694ff-aa92-4a2e-a366-69fdf5a57c4b",
+        "mana_cost": "{2}{R}",
+        "oracle_text": "{0}: Attach target Equipment you control to this creature. Activate only as a sorcery.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/9/c/9cca7958-1c9d-410a-885e-06373772beaf.jpg?1783906725",
+          "https://cards.scryfall.io/large/front/9/c/9cca7958-1c9d-410a-885e-06373772beaf.jpg?1783906725",
+          "https://cards.scryfall.io/small/front/9/c/9cca7958-1c9d-410a-885e-06373772beaf.jpg?1783906725"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/pa1/5/kazuuls-toll-collector?utm_source=api"
+      },
+      "kilo, apogee mind": {
+        "name": "Kilo, Apogee Mind",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "7a884166-de5a-43ba-8855-4999f39f2059",
+        "mana_cost": "{U}{R}{W}",
+        "oracle_text": "Haste\nWhenever Kilo becomes tapped, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/3/0/307a859e-eb80-4af6-b731-92e4767b5100.jpg?1783906067",
+          "https://cards.scryfall.io/large/front/3/0/307a859e-eb80-4af6-b731-92e4767b5100.jpg?1783906067",
+          "https://cards.scryfall.io/small/front/3/0/307a859e-eb80-4af6-b731-92e4767b5100.jpg?1783906067"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/eoc/3/kilo-apogee-mind?utm_source=api"
+      },
+      "kotis, sibsig champion": {
+        "name": "Kotis, Sibsig Champion",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "0177b410-b559-491f-b393-ac3ed774653c",
+        "mana_cost": "{B}{G}{U}",
+        "oracle_text": "Once during each of your turns, you may cast a creature spell from your graveyard by exiling three other cards from your graveyard in addition to paying its other costs.\nWhenever one or more creatures you control enter, if one or more of them entered from a graveyard or was cast from a graveyard, put two +1/+1 counters on Kotis.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/b/9/b9ea2e9c-c1c7-4870-877a-023118909f56.jpg?1783907189",
+          "https://cards.scryfall.io/large/front/b/9/b9ea2e9c-c1c7-4870-877a-023118909f56.jpg?1783907189",
+          "https://cards.scryfall.io/small/front/b/9/b9ea2e9c-c1c7-4870-877a-023118909f56.jpg?1783907189"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tdc/5/kotis-sibsig-champion?utm_source=api"
+      },
+      "kuldotha rebirth": {
+        "name": "Kuldotha Rebirth",
+        "category": "R",
+        "rarity": "common",
+        "oracle_id": "f3e28778-0149-4dbd-badb-ba5aeacacd76",
+        "mana_cost": "{R}",
+        "oracle_text": "As an additional cost to cast this spell, sacrifice an artifact.\nCreate three 1/1 red Goblin creature tokens.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/7/e/7ee07266-a95d-4cd8-9863-1664922e9490.jpg?1783941723",
+          "https://cards.scryfall.io/large/front/7/e/7ee07266-a95d-4cd8-9863-1664922e9490.jpg?1783941723",
+          "https://cards.scryfall.io/small/front/7/e/7ee07266-a95d-4cd8-9863-1664922e9490.jpg?1783941723"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/som/96/kuldotha-rebirth?utm_source=api"
+      },
+      "kwain, itinerant meddler": {
+        "name": "Kwain, Itinerant Meddler",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "ce6a85b5-e249-4582-a6be-ce200da5fd53",
+        "mana_cost": "{W}{U}",
+        "oracle_text": "{T}: Each player may draw a card, then each player who drew a card this way gains 1 life.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/9/4/941f5231-5620-45e5-9f00-a7f64f0385dc.jpg?1783910708",
+          "https://cards.scryfall.io/large/front/9/4/941f5231-5620-45e5-9f00-a7f64f0385dc.jpg?1783910708",
+          "https://cards.scryfall.io/small/front/9/4/941f5231-5620-45e5-9f00-a7f64f0385dc.jpg?1783910708"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/blc/90/kwain-itinerant-meddler?utm_source=api"
+      },
+      "leatherback baloth": {
+        "name": "Leatherback Baloth",
+        "category": "G",
+        "rarity": "uncommon",
+        "oracle_id": "0ee14128-3bec-4b65-8ee4-619337d4ed45",
+        "mana_cost": "{G}{G}{G}",
+        "oracle_text": null,
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/5/55f97b4c-42c7-4986-a150-0b8de11f0537.jpg?1783942043",
+          "https://cards.scryfall.io/large/front/5/5/55f97b4c-42c7-4986-a150-0b8de11f0537.jpg?1783942043",
+          "https://cards.scryfall.io/small/front/5/5/55f97b4c-42c7-4986-a150-0b8de11f0537.jpg?1783942043"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/wwk/107/leatherback-baloth?utm_source=api"
+      },
+      "legolass quick reflexes": {
+        "name": "Legolas's Quick Reflexes",
+        "category": "G",
+        "rarity": "rare",
+        "oracle_id": "59154c04-6bc5-4b95-af1f-6de5fed05649",
+        "mana_cost": "{G}",
+        "oracle_text": "Split second (As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)\nUntap target creature. Until end of turn, it gains reach, hexproof, and \"Whenever this creature becomes tapped, it deals damage equal to its power to up to one target creature.\"",
+        "images": [
+          "https://cards.scryfall.io/normal/front/8/5/851c0167-04ba-4d15-b0fa-c211bd8826f1.jpg?1783914204",
+          "https://cards.scryfall.io/large/front/8/5/851c0167-04ba-4d15-b0fa-c211bd8826f1.jpg?1783914204",
+          "https://cards.scryfall.io/small/front/8/5/851c0167-04ba-4d15-b0fa-c211bd8826f1.jpg?1783914204"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ltc/493/legolass-quick-reflexes?utm_source=api"
+      },
+      "leonin relic-warder": {
+        "name": "Leonin Relic-Warder",
+        "category": "W",
+        "rarity": "uncommon",
+        "oracle_id": "8e720216-a980-4a34-8aef-62ac3ef15a6e",
+        "mana_cost": "{W}{W}",
+        "oracle_text": "When this creature enters, you may exile target artifact or enchantment.\nWhen this creature leaves the battlefield, return the exiled card to the battlefield under its owner's control.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/d/d/dd0900e1-df78-466d-b747-33f22c273d67.jpg?1783941392",
+          "https://cards.scryfall.io/large/front/d/d/dd0900e1-df78-466d-b747-33f22c273d67.jpg?1783941392",
+          "https://cards.scryfall.io/small/front/d/d/dd0900e1-df78-466d-b747-33f22c273d67.jpg?1783941392"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/mbs/10/leonin-relic-warder?utm_source=api"
+      },
+      "lightning greaves": {
+        "name": "Lightning Greaves",
+        "category": "C",
+        "rarity": "uncommon",
+        "oracle_id": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+        "mana_cost": "{2}",
+        "oracle_text": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+        "images": [
+          "https://cards.scryfall.io/normal/front/3/0/3008696b-f89c-40e3-a437-22c95ef337fb.jpg?1783915895",
+          "https://cards.scryfall.io/large/front/3/0/3008696b-f89c-40e3-a437-22c95ef337fb.jpg?1783915895",
+          "https://cards.scryfall.io/small/front/3/0/3008696b-f89c-40e3-a437-22c95ef337fb.jpg?1783915895"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ltc/281/lightning-greaves?utm_source=api"
+      },
+      "lightning serpent": {
+        "name": "Lightning Serpent",
+        "category": "R",
+        "rarity": "rare",
+        "oracle_id": "d07b4bb6-0c8d-44ea-a5b3-eeb6e36f3631",
+        "mana_cost": "{X}{R}",
+        "oracle_text": "Trample, haste\nThis creature enters with X +1/+0 counters on it.\nAt the beginning of the end step, sacrifice this creature.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/8/2/826e3183-9e72-478f-a5f3-a28bf7aad014.jpg?1783930321",
+          "https://cards.scryfall.io/large/front/8/2/826e3183-9e72-478f-a5f3-a28bf7aad014.jpg?1783930321",
+          "https://cards.scryfall.io/small/front/8/2/826e3183-9e72-478f-a5f3-a28bf7aad014.jpg?1783930321"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ajmp/88/lightning-serpent?utm_source=api"
+      },
+      "locke, treasure hunter": {
+        "name": "Locke, Treasure Hunter",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "a800bec4-bacc-43f9-a773-dd795959935b",
+        "mana_cost": "{1}{B}{R}",
+        "oracle_text": "Locke can't be blocked by creatures with greater power.\nMug — Whenever Locke attacks, each player mills a card. If a land card was milled this way, create a Treasure token. Until end of turn, you may cast a spell from among those cards.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/4/2/42cd66f2-0704-4c8e-b5de-6df93f4a8bed.jpg?1783906344",
+          "https://cards.scryfall.io/large/front/4/2/42cd66f2-0704-4c8e-b5de-6df93f4a8bed.jpg?1783906344",
+          "https://cards.scryfall.io/small/front/4/2/42cd66f2-0704-4c8e-b5de-6df93f4a8bed.jpg?1783906344"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/87/locke-treasure-hunter?utm_source=api"
+      },
+      "lulu, stern guardian": {
+        "name": "Lulu, Stern Guardian",
+        "category": "U",
+        "rarity": "rare",
+        "oracle_id": "969fa9b9-161f-461e-8878-9ebcff5a2669",
+        "mana_cost": "{2}{U}",
+        "oracle_text": "Whenever an opponent attacks you, choose target creature attacking you. Put a stun counter on that creature.\n{3}{U}: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/9/c/9c0b1d5d-2b10-4dde-bb95-8cbf780cca97.jpg?1783906362",
+          "https://cards.scryfall.io/large/front/9/c/9c0b1d5d-2b10-4dde-bb95-8cbf780cca97.jpg?1783906362",
+          "https://cards.scryfall.io/small/front/9/c/9c0b1d5d-2b10-4dde-bb95-8cbf780cca97.jpg?1783906362"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/38/lulu-stern-guardian?utm_source=api"
+      },
+      "mad auntie": {
+        "name": "Mad Auntie",
+        "category": "B",
+        "rarity": "rare",
+        "oracle_id": "b582b696-17fa-4eea-8124-293f9bd3a208",
+        "mana_cost": "{2}{B}",
+        "oracle_text": "Other Goblin creatures you control get +1/+1.\n{T}: Regenerate another target Goblin.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/3/9/39b1655b-ab0a-40d9-8d4d-55d13310ede1.jpg?1783942887",
+          "https://cards.scryfall.io/large/front/3/9/39b1655b-ab0a-40d9-8d4d-55d13310ede1.jpg?1783942887",
+          "https://cards.scryfall.io/small/front/3/9/39b1655b-ab0a-40d9-8d4d-55d13310ede1.jpg?1783942887"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/lrw/123/mad-auntie?utm_source=api"
+      },
+      "magmatic insight": {
+        "name": "Magmatic Insight",
+        "category": "R",
+        "rarity": "uncommon",
+        "oracle_id": "6a9031b6-3f4d-4a36-90e1-ac77b8518cee",
+        "mana_cost": "{R}",
+        "oracle_text": "As an additional cost to cast this spell, discard a land card.\nDraw two cards.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/4/3/4306145b-2449-42e9-a282-dad88701b103.jpg?1783906726",
+          "https://cards.scryfall.io/large/front/4/3/4306145b-2449-42e9-a282-dad88701b103.jpg?1783906726",
+          "https://cards.scryfall.io/small/front/4/3/4306145b-2449-42e9-a282-dad88701b103.jpg?1783906726"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/pa1/3/magmatic-insight?utm_source=api"
+      },
+      "mass hysteria": {
+        "name": "Mass Hysteria",
+        "category": "R",
+        "rarity": "rare",
+        "oracle_id": "4500131b-7417-4f30-a1b0-97d51b2e6458",
+        "mana_cost": "{R}",
+        "oracle_text": "All creatures have haste.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/1/4/1431354a-fcfa-4f67-a822-6dcc4d13ac3f.jpg?1783944539",
+          "https://cards.scryfall.io/large/front/1/4/1431354a-fcfa-4f67-a822-6dcc4d13ac3f.jpg?1783944539",
+          "https://cards.scryfall.io/small/front/1/4/1431354a-fcfa-4f67-a822-6dcc4d13ac3f.jpg?1783944539"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/mrd/99/mass-hysteria?utm_source=api"
+      },
+      "mog, moogle warrior": {
+        "name": "Mog, Moogle Warrior",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "f18cce8c-8fb6-49a7-8f79-2529c0ee3ecc",
+        "mana_cost": "{1}{R}{W}",
+        "oracle_text": "Lifelink\nDance — At the beginning of your end step, each player may discard a card. Each player who discarded a card this way draws a card. If a creature card was discarded this way, you create a 1/2 white Moogle creature token with lifelink. Then if a noncreature card was discarded this way, put a +1/+1 counter on each Moogle you control.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/e/9/e9cb8ac9-64a0-455d-a8dd-1579ee321bbd.jpg?1783906344",
+          "https://cards.scryfall.io/large/front/e/9/e9cb8ac9-64a0-455d-a8dd-1579ee321bbd.jpg?1783906344",
+          "https://cards.scryfall.io/small/front/e/9/e9cb8ac9-64a0-455d-a8dd-1579ee321bbd.jpg?1783906344"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/89/mog-moogle-warrior?utm_source=api"
+      },
+      "molten psyche": {
+        "name": "Molten Psyche",
+        "category": "R",
+        "rarity": "rare",
+        "oracle_id": "6f98c1eb-0f52-4d21-a266-e8d52f98c1b3",
+        "mana_cost": "{1}{R}{R}",
+        "oracle_text": "Each player shuffles the cards from their hand into their library, then draws that many cards.\nMetalcraft — If you control three or more artifacts, Molten Psyche deals damage to each opponent equal to the number of cards that player has drawn this turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/7/57e2382d-1f27-40d1-b809-c188c19ebc72.jpg?1783941723",
+          "https://cards.scryfall.io/large/front/5/7/57e2382d-1f27-40d1-b809-c188c19ebc72.jpg?1783941723",
+          "https://cards.scryfall.io/small/front/5/7/57e2382d-1f27-40d1-b809-c188c19ebc72.jpg?1783941723"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/som/98/molten-psyche?utm_source=api"
+      },
+      "monologue tax": {
+        "name": "Monologue Tax",
+        "category": "W",
+        "rarity": "rare",
+        "oracle_id": "ace8e88e-ca6a-4bdf-8c6d-1b914fc00259",
+        "mana_cost": "{2}{W}",
+        "oracle_text": "Whenever an opponent casts their second spell each turn, you create a Treasure token.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/e/9/e9449f23-6a14-453b-8bb6-5cf85ed7a851.jpg?1783927608",
+          "https://cards.scryfall.io/large/front/e/9/e9449f23-6a14-453b-8bb6-5cf85ed7a851.jpg?1783927608",
+          "https://cards.scryfall.io/small/front/e/9/e9449f23-6a14-453b-8bb6-5cf85ed7a851.jpg?1783927608"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/c21/19/monologue-tax?utm_source=api"
+      },
+      "murderous redcap": {
+        "name": "Murderous Redcap",
+        "category": "M",
+        "rarity": "uncommon",
+        "oracle_id": "a498bc70-36e7-4454-bc44-906893df38b8",
+        "mana_cost": "{2}{B/R}{B/R}",
+        "oracle_text": "When this creature enters, it deals damage equal to its power to any target.\nPersist (When this creature dies, if it had no -1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/f/5f7171f0-7d42-47c9-ab46-93c2bb42c914.jpg?1783942725",
+          "https://cards.scryfall.io/large/front/5/f/5f7171f0-7d42-47c9-ab46-93c2bb42c914.jpg?1783942725",
+          "https://cards.scryfall.io/small/front/5/f/5f7171f0-7d42-47c9-ab46-93c2bb42c914.jpg?1783942725"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/shm/192/murderous-redcap?utm_source=api"
+      },
+      "mystery key": {
+        "name": "Mystery Key",
+        "category": "U",
+        "rarity": "uncommon",
+        "oracle_id": "6a1e0dfd-2dd1-4372-966e-e28b48ae0115",
+        "mana_cost": "{1}{U}",
+        "oracle_text": "When equipped creature deals combat damage to a player, sacrifice this Equipment. If you do, draw three cards.\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/8/8/8894a0f5-2e1d-474f-9400-bdaa91b19fda.jpg?1783922781",
+          "https://cards.scryfall.io/large/front/8/8/8894a0f5-2e1d-474f-9400-bdaa91b19fda.jpg?1783922781",
+          "https://cards.scryfall.io/small/front/8/8/8894a0f5-2e1d-474f-9400-bdaa91b19fda.jpg?1783922781"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/clb/85/mystery-key?utm_source=api"
+      },
+      "neriv, crackling vanguard": {
+        "name": "Neriv, Crackling Vanguard",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "c8f827d7-4740-43c8-b494-c9e0479e0bf7",
+        "mana_cost": "{2}{R}{W}{B}",
+        "oracle_text": "Flying, deathtouch\nWhen Neriv enters, create two 1/1 red Goblin creature tokens.\nWhenever Neriv attacks, exile a number of cards from the top of your library equal to the number of differently named tokens you control. During any turn you attacked with a commander, you may play those cards.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/a/c/ac552ea3-f521-4c42-a846-21a73364e0ca.jpg?1783907190",
+          "https://cards.scryfall.io/large/front/a/c/ac552ea3-f521-4c42-a846-21a73364e0ca.jpg?1783907190",
+          "https://cards.scryfall.io/small/front/a/c/ac552ea3-f521-4c42-a846-21a73364e0ca.jpg?1783907190"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tdc/6/neriv-crackling-vanguard?utm_source=api"
+      },
+      "nissas defeat": {
+        "name": "Nissa's Defeat",
+        "category": "G",
+        "rarity": "uncommon",
+        "oracle_id": "5f808e3b-6b69-4b46-8a92-36d960527acc",
+        "mana_cost": "{2}{G}",
+        "oracle_text": "Destroy target Forest, green enchantment, or green planeswalker. If that permanent was a Nissa planeswalker, draw a card.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/8/6/86089a5c-fa5a-4c51-ac15-4eb3b0824349.jpg?1783906725",
+          "https://cards.scryfall.io/large/front/8/6/86089a5c-fa5a-4c51-ac15-4eb3b0824349.jpg?1783906725",
+          "https://cards.scryfall.io/small/front/8/6/86089a5c-fa5a-4c51-ac15-4eb3b0824349.jpg?1783906725"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/pa1/6/nissas-defeat?utm_source=api"
+      },
+      "olivia, opulent outlaw": {
+        "name": "Olivia, Opulent Outlaw",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "4e5e0b22-ee5a-4c19-be95-2f9bd50641bc",
+        "mana_cost": "{1}{R}{W}{B}",
+        "oracle_text": "Flying, lifelink\nWhenever one or more outlaws you control deal combat damage to a player, create a Treasure token. (Assassins, Mercenaries, Pirates, Rogues, and Warlocks are outlaws.)\n{3}, Sacrifice two Treasures: Put two +1/+1 counters on each creature you control. Activate only as a sorcery.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/5/55e6c31b-f9e9-4e42-a875-985d99300d9d.jpg?1783911972",
+          "https://cards.scryfall.io/large/front/5/5/55e6c31b-f9e9-4e42-a875-985d99300d9d.jpg?1783911972",
+          "https://cards.scryfall.io/small/front/5/5/55e6c31b-f9e9-4e42-a875-985d99300d9d.jpg?1783911972"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/otc/2/olivia-opulent-outlaw?utm_source=api"
+      },
+      "omo, queen of vesuva": {
+        "name": "Omo, Queen of Vesuva",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "021b91ea-18d8-4b50-97da-dd003380cd68",
+        "mana_cost": "{2}{G/U}",
+        "oracle_text": "Whenever Omo enters or attacks, put an everything counter on each of up to one target land and up to one target creature.\nEach land with an everything counter on it is every land type in addition to its other types.\nEach nonland creature with an everything counter on it is every creature type.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/e/5/e5d1c814-4c22-4917-95ae-dffaf491db32.jpg?1783911439",
+          "https://cards.scryfall.io/large/front/e/5/e5d1c814-4c22-4917-95ae-dffaf491db32.jpg?1783911439",
+          "https://cards.scryfall.io/small/front/e/5/e5d1c814-4c22-4917-95ae-dffaf491db32.jpg?1783911439"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/m3c/2/omo-queen-of-vesuva?utm_source=api"
+      },
+      "one with nothing": {
+        "name": "One with Nothing",
+        "category": "B",
+        "rarity": "rare",
+        "oracle_id": "ba995901-bb32-45ed-8af8-f98784b5a9b0",
+        "mana_cost": "{B}",
+        "oracle_text": "Discard your hand.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/a/5a5841fa-4f30-495a-b840-3ef5a2af8fad.jpg?1783944151",
+          "https://cards.scryfall.io/large/front/5/a/5a5841fa-4f30-495a-b840-3ef5a2af8fad.jpg?1783944151",
+          "https://cards.scryfall.io/small/front/5/a/5a5841fa-4f30-495a-b840-3ef5a2af8fad.jpg?1783944151"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/sok/84/one-with-nothing?utm_source=api"
+      },
+      "pantlaza, sun-favored": {
+        "name": "Pantlaza, Sun-Favored",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "b828ba28-e98d-498b-9ab4-d4aa7143e407",
+        "mana_cost": "{2}{R}{G}{W}",
+        "oracle_text": "Whenever Pantlaza or another Dinosaur you control enters, you may discover X, where X is that creature's toughness. Do this only once each turn. (Exile cards from the top of your library until you exile a nonland card with that mana value or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/2/5/2524645e-b066-4351-885b-10faa8d819d7.jpg?1783913937",
+          "https://cards.scryfall.io/large/front/2/5/2524645e-b066-4351-885b-10faa8d819d7.jpg?1783913937",
+          "https://cards.scryfall.io/small/front/2/5/2524645e-b066-4351-885b-10faa8d819d7.jpg?1783913937"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/lcc/4/pantlaza-sun-favored?utm_source=api"
+      },
+      "pia nalaar, chief mechanic": {
+        "name": "Pia Nalaar, Chief Mechanic",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "31cb87bf-1020-4fd5-95f7-8ecb197d823b",
+        "mana_cost": "{G}{U}{R}",
+        "oracle_text": "Whenever one or more artifact creatures you control deal combat damage to a player, you get {E}{E} (two energy counters).\nAt the beginning of your end step, you may pay one or more {E}. If you do, create an X/X colorless Vehicle artifact token named Nalaar Aetherjet with flying and crew 2, where X is the amount of {E} paid this way.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/f/4/f4b46b1f-0cfe-42cc-aac5-e6912b2f9fd2.jpg?1783907754",
+          "https://cards.scryfall.io/large/front/f/4/f4b46b1f-0cfe-42cc-aac5-e6912b2f9fd2.jpg?1783907754",
+          "https://cards.scryfall.io/small/front/f/4/f4b46b1f-0cfe-42cc-aac5-e6912b2f9fd2.jpg?1783907754"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/drc/2/pia-nalaar-chief-mechanic?utm_source=api"
+      },
+      "possibility storm": {
+        "name": "Possibility Storm",
+        "category": "R",
+        "rarity": "rare",
+        "oracle_id": "8586169f-cb8c-4424-ba64-a7c1cc00680e",
+        "mana_cost": "{3}{R}{R}",
+        "oracle_text": "Whenever a player casts a spell from their hand, that player exiles it, then exiles cards from the top of their library until they exile a card that shares a card type with it. That player may cast that card without paying its mana cost. Then they put all cards exiled with this enchantment on the bottom of their library in a random order.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/8/5/858aa831-b491-4f1e-bb56-33eeca14771d.jpg?1783940037",
+          "https://cards.scryfall.io/large/front/8/5/858aa831-b491-4f1e-bb56-33eeca14771d.jpg?1783940037",
+          "https://cards.scryfall.io/small/front/8/5/858aa831-b491-4f1e-bb56-33eeca14771d.jpg?1783940037"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/dgm/34/possibility-storm?utm_source=api"
+      },
+      "putrid warrior": {
+        "name": "Putrid Warrior",
+        "category": "M",
+        "rarity": "common",
+        "oracle_id": "6ec24c24-7e87-4c12-b94e-3cd5b184beb5",
+        "mana_cost": "{W}{B}",
+        "oracle_text": "Whenever this creature deals damage, choose one —\n• Each player loses 1 life.\n• Each player gains 1 life.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/1/7/17fce298-3338-4f41-8156-ab6322951a76.jpg?1783945330",
+          "https://cards.scryfall.io/large/front/1/7/17fce298-3338-4f41-8156-ab6322951a76.jpg?1783945330",
+          "https://cards.scryfall.io/small/front/1/7/17fce298-3338-4f41-8156-ab6322951a76.jpg?1783945330"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/apc/117/putrid-warrior?utm_source=api"
+      },
+      "rakdos charm": {
+        "name": "Rakdos Charm",
+        "category": "M",
+        "rarity": "uncommon",
+        "oracle_id": "5e62b51d-faec-4aa0-9504-cf2c282d08ea",
+        "mana_cost": "{B}{R}",
+        "oracle_text": "Choose one —\n• Exile target player's graveyard.\n• Destroy target artifact.\n• Each creature deals 1 damage to its controller.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/2/5/255942f6-e57f-40e2-89bf-04f07212cdec.jpg?1783906725",
+          "https://cards.scryfall.io/large/front/2/5/255942f6-e57f-40e2-89bf-04f07212cdec.jpg?1783906725",
+          "https://cards.scryfall.io/small/front/2/5/255942f6-e57f-40e2-89bf-04f07212cdec.jpg?1783906725"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/pa1/7/rakdos-charm?utm_source=api"
+      },
+      "rikku, resourceful guardian": {
+        "name": "Rikku, Resourceful Guardian",
+        "category": "U",
+        "rarity": "rare",
+        "oracle_id": "81ba75af-eddc-4344-befb-419ebfb855a3",
+        "mana_cost": "{2}{U}",
+        "oracle_text": "Whenever you put one or more counters on a creature, until end of turn, that creature can't be blocked by creatures your opponents control.\nSteal — {1}, {T}: Move a counter from target creature an opponent controls onto target creature you control. Activate only as a sorcery.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/d/3/d377cc5f-f6eb-4ed0-a358-af22245f3550.jpg?1783906360",
+          "https://cards.scryfall.io/large/front/d/3/d377cc5f-f6eb-4ed0-a358-af22245f3550.jpg?1783906360",
+          "https://cards.scryfall.io/small/front/d/3/d377cc5f-f6eb-4ed0-a358-af22245f3550.jpg?1783906360"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/41/rikku-resourceful-guardian?utm_source=api"
+      },
+      "roast": {
+        "name": "Roast",
+        "category": "R",
+        "rarity": "uncommon",
+        "oracle_id": "b5e60a85-2f31-47ec-a95b-2e69b2d2c00e",
+        "mana_cost": "{1}{R}",
+        "oracle_text": "Roast deals 5 damage to target creature without flying.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/a/c/ac15e795-799f-46c4-92e3-d297c618852e.jpg?1783906726",
+          "https://cards.scryfall.io/large/front/a/c/ac15e795-799f-46c4-92e3-d297c618852e.jpg?1783906726",
+          "https://cards.scryfall.io/small/front/a/c/ac15e795-799f-46c4-92e3-d297c618852e.jpg?1783906726"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/pa1/4/roast?utm_source=api"
+      },
+      "saheeli, radiant creator": {
+        "name": "Saheeli, Radiant Creator",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "20f602b3-814f-406c-b7eb-2d1fc98f8cf1",
+        "mana_cost": "{1}{G}{U}{R}",
+        "oracle_text": "Whenever you cast an Artificer or artifact spell, you get {E} (an energy counter).\nAt the beginning of combat on your turn, you may pay {E}{E}{E}. When you do, create a token that's a copy of target permanent you control, except it's a 5/5 artifact creature in addition to its other types and has haste. Sacrifice it at the beginning of the next end step.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/f/5fea0781-e933-47ef-9414-92c8652a7778.jpg?1783907753",
+          "https://cards.scryfall.io/large/front/5/f/5fea0781-e933-47ef-9414-92c8652a7778.jpg?1783907753",
+          "https://cards.scryfall.io/small/front/5/f/5fea0781-e933-47ef-9414-92c8652a7778.jpg?1783907753"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/drc/3/saheeli-radiant-creator?utm_source=api"
+      },
+      "sam, loyal attendant": {
+        "name": "Sam, Loyal Attendant",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "2837be10-23ad-49d2-943e-b1e00edbbbd9",
+        "mana_cost": "{1}{G}{W}",
+        "oracle_text": "Partner with Frodo, Adventurous Hobbit (When this creature enters, target player may put Frodo into their hand from their library, then shuffle.)\nAt the beginning of combat on your turn, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\nActivated abilities of Foods you control cost {1} less to activate.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/6/8/687a2b76-3f05-4732-bd9b-513d06d16300.jpg?1783916039",
+          "https://cards.scryfall.io/large/front/6/8/687a2b76-3f05-4732-bd9b-513d06d16300.jpg?1783916039",
+          "https://cards.scryfall.io/small/front/6/8/687a2b76-3f05-4732-bd9b-513d06d16300.jpg?1783916039"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ltc/7/sam-loyal-attendant?utm_source=api"
+      },
+      "sanctum of ugin": {
+        "name": "Sanctum of Ugin",
+        "category": "L",
+        "rarity": "rare",
+        "oracle_id": "72cb5dcd-9b24-435c-921a-3766108374c4",
+        "mana_cost": null,
+        "oracle_text": "{T}: Add {C}.\nWhenever you cast a colorless spell with mana value 7 or greater, you may sacrifice this land. If you do, search your library for a colorless creature card, reveal it, put it into your hand, then shuffle.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/8/7/87d6accb-d885-4e9a-842d-b31a48805f43.jpg?1783906723",
+          "https://cards.scryfall.io/large/front/8/7/87d6accb-d885-4e9a-842d-b31a48805f43.jpg?1783906723",
+          "https://cards.scryfall.io/small/front/8/7/87d6accb-d885-4e9a-842d-b31a48805f43.jpg?1783906723"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/pa1/11/sanctum-of-ugin?utm_source=api"
+      },
+      "saruman, the white hand": {
+        "name": "Saruman, the White Hand",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "2bade11e-04e0-42a2-8861-9257c99a7c08",
+        "mana_cost": "{1}{U}{B}{R}",
+        "oracle_text": "Whenever you cast a noncreature spell, amass Orcs X, where X is that spell's mana value. (Put X +1/+1 counters on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature token first.)\nGoblins and Orcs you control have ward {2}.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/6/4/6487ccbf-f6cd-45a6-8514-2c458b655ef2.jpg?1783916037",
+          "https://cards.scryfall.io/large/front/6/4/6487ccbf-f6cd-45a6-8514-2c458b655ef2.jpg?1783916037",
+          "https://cards.scryfall.io/small/front/6/4/6487ccbf-f6cd-45a6-8514-2c458b655ef2.jpg?1783916037"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ltc/8/saruman-the-white-hand?utm_source=api"
+      },
+      "satya, aetherflux genius": {
+        "name": "Satya, Aetherflux Genius",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "ce8af7dd-49df-4419-9776-4157efc60b0f",
+        "mana_cost": "{1}{U}{R}{W}",
+        "oracle_text": "Menace, haste\nWhenever Satya attacks, create a tapped and attacking token that's a copy of up to one other target nontoken creature you control. You get {E}{E} (two energy counters). At the beginning of the next end step, sacrifice that token unless you pay an amount of {E} equal to its mana value.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/3/b/3b964bbe-54cc-425c-9cc6-c877f82af7ba.jpg?1783911437",
+          "https://cards.scryfall.io/large/front/3/b/3b964bbe-54cc-425c-9cc6-c877f82af7ba.jpg?1783911437",
+          "https://cards.scryfall.io/small/front/3/b/3b964bbe-54cc-425c-9cc6-c877f82af7ba.jpg?1783911437"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/m3c/3/satya-aetherflux-genius?utm_source=api"
+      },
+      "sauron, lord of the rings": {
+        "name": "Sauron, Lord of the Rings",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "69c674c7-48a5-49c8-b0be-3f2b5c6a548c",
+        "mana_cost": "{5}{U}{B}{R}",
+        "oracle_text": "When you cast this spell, amass Orcs 5, mill five cards, then return a creature card from your graveyard to the battlefield.\nTrample\nWhenever a commander an opponent controls dies, the Ring tempts you.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/f/c/fc53dec0-79fe-4f6f-9d5b-cf298588e808.jpg?1783916038",
+          "https://cards.scryfall.io/large/front/f/c/fc53dec0-79fe-4f6f-9d5b-cf298588e808.jpg?1783916038",
+          "https://cards.scryfall.io/small/front/f/c/fc53dec0-79fe-4f6f-9d5b-cf298588e808.jpg?1783916038"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ltc/4/sauron-lord-of-the-rings?utm_source=api"
+      },
+      "shard of broken glass": {
+        "name": "Shard of Broken Glass",
+        "category": "C",
+        "rarity": "common",
+        "oracle_id": "c6c2f370-fc33-4907-975c-a07af3dc664d",
+        "mana_cost": "{1}",
+        "oracle_text": "Equipped creature gets +1/+0.\nWhenever equipped creature attacks, you may mill two cards.\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/7/a/7a4924d7-f787-474b-beca-3b369903485c.jpg?1783937706",
+          "https://cards.scryfall.io/large/front/7/a/7a4924d7-f787-474b-beca-3b369903485c.jpg?1783937706",
+          "https://cards.scryfall.io/small/front/7/a/7a4924d7-f787-474b-beca-3b369903485c.jpg?1783937706"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/soi/262/shard-of-broken-glass?utm_source=api"
+      },
+      "shiko and narset, unified": {
+        "name": "Shiko and Narset, Unified",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "40ed32a6-ad56-48c7-aecf-b4238c34c212",
+        "mana_cost": "{1}{U}{R}{W}",
+        "oracle_text": "Flying, vigilance\nFlurry — Whenever you cast your second spell each turn, copy that spell if it targets a permanent or player, and you may choose new targets for the copy. If you don't copy a spell this way, draw a card.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/a/5a42fc7d-52ac-4e95-9e04-8f8fa7f687c8.jpg?1783907190",
+          "https://cards.scryfall.io/large/front/5/a/5a42fc7d-52ac-4e95-9e04-8f8fa7f687c8.jpg?1783907190",
+          "https://cards.scryfall.io/small/front/5/a/5a42fc7d-52ac-4e95-9e04-8f8fa7f687c8.jpg?1783907190"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tdc/7/shiko-and-narset-unified?utm_source=api"
+      },
+      "slimefoot and squee": {
+        "name": "Slimefoot and Squee",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "5a6f4181-f5ad-4ecf-9566-e52870af14d0",
+        "mana_cost": "{B}{R}{G}",
+        "oracle_text": "Whenever Slimefoot and Squee enters or attacks, create a 1/1 green Saproling creature token.\n{1}{B}{R}{G}, Sacrifice a Saproling: Return this card and up to one other target creature card from your graveyard to the battlefield. Activate only as a sorcery.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/9/e/9e449e38-6f03-4316-8ebc-d0faf79d6bc7.jpg?1783917078",
+          "https://cards.scryfall.io/large/front/9/e/9e449e38-6f03-4316-8ebc-d0faf79d6bc7.jpg?1783917078",
+          "https://cards.scryfall.io/small/front/9/e/9e449e38-6f03-4316-8ebc-d0faf79d6bc7.jpg?1783917078"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/moc/447/slimefoot-and-squee?utm_source=api"
+      },
+      "sorin markov": {
+        "name": "Sorin Markov",
+        "category": "B",
+        "rarity": "mythic",
+        "oracle_id": "c151e8b7-4b28-4f03-8a81-9bf623f893d7",
+        "mana_cost": "{3}{B}{B}{B}",
+        "oracle_text": "+2: Sorin Markov deals 2 damage to any target and you gain 2 life.\n−3: Target opponent's life total becomes 10.\n−7: You control target player during that player's next turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/e/2/e25b3a89-3a99-4e02-bf0c-a3cf450da1a1.jpg?1783941077",
+          "https://cards.scryfall.io/large/front/e/2/e25b3a89-3a99-4e02-bf0c-a3cf450da1a1.jpg?1783941077",
+          "https://cards.scryfall.io/small/front/e/2/e25b3a89-3a99-4e02-bf0c-a3cf450da1a1.jpg?1783941077"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/m12/109/sorin-markov?utm_source=api"
+      },
+      "spirit of the hearth": {
+        "name": "Spirit of the Hearth",
+        "category": "W",
+        "rarity": "rare",
+        "oracle_id": "30cd69a8-7893-4075-94ca-04450ff821d3",
+        "mana_cost": "{4}{W}{W}",
+        "oracle_text": "Flying\nYou have hexproof. (You can't be the target of spells or abilities your opponents control.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/6/6/667cf0b6-1dd9-420a-abf8-f6a698aafea7.jpg?1796776289",
+          "https://cards.scryfall.io/large/front/6/6/667cf0b6-1dd9-420a-abf8-f6a698aafea7.jpg?1796776289",
+          "https://cards.scryfall.io/small/front/6/6/667cf0b6-1dd9-420a-abf8-f6a698aafea7.jpg?1796776289"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/eve/14/spirit-of-the-hearth?utm_source=api"
+      },
+      "szarel, genesis shepherd": {
+        "name": "Szarel, Genesis Shepherd",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "1f3c3365-7dc8-47e1-b304-2a09aa229292",
+        "mana_cost": "{2}{B}{R}{G}",
+        "oracle_text": "Flying\nYou may play lands from your graveyard.\nWhenever you sacrifice another nontoken permanent during your turn, put a number of +1/+1 counters equal to Szarel's power on up to one other target creature.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/8/9/89b61123-b10f-4bcf-b5f9-1f302f9b22d1.jpg?1783906067",
+          "https://cards.scryfall.io/large/front/8/9/89b61123-b10f-4bcf-b5f9-1f302f9b22d1.jpg?1783906067",
+          "https://cards.scryfall.io/small/front/8/9/89b61123-b10f-4bcf-b5f9-1f302f9b22d1.jpg?1783906067"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/eoc/4/szarel-genesis-shepherd?utm_source=api"
+      },
+      "tarfire": {
+        "name": "Tarfire",
+        "category": "R",
+        "rarity": "common",
+        "oracle_id": "f07b821c-bbc1-4def-b009-6c03689478d0",
+        "mana_cost": "{R}",
+        "oracle_text": "Tarfire deals 2 damage to any target.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/d/1/d13a898e-6a97-4fd9-980e-3bfd8d755386.jpg?1783942869",
+          "https://cards.scryfall.io/large/front/d/1/d13a898e-6a97-4fd9-980e-3bfd8d755386.jpg?1783942869",
+          "https://cards.scryfall.io/small/front/d/1/d13a898e-6a97-4fd9-980e-3bfd8d755386.jpg?1783942869"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/lrw/194/tarfire?utm_source=api"
+      },
+      "tataru taru": {
+        "name": "Tataru Taru",
+        "category": "W",
+        "rarity": "rare",
+        "oracle_id": "70dd5013-f18f-4501-882f-70590c424e20",
+        "mana_cost": "{1}{W}",
+        "oracle_text": "When Tataru Taru enters, you draw a card and target opponent may draw a card.\nScions' Secretary — Whenever an opponent draws a card, if it isn't that player's turn, create a tapped Treasure token. This ability triggers only once each turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/9/3/93176e85-2343-43a8-8578-69699b464b86.jpg?1783906365",
+          "https://cards.scryfall.io/large/front/9/3/93176e85-2343-43a8-8578-69699b464b86.jpg?1783906365",
+          "https://cards.scryfall.io/small/front/9/3/93176e85-2343-43a8-8578-69699b464b86.jpg?1783906365"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/30/tataru-taru?utm_source=api"
+      },
+      "temmet, naktamuns will": {
+        "name": "Temmet, Naktamun's Will",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "3dc43ffe-f6b0-4cdc-86b3-01c0f41df0ae",
+        "mana_cost": "{2}{W}{U}{B}",
+        "oracle_text": "Vigilance, menace\nWhenever you attack, draw a card, then discard a card.\nWhenever you draw a card, Zombies you control get +1/+1 until end of turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753",
+          "https://cards.scryfall.io/large/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753",
+          "https://cards.scryfall.io/small/front/c/0/c0629894-0b72-4abe-9771-03becfdb241c.jpg?1783907753"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/drc/4/temmet-naktamuns-will?utm_source=api"
+      },
+      "terra, herald of hope": {
+        "name": "Terra, Herald of Hope",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "25d40d28-1b46-4055-959a-45719040ed30",
+        "mana_cost": "{R}{W}{B}",
+        "oracle_text": "Trance — At the beginning of combat on your turn, mill two cards. Terra gains flying until end of turn.\nWhenever Terra deals combat damage to a player, you may pay {2}. When you do, return target creature card with power 3 or less from your graveyard to the battlefield tapped.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/5/a/5aa1a2d7-6133-41a9-9662-9008d1309935.jpg?1783906373",
+          "https://cards.scryfall.io/large/front/5/a/5aa1a2d7-6133-41a9-9662-9008d1309935.jpg?1783906373",
+          "https://cards.scryfall.io/small/front/5/a/5aa1a2d7-6133-41a9-9662-9008d1309935.jpg?1783906373"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/4/terra-herald-of-hope?utm_source=api"
+      },
+      "teval, the balanced scale": {
+        "name": "Teval, the Balanced Scale",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "c8cbf0ec-ec98-4cb3-8068-60e92bbd740d",
+        "mana_cost": "{1}{B}{G}{U}",
+        "oracle_text": "Flying\nWhenever Teval attacks, mill three cards. Then you may return a land card from your graveyard to the battlefield tapped.\nWhenever one or more cards leave your graveyard, create a 2/2 black Zombie Druid creature token.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/b/5/b5d1955a-9ff0-4f8b-9af8-341371957299.jpg?1783907184",
+          "https://cards.scryfall.io/large/front/b/5/b5d1955a-9ff0-4f8b-9af8-341371957299.jpg?1783907184",
+          "https://cards.scryfall.io/small/front/b/5/b5d1955a-9ff0-4f8b-9af8-341371957299.jpg?1783907184"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tdc/8/teval-the-balanced-scale?utm_source=api"
+      },
+      "the gitrog monster": {
+        "name": "The Gitrog Monster",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "a5e54d2b-aad8-4ddd-af4b-13668913762b",
+        "mana_cost": "{3}{B}{G}",
+        "oracle_text": "Deathtouch\nAt the beginning of your upkeep, sacrifice The Gitrog Monster unless you sacrifice a land.\nYou may play an additional land on each of your turns.\nWhenever one or more land cards are put into your graveyard from anywhere, draw a card.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/f/7/f74298f2-c9f7-4c5d-9fab-8fd8d6952059.jpg?1783910709",
+          "https://cards.scryfall.io/large/front/f/7/f74298f2-c9f7-4c5d-9fab-8fd8d6952059.jpg?1783910709",
+          "https://cards.scryfall.io/small/front/f/7/f74298f2-c9f7-4c5d-9fab-8fd8d6952059.jpg?1783910709"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/blc/88/the-gitrog-monster?utm_source=api"
+      },
+      "the reaper, king no more": {
+        "name": "The Reaper, King No More",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "39b67a4d-6a87-41f0-a86f-b66671ccc20d",
+        "mana_cost": "{2/B}{2/R}{2/G}",
+        "oracle_text": "When The Reaper enters, put a -1/-1 counter on each of up to two target creatures.\nWhenever a creature an opponent controls with a -1/-1 counter on it dies, you may put that card onto the battlefield under your control. Do this only once each turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/d/2/d2119f3f-27d2-4d43-a5ef-35c1b73d182a.jpg?1783904605",
+          "https://cards.scryfall.io/large/front/d/2/d2119f3f-27d2-4d43-a5ef-35c1b73d182a.jpg?1783904605",
+          "https://cards.scryfall.io/small/front/d/2/d2119f3f-27d2-4d43-a5ef-35c1b73d182a.jpg?1783904605"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ecc/4/the-reaper-king-no-more?utm_source=api"
+      },
+      "tidehollow sculler": {
+        "name": "Tidehollow Sculler",
+        "category": "M",
+        "rarity": "uncommon",
+        "oracle_id": "51b55057-8b14-4277-894b-4813b4f7eb39",
+        "mana_cost": "{W}{B}",
+        "oracle_text": "When this creature enters, target opponent reveals their hand and you choose a nonland card from it. Exile that card.\nWhen this creature leaves the battlefield, return the exiled card to its owner's hand.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/1/a/1abecc77-07f2-43e4-8585-0a8199cdcf01.jpg?1797747407",
+          "https://cards.scryfall.io/large/front/1/a/1abecc77-07f2-43e4-8585-0a8199cdcf01.jpg?1797747407",
+          "https://cards.scryfall.io/small/front/1/a/1abecc77-07f2-43e4-8585-0a8199cdcf01.jpg?1797747407"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/ala/202/tidehollow-sculler?utm_source=api"
+      },
+      "tidus, yunas guardian": {
+        "name": "Tidus, Yuna's Guardian",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "e8fbcafd-3617-4cd7-b55d-457fb7b60162",
+        "mana_cost": "{G}{W}{U}",
+        "oracle_text": "At the beginning of combat on your turn, you may move a counter from target creature you control onto a second target creature you control.\nCheer — Whenever one or more creatures you control with counters on them deal combat damage to a player, you may draw a card and proliferate. Do this only once each turn.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/2/c/2cfd4494-346c-4cbc-8072-e267254cefcc.jpg?1783906372",
+          "https://cards.scryfall.io/large/front/2/c/2cfd4494-346c-4cbc-8072-e267254cefcc.jpg?1783906372",
+          "https://cards.scryfall.io/small/front/2/c/2cfd4494-346c-4cbc-8072-e267254cefcc.jpg?1783906372"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/5/tidus-yunas-guardian?utm_source=api"
+      },
+      "tifa, martial artist": {
+        "name": "Tifa, Martial Artist",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "0836c8d1-c453-4a3a-a52a-eb66839b8542",
+        "mana_cost": "{1}{R}{G}{W}",
+        "oracle_text": "Melee (Whenever this creature attacks, it gets +1/+1 until end of turn for each opponent you attacked this combat.)\nWhenever one or more creatures you control with power 7 or greater deal combat damage to a player, untap all creatures you control. If it's the first combat phase of your turn, there is an additional combat phase after this phase.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/3/1/31513afc-329c-4913-8fcd-945c39ec82b2.jpg?1783906372",
+          "https://cards.scryfall.io/large/front/3/1/31513afc-329c-4913-8fcd-945c39ec82b2.jpg?1783906372",
+          "https://cards.scryfall.io/small/front/3/1/31513afc-329c-4913-8fcd-945c39ec82b2.jpg?1783906372"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/6/tifa-martial-artist?utm_source=api"
+      },
+      "timeless dragon": {
+        "name": "Timeless Dragon",
+        "category": "W",
+        "rarity": "rare",
+        "oracle_id": "a5ae93e9-0385-47fd-9d8f-306e9a6b7fe6",
+        "mana_cost": "{3}{W}{W}",
+        "oracle_text": "Flying\nPlainscycling {2} ({2}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)\nEternalize {2}{W}{W} ({2}{W}{W}, Exile this card from your graveyard: Create a token that's a copy of it, except it's a 4/4 black Zombie Dragon with no mana cost. Eternalize only as a sorcery.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/9/6/96fe8889-0ec8-421a-83a4-5d00ab4804db.jpg?1783926882",
+          "https://cards.scryfall.io/large/front/9/6/96fe8889-0ec8-421a-83a4-5d00ab4804db.jpg?1783926882",
+          "https://cards.scryfall.io/small/front/9/6/96fe8889-0ec8-421a-83a4-5d00ab4804db.jpg?1783926882"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/mh2/35/timeless-dragon?utm_source=api"
+      },
+      "treacherous terrain": {
+        "name": "Treacherous Terrain",
+        "category": "M",
+        "rarity": "uncommon",
+        "oracle_id": "eced76b8-b29a-4c89-b77a-cbae99f56cb7",
+        "mana_cost": "{6}{R}{G}",
+        "oracle_text": "Treacherous Terrain deals damage to each opponent equal to the number of lands that player controls.\nBasic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/1/2/12a439ea-4454-4178-b005-0ab254d369cd.jpg?1783937081",
+          "https://cards.scryfall.io/large/front/1/2/12a439ea-4454-4178-b005-0ab254d369cd.jpg?1783937081",
+          "https://cards.scryfall.io/small/front/1/2/12a439ea-4454-4178-b005-0ab254d369cd.jpg?1783937081"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/c16/47/treacherous-terrain?utm_source=api"
+      },
+      "triton shorestalker": {
+        "name": "Triton Shorestalker",
+        "category": "U",
+        "rarity": "common",
+        "oracle_id": "71a60247-17e5-44bd-9fed-f7d550b09ef3",
+        "mana_cost": "{U}",
+        "oracle_text": "This creature can't be blocked.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/2/c/2cb1a356-99f8-4264-8162-5fecc3583b7c.jpg?1783906729",
+          "https://cards.scryfall.io/large/front/2/c/2cb1a356-99f8-4264-8162-5fecc3583b7c.jpg?1783906729",
+          "https://cards.scryfall.io/small/front/2/c/2cb1a356-99f8-4264-8162-5fecc3583b7c.jpg?1783906729"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/pa1/1/triton-shorestalker?utm_source=api"
+      },
+      "ulalek, fused atrocity": {
+        "name": "Ulalek, Fused Atrocity",
+        "category": "C",
+        "rarity": "mythic",
+        "oracle_id": "9f6828e3-39d9-45d9-9bf1-0e3737a0321e",
+        "mana_cost": "{C/W}{C/U}{C/B}{C/R}{C/G}",
+        "oracle_text": "Devoid (This card has no color.)\nWhenever you cast an Eldrazi spell, you may pay {C}{C}. If you do, copy all spells you control, then copy all other activated and triggered abilities you control. You may choose new targets for the copies. (Mana abilities can't be copied.)",
+        "images": [
+          "https://cards.scryfall.io/normal/front/f/d/fdad1b0e-d3cc-4d76-ae7e-fee12558cf2c.jpg?1783911439",
+          "https://cards.scryfall.io/large/front/f/d/fdad1b0e-d3cc-4d76-ae7e-fee12558cf2c.jpg?1783911439",
+          "https://cards.scryfall.io/small/front/f/d/fdad1b0e-d3cc-4d76-ae7e-fee12558cf2c.jpg?1783911439"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/m3c/4/ulalek-fused-atrocity?utm_source=api"
+      },
+      "ureni of the unwritten": {
+        "name": "Ureni of the Unwritten",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "99c2d3ef-e5b4-48cd-b3f5-de9b02c7c36a",
+        "mana_cost": "{4}{G}{U}{R}",
+        "oracle_text": "Flying, trample\nWhenever Ureni enters or attacks, look at the top eight cards of your library. You may put a Dragon creature card from among them onto the battlefield. Put the rest on the bottom of your library in a random order.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/f/5/f54ecbf1-83df-4486-bd6a-7d1f173b6863.jpg?1783907187",
+          "https://cards.scryfall.io/large/front/f/5/f54ecbf1-83df-4486-bd6a-7d1f173b6863.jpg?1783907187",
+          "https://cards.scryfall.io/small/front/f/5/f54ecbf1-83df-4486-bd6a-7d1f173b6863.jpg?1783907187"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tdc/9/ureni-of-the-unwritten?utm_source=api"
+      },
+      "vengeant vampire": {
+        "name": "Vengeant Vampire",
+        "category": "B",
+        "rarity": "rare",
+        "oracle_id": "e9f4d669-d915-4984-bd3c-12202c366e9b",
+        "mana_cost": "{4}{B}{B}",
+        "oracle_text": "Lifelink\nWhen this creature dies, destroy target creature an opponent controls and you gain 4 life.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/7/d/7dbd00dc-0d61-4960-8bc4-1b6ba34fc599.jpg?1783933995",
+          "https://cards.scryfall.io/large/front/7/d/7dbd00dc-0d61-4960-8bc4-1b6ba34fc599.jpg?1783933995",
+          "https://cards.scryfall.io/small/front/7/d/7dbd00dc-0d61-4960-8bc4-1b6ba34fc599.jpg?1783933995"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/g18/GP3/vengeant-vampire?utm_source=api"
+      },
+      "wakka, devoted guardian": {
+        "name": "Wakka, Devoted Guardian",
+        "category": "M",
+        "rarity": "rare",
+        "oracle_id": "fbd37284-35ff-4409-b6d5-f813c06c4931",
+        "mana_cost": "{2}{G}{W}",
+        "oracle_text": "Reach, trample\nWhenever Wakka deals combat damage to a player, destroy up to one target artifact that player controls and put a +1/+1 counter on Wakka.\nBlitzball Captain — At the beginning of your end step, if a counter was put on Wakka this turn, put a +1/+1 counter on each other creature you control.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/9/f/9f7fcef4-99fc-4df2-b0f5-4398f71b2fcf.jpg?1783906341",
+          "https://cards.scryfall.io/large/front/9/f/9f7fcef4-99fc-4df2-b0f5-4398f71b2fcf.jpg?1783906341",
+          "https://cards.scryfall.io/small/front/9/f/9f7fcef4-99fc-4df2-b0f5-4398f71b2fcf.jpg?1783906341"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/97/wakka-devoted-guardian?utm_source=api"
+      },
+      "xolatoyac, the smiling flood": {
+        "name": "Xolatoyac, the Smiling Flood",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "2c0fc559-857f-4239-97fa-379ced3dfc1f",
+        "mana_cost": "{4}{G}{U}",
+        "oracle_text": "Whenever Xolatoyac enters or attacks, put a flood counter on target land. That land is an Island in addition to its other types for as long as it has a flood counter on it.\nAt the beginning of your end step, untap each permanent you control with a counter on it.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/1/4/1444a798-4e94-4bcc-b16a-0f20334f2550.jpg?1783913936",
+          "https://cards.scryfall.io/large/front/1/4/1444a798-4e94-4bcc-b16a-0f20334f2550.jpg?1783913936",
+          "https://cards.scryfall.io/small/front/1/4/1444a798-4e94-4bcc-b16a-0f20334f2550.jpg?1783913936"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/lcc/8/xolatoyac-the-smiling-flood?utm_source=api"
+      },
+      "yshtola, nights blessed": {
+        "name": "Y'shtola, Night's Blessed",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "3268251a-8292-44f9-9267-c961b182f739",
+        "mana_cost": "{1}{W}{U}{B}",
+        "oracle_text": "Vigilance\nAt the beginning of each end step, if a player lost 4 or more life this turn, you draw a card.\nWhenever you cast a noncreature spell with mana value 3 or greater, Y'shtola deals 2 damage to each opponent and you gain 2 life.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/c/7/c7f2c2d5-e052-49e8-b5de-712858c2ea78.jpg?1783906373",
+          "https://cards.scryfall.io/large/front/c/7/c7f2c2d5-e052-49e8-b5de-712858c2ea78.jpg?1783906373",
+          "https://cards.scryfall.io/small/front/c/7/c7f2c2d5-e052-49e8-b5de-712858c2ea78.jpg?1783906373"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/7/yshtola-nights-blessed?utm_source=api"
+      },
+      "yuffie, materia hunter": {
+        "name": "Yuffie, Materia Hunter",
+        "category": "R",
+        "rarity": "rare",
+        "oracle_id": "acdcbb49-9d71-4c36-8ccb-650fb11c3a58",
+        "mana_cost": "{2}{R}",
+        "oracle_text": "Ninjutsu {1}{R} ({1}{R}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)\nWhen Yuffie enters, gain control of target noncreature artifact for as long as you control Yuffie. Then you may attach an Equipment you control to Yuffie.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/1/1/117bb5db-4a1c-4704-b0b5-c67b45ac2f52.jpg?1783906353",
+          "https://cards.scryfall.io/large/front/1/1/117bb5db-4a1c-4704-b0b5-c67b45ac2f52.jpg?1783906353",
+          "https://cards.scryfall.io/small/front/1/1/117bb5db-4a1c-4704-b0b5-c67b45ac2f52.jpg?1783906353"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/65/yuffie-materia-hunter?utm_source=api"
+      },
+      "yuma, proud protector": {
+        "name": "Yuma, Proud Protector",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "b8a0b967-3b5b-46f5-830b-5c8f1037784a",
+        "mana_cost": "{5}{R}{G}{W}",
+        "oracle_text": "This spell costs {1} less to cast for each land card in your graveyard.\nWhenever Yuma enters or attacks, you may sacrifice a land. If you do, draw a card.\nWhenever a Desert card is put into your graveyard from anywhere, create a 4/2 green Plant Warrior creature token with reach.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/1/8/18df72be-07d2-4412-b36d-a45119763db3.jpg?1783911971",
+          "https://cards.scryfall.io/large/front/1/8/18df72be-07d2-4412-b36d-a45119763db3.jpg?1783911971",
+          "https://cards.scryfall.io/small/front/1/8/18df72be-07d2-4412-b36d-a45119763db3.jpg?1783911971"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/otc/4/yuma-proud-protector?utm_source=api"
+      },
+      "yuna, grand summoner": {
+        "name": "Yuna, Grand Summoner",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "ba72d4a9-6f36-4796-bd71-2342fa9b4a30",
+        "mana_cost": "{1}{G}{W}{U}",
+        "oracle_text": "Grand Summon — {T}: Add one mana of any color. When you next cast a creature spell this turn, that creature enters with two additional +1/+1 counters on it.\nWhenever another permanent you control is put into a graveyard from the battlefield, if it had one or more counters on it, you may put that number of +1/+1 counters on target creature.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/9/3/930da933-4263-40ff-96af-4bd9e797249e.jpg?1783906371",
+          "https://cards.scryfall.io/large/front/9/3/930da933-4263-40ff-96af-4bd9e797249e.jpg?1783906371",
+          "https://cards.scryfall.io/small/front/9/3/930da933-4263-40ff-96af-4bd9e797249e.jpg?1783906371"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/fic/8/yuna-grand-summoner?utm_source=api"
+      },
+      "zurgo stormrender": {
+        "name": "Zurgo Stormrender",
+        "category": "M",
+        "rarity": "mythic",
+        "oracle_id": "0f93d88c-9d2e-416d-a10b-99483360b1fb",
+        "mana_cost": "{R}{W}{B}",
+        "oracle_text": "Mobilize 1 (Whenever this creature attacks, create a tapped and attacking 1/1 red Warrior creature token. Sacrifice it at the beginning of the next end step.)\nWhenever a creature token you control leaves the battlefield, draw a card if it was attacking. Otherwise, each opponent loses 1 life.",
+        "images": [
+          "https://cards.scryfall.io/normal/front/d/c/dc8eb325-75c9-4331-830d-3f7d62d77290.jpg?1783907186",
+          "https://cards.scryfall.io/large/front/d/c/dc8eb325-75c9-4331-830d-3f7d62d77290.jpg?1783907186",
+          "https://cards.scryfall.io/small/front/d/c/dc8eb325-75c9-4331-830d-3f7d62d77290.jpg?1783907186"
+        ],
+        "legalities": {
+          "competitivebrawl": "legal"
+        },
+        "scryfall_uri": "https://scryfall.com/card/tdc/10/zurgo-stormrender?utm_source=api"
+      }
+    },
+    "regular": {
+      "all will be one": "ONE, PZA",
+      "ancient tomb": "EOS",
+      "arcbound ravager": "PZA",
+      "ashcoat of the shadow swarm": "PZA",
+      "bloodghast": "DFT, HA7",
+      "brainstorm": "FCA, PZA, STA, TLE",
+      "broadside bombardiers": "AA3",
+      "conquerors flail": "PZA",
+      "cryptic command": "FCA",
+      "cytoplast manipulator": "PZA",
+      "dark depths": "TLE",
+      "doomed necromancer": "J25",
+      "doubling season": "FDN, PZA, WOT",
+      "dragon mage": "FDN, M20",
+      "grave titan": "HA7",
+      "griselbrand": "SIS",
+      "inferno titan": "HA7, HOC",
+      "mana drain": "OTP",
+      "mana leak": "AA2",
+      "mentor of the meek": "FDN, HOC, J25, JMP, M19, PIO",
+      "metallic mimic": "KLR, PZA",
+      "path to exile": "MAR, OTP, PZA",
+      "plague of vermin": "PZA",
+      "ponder": "J21, MAR",
+      "rhythm of the wild": "PZA, RNA",
+      "shadowspear": "PZA, THB",
+      "silverclad ferocidons": "PZA, RIX",
+      "sneak attack": "WOT",
+      "strip mine": "EOS",
+      "sword of sinew and steel": "PZA",
+      "talisman of dominance": "AA1",
+      "talisman of hierarchy": "AA1",
+      "talisman of indulgence": "AA1",
+      "talisman of progress": "AA1",
+      "teleportation circle": "AFR, PZA",
+      "trouble in pairs": "PZA",
+      "umezawas jitte": "AA3, PZA",
+      "undercity sewers": "MKM, PZA",
+      "underworld breach": "PZA, THB",
+      "waves of aggression": "PZA"
+    },
+    "sources": {
+      "academy manufactor": [
+        "MH2"
+      ],
+      "admiral brass, unsinkable": [
+        "LCC"
+      ],
+      "adrix and nev, twincasters": [
+        "SPG"
+      ],
+      "aerith, last ancient": [
+        "FIC"
+      ],
+      "akromas memorial": [
+        "HA3",
+        "SPG"
+      ],
+      "all will be one": [
+        "ONE",
+        "PZA"
+      ],
+      "ancient tomb": [
+        "EOS",
+        "UMA"
+      ],
+      "angler turtle": [
+        "G18"
+      ],
+      "ant queen": [
+        "BLC"
+      ],
+      "arcbound ravager": [
+        "PZA"
+      ],
+      "archaeomancer": [
+        "J25",
+        "PIO",
+        "SPG"
+      ],
+      "archmage emeritus": [
+        "FIC",
+        "SPG",
+        "STX"
+      ],
+      "arid mesa": [
+        "MH2",
+        "SPG"
+      ],
+      "ashcoat of the shadow swarm": [
+        "PZA"
+      ],
+      "ashling, the limitless": [
+        "ECC"
+      ],
+      "auntie ool, cursewretch": [
+        "ECC"
+      ],
+      "aunties hovel": [
+        "LRW"
+      ],
+      "austere command": [
+        "SPG"
+      ],
+      "azlask, the swelling scourge": [
+        "M3C"
+      ],
+      "baleful strix": [
+        "BLC",
+        "FIC"
+      ],
+      "baloth prime": [
+        "EOC"
+      ],
+      "barret, avalanche leader": [
+        "FIC"
+      ],
+      "battle at the bridge": [
+        "AER",
+        "PA1"
+      ],
+      "betor, ancestors voice": [
+        "TDC"
+      ],
+      "birds of paradise": [
+        "BLC",
+        "LTC"
+      ],
+      "bitterblossom": [
+        "MOR",
+        "SPG",
+        "WOT"
+      ],
+      "bladewing the risen": [
+        "PANA"
+      ],
+      "blightsteel colossus": [
+        "MBS"
+      ],
+      "bloodghast": [
+        "DFT",
+        "HA7"
+      ],
+      "bloom tender": [
+        "ECL",
+        "SPG"
+      ],
+      "boggart harbinger": [
+        "LRW"
+      ],
+      "bone miser": [
+        "SPG"
+      ],
+      "borborygmos enraged": [
+        "GTC",
+        "PA1"
+      ],
+      "boseiju, who shelters all": [
+        "CHK"
+      ],
+      "brain freeze": [
+        "SCG",
+        "SOA"
+      ],
+      "brainstorm": [
+        "FCA",
+        "PZA",
+        "STA",
+        "TLE"
+      ],
+      "brazen borrower": [
+        "ELD",
+        "SPG"
+      ],
+      "breaking": [
+        "DGM"
+      ],
+      "broadside bombardiers": [
+        "AA3"
+      ],
+      "burden of guilt": [
+        "DKA"
+      ],
+      "burgeoning": [
+        "SPG"
+      ],
+      "carnage interpreter": [
+        "CLU"
+      ],
+      "carnifex demon": [
+        "AJMP"
+      ],
+      "cavalier of dawn": [
+        "M20",
+        "SPG"
+      ],
+      "cayth, famed mechanist": [
+        "M3C"
+      ],
+      "celes, rune knight": [
+        "FIC"
+      ],
+      "chandras ignition": [
+        "SPG"
+      ],
+      "chrome mox": [
+        "MRD",
+        "SPG"
+      ],
+      "clavileño, first of the blessed": [
+        "LCC"
+      ],
+      "cloud, ex-soldier": [
+        "FIC"
+      ],
+      "coalition relic": [
+        "FUT"
+      ],
+      "codie, vociferous codex": [
+        "SPG",
+        "STX"
+      ],
+      "collected company": [
+        "AKR",
+        "SPG"
+      ],
+      "comet, stellar pup": [
+        "UNF"
+      ],
+      "condemn": [
+        "SPG"
+      ],
+      "conquerors flail": [
+        "PZA"
+      ],
+      "consider": [
+        "MID",
+        "PIO",
+        "SPG",
+        "TLE"
+      ],
+      "consign to memory": [
+        "MH3",
+        "SPG"
+      ],
+      "coram, the undertaker": [
+        "M3C"
+      ],
+      "coveted jewel": [
+        "C18"
+      ],
+      "crashing footfalls": [
+        "SPG"
+      ],
+      "crumbling vestige": [
+        "OGW"
+      ],
+      "cryptic command": [
+        "FCA",
+        "IMA",
+        "LRW"
+      ],
+      "cursed minotaur": [
+        "AKH"
+      ],
+      "cytoplast manipulator": [
+        "PZA"
+      ],
+      "dack fayden": [
+        "VMA"
+      ],
+      "damnation": [
+        "SPG"
+      ],
+      "dark depths": [
+        "TLE",
+        "UMA"
+      ],
+      "darkness": [
+        "SPG"
+      ],
+      "daze": [
+        "NEM",
+        "SOA"
+      ],
+      "deafening silence": [
+        "ELD",
+        "SPG"
+      ],
+      "death-greeters champion": [
+        "MOC"
+      ],
+      "deceiver exarch": [
+        "NPH"
+      ],
+      "derevi, empyrial tactician": [
+        "BLC"
+      ],
+      "desert": [
+        "SPG"
+      ],
+      "desertion": [
+        "SPG"
+      ],
+      "devoted druid": [
+        "SHM",
+        "SPG"
+      ],
+      "disa the restless": [
+        "M3C"
+      ],
+      "disciple of bolas": [
+        "M13"
+      ],
+      "dismember": [
+        "ANA",
+        "SOA",
+        "SPG"
+      ],
+      "dolmen gate": [
+        "LRW",
+        "SPG"
+      ],
+      "doomed necromancer": [
+        "AJMP",
+        "J25"
+      ],
+      "door of destinies": [
+        "MOR",
+        "SPG"
+      ],
+      "doubling season": [
+        "FDN",
+        "PZA",
+        "WOT"
+      ],
+      "dragon mage": [
+        "FDN",
+        "M20"
+      ],
+      "dress down": [
+        "MH2"
+      ],
+      "drown in the loch": [
+        "ELD",
+        "SPG"
+      ],
+      "dualcaster mage": [
+        "JMP",
+        "SPG"
+      ],
+      "duskmantle, house of shadow": [
+        "RAV"
+      ],
+      "echo of eons": [
+        "ANA"
+      ],
+      "eerie ultimatum": [
+        "IKO",
+        "SPG"
+      ],
+      "elsha, threefold master": [
+        "TDC"
+      ],
+      "embercleave": [
+        "ELD",
+        "SPG"
+      ],
+      "emergent ultimatum": [
+        "IKO",
+        "SPG"
+      ],
+      "emet-selch of the third seat": [
+        "FIC"
+      ],
+      "encroaching wastes": [
+        "ANA",
+        "PA1"
+      ],
+      "endurance": [
+        "SPG"
+      ],
+      "eshki, temurs roar": [
+        "TDC"
+      ],
+      "estinien varlineau": [
+        "FIC"
+      ],
+      "evolutionary leap": [
+        "ORI"
+      ],
+      "expressive iteration": [
+        "SOA",
+        "SPG",
+        "STX"
+      ],
+      "expropriate": [
+        "SPG"
+      ],
+      "eye of ugin": [
+        "SPG"
+      ],
+      "fabricate": [
+        "SPG"
+      ],
+      "faerie macabre": [
+        "SHM",
+        "SPG"
+      ],
+      "felothar the steadfast": [
+        "TDC"
+      ],
+      "ferrafor, young yew": [
+        "ECC"
+      ],
+      "field of the dead": [
+        "M20",
+        "SPG"
+      ],
+      "fiend artisan": [
+        "IKO",
+        "SPG"
+      ],
+      "figure of destiny": [
+        "EVE"
+      ],
+      "fire covenant": [
+        "ICE"
+      ],
+      "fireblast": [
+        "VMA"
+      ],
+      "flametongue kavu": [
+        "PLS",
+        "YEOE"
+      ],
+      "flesh duplicate": [
+        "SPG"
+      ],
+      "flubs, the fool": [
+        "BLC"
+      ],
+      "force of will": [
+        "DMR",
+        "SOA"
+      ],
+      "frodo, adventurous hobbit": [
+        "LTC"
+      ],
+      "frogmite": [
+        "SPG"
+      ],
+      "fury": [
+        "SPG"
+      ],
+      "galvanic blast": [
+        "SOM",
+        "SPG"
+      ],
+      "gamble": [
+        "SPG",
+        "TLE"
+      ],
+      "genesis ultimatum": [
+        "IKO",
+        "SPG"
+      ],
+      "ghostly prison": [
+        "SPG"
+      ],
+      "glimmer lens": [
+        "ONC"
+      ],
+      "goblin bushwhacker": [
+        "SPG"
+      ],
+      "goblin chieftain": [
+        "JMP",
+        "SPG"
+      ],
+      "goblin grenade": [
+        "FEM"
+      ],
+      "goblin piledriver": [
+        "ORI"
+      ],
+      "goblin sharpshooter": [
+        "SPG"
+      ],
+      "gonti, canny acquisitor": [
+        "OTC"
+      ],
+      "goro-goro and satoru": [
+        "MOC"
+      ],
+      "graha tia, scion reborn": [
+        "FIC"
+      ],
+      "grave titan": [
+        "HA7"
+      ],
+      "gravecrawler": [
+        "DKA"
+      ],
+      "green suns zenith": [
+        "MBS",
+        "SPG"
+      ],
+      "greensleeves, maro-sorcerer": [
+        "DMC"
+      ],
+      "grief": [
+        "SPG"
+      ],
+      "grim haruspex": [
+        "KTK",
+        "SPG"
+      ],
+      "grim tutor": [
+        "M21",
+        "SPG"
+      ],
+      "griselbrand": [
+        "SIS"
+      ],
+      "guardian scalelord": [
+        "MOC"
+      ],
+      "hallowed haunting": [
+        "SPG",
+        "VOW"
+      ],
+      "hanna, ships navigator": [
+        "PANA"
+      ],
+      "hashaton, scarabs fist": [
+        "DRC"
+      ],
+      "hearthhull, the worldseed": [
+        "EOC"
+      ],
+      "heat shimmer": [
+        "LRW",
+        "SPG"
+      ],
+      "helix pinnacle": [
+        "EVE",
+        "SPG"
+      ],
+      "hero of bladehold": [
+        "TDC"
+      ],
+      "hexdrinker": [
+        "MH1"
+      ],
+      "hymn to tourach": [
+        "VMA"
+      ],
+      "idyllic tutor": [
+        "MOR",
+        "SPG",
+        "THB"
+      ],
+      "inferno titan": [
+        "HA7",
+        "HOC"
+      ],
+      "ink-eyes, servant of oni": [
+        "BLC"
+      ],
+      "inspired ultimatum": [
+        "IKO",
+        "SPG"
+      ],
+      "inspirit, flagship vessel": [
+        "EOC"
+      ],
+      "ixidor, reality sculptor": [
+        "ONS"
+      ],
+      "jace, the mind sculptor": [
+        "BLC",
+        "WWK"
+      ],
+      "jacked rabbit": [
+        "BLC"
+      ],
+      "jyoti, moag ancient": [
+        "M3C"
+      ],
+      "katilda and lier": [
+        "MOC"
+      ],
+      "kazuuls toll collector": [
+        "PA1"
+      ],
+      "kiki-jiki, mirror breaker": [
+        "CHK"
+      ],
+      "kilo, apogee mind": [
+        "EOC"
+      ],
+      "kindred charge": [
+        "SPG"
+      ],
+      "kinsbaile cavalier": [
+        "HA1",
+        "SPG"
+      ],
+      "kotis, sibsig champion": [
+        "TDC"
+      ],
+      "kuldotha rebirth": [
+        "SOM"
+      ],
+      "kwain, itinerant meddler": [
+        "BLC"
+      ],
+      "leaf-crowned visionary": [
+        "DMU",
+        "J25",
+        "SPG"
+      ],
+      "leatherback baloth": [
+        "WWK"
+      ],
+      "ledger shredder": [
+        "SNC",
+        "SPG"
+      ],
+      "legolass quick reflexes": [
+        "LTC"
+      ],
+      "leonin relic-warder": [
+        "MBS"
+      ],
+      "leovold, emissary of trest": [
+        "UMA"
+      ],
+      "library of alexandria": [
+        "SPG",
+        "VMA"
+      ],
+      "lightning greaves": [
+        "LTC",
+        "MRD"
+      ],
+      "lightning serpent": [
+        "AJMP"
+      ],
+      "locke, treasure hunter": [
+        "FIC"
+      ],
+      "lord of the undead": [
+        "SPG"
+      ],
+      "lose focus": [
+        "MH2"
+      ],
+      "lulu, stern guardian": [
+        "FIC"
+      ],
+      "mad auntie": [
+        "LRW"
+      ],
+      "maddening hex": [
+        "SPG"
+      ],
+      "magmatic insight": [
+        "ORI",
+        "PA1"
+      ],
+      "magmaw": [
+        "UMA"
+      ],
+      "magus of the library": [
+        "SPG"
+      ],
+      "magus of the moon": [
+        "SPG"
+      ],
+      "mana drain": [
+        "IMA",
+        "OTP"
+      ],
+      "mana leak": [
+        "AA2"
+      ],
+      "manamorphose": [
+        "2XM",
+        "SPG"
+      ],
+      "marsh flats": [
+        "MH2",
+        "SPG"
+      ],
+      "mass hysteria": [
+        "MRD"
+      ],
+      "mentor of the meek": [
+        "2X2",
+        "FDN",
+        "HOC",
+        "J25",
+        "JMP",
+        "M19",
+        "PIO"
+      ],
+      "metallic mimic": [
+        "KLR",
+        "PZA"
+      ],
+      "mind twist": [
+        "ANA",
+        "SPG"
+      ],
+      "mine collapse": [
+        "MH2"
+      ],
+      "mistbind clique": [
+        "LRW",
+        "SPG"
+      ],
+      "mistveil plains": [
+        "SHM",
+        "UMA"
+      ],
+      "misty rainforest": [
+        "MH2",
+        "SPG"
+      ],
+      "mog, moogle warrior": [
+        "FIC"
+      ],
+      "molten psyche": [
+        "SOM"
+      ],
+      "monologue tax": [
+        "C21"
+      ],
+      "morbid opportunist": [
+        "FIC",
+        "J25",
+        "MID",
+        "SPG"
+      ],
+      "murderous redcap": [
+        "SHM"
+      ],
+      "murmuring mystic": [
+        "GRN",
+        "J25",
+        "PIO",
+        "SPG"
+      ],
+      "myr battlesphere": [
+        "SOM"
+      ],
+      "mystery key": [
+        "CLB"
+      ],
+      "mystic snake": [
+        "SPG"
+      ],
+      "natures lore": [
+        "P02"
+      ],
+      "necrodominance": [
+        "MH3",
+        "SPG"
+      ],
+      "neriv, crackling vanguard": [
+        "TDC"
+      ],
+      "nexus of fate": [
+        "M19",
+        "SPG"
+      ],
+      "nissas defeat": [
+        "HOU",
+        "PA1"
+      ],
+      "notion thief": [
+        "PIO",
+        "SPG"
+      ],
+      "noxious revival": [
+        "SPG"
+      ],
+      "occult epiphany": [
+        "VOC"
+      ],
+      "olivia, opulent outlaw": [
+        "OTC"
+      ],
+      "omo, queen of vesuva": [
+        "M3C"
+      ],
+      "one with nothing": [
+        "SOK"
+      ],
+      "painters servant": [
+        "SHM",
+        "SPG"
+      ],
+      "pantlaza, sun-favored": [
+        "LCC"
+      ],
+      "paradise druid": [
+        "J25",
+        "SPG",
+        "WAR"
+      ],
+      "paradox haze": [
+        "SPG"
+      ],
+      "parallax wave": [
+        "NEM"
+      ],
+      "path to exile": [
+        "FIC",
+        "LTC",
+        "MAR",
+        "OMB",
+        "OTP",
+        "PZA"
+      ],
+      "pathbreaker ibex": [
+        "SPG"
+      ],
+      "pentad prism": [
+        "5DN"
+      ],
+      "persist": [
+        "MH2",
+        "SPG"
+      ],
+      "phantasmal image": [
+        "M12",
+        "SPG"
+      ],
+      "pia nalaar, chief mechanic": [
+        "DRC"
+      ],
+      "plague of vermin": [
+        "PZA"
+      ],
+      "ponder": [
+        "J21",
+        "LRW",
+        "MAR",
+        "OMB"
+      ],
+      "port razer": [
+        "SPG"
+      ],
+      "possibility storm": [
+        "DGM"
+      ],
+      "preordain": [
+        "M11",
+        "SOA"
+      ],
+      "prismatic ending": [
+        "SOA",
+        "SPG"
+      ],
+      "prismatic vista": [
+        "SPG"
+      ],
+      "putrid warrior": [
+        "APC"
+      ],
+      "pyrokinesis": [
+        "DDL"
+      ],
+      "qasali pridemage": [
+        "ARB"
+      ],
+      "rakdos charm": [
+        "C16",
+        "PA1"
+      ],
+      "rat colony": [
+        "DOM",
+        "SPG"
+      ],
+      "regal force": [
+        "AA4",
+        "EVE",
+        "J21",
+        "SPG"
+      ],
+      "relentless rats": [
+        "SPG"
+      ],
+      "rhythm of the wild": [
+        "PZA",
+        "RNA"
+      ],
+      "rikku, resourceful guardian": [
+        "FIC"
+      ],
+      "risen reef": [
+        "M20",
+        "SPG"
+      ],
+      "roast": [
+        "DTK",
+        "PA1"
+      ],
+      "robe of stars": [
+        "SPG"
+      ],
+      "root maze": [
+        "SPG"
+      ],
+      "ruinous ultimatum": [
+        "FIC",
+        "IKO",
+        "SPG"
+      ],
+      "sacrifice": [
+        "SPG"
+      ],
+      "saheeli, radiant creator": [
+        "DRC"
+      ],
+      "sam, loyal attendant": [
+        "LTC"
+      ],
+      "sanctum of ugin": [
+        "BFZ",
+        "PA1"
+      ],
+      "saruman, the white hand": [
+        "LTC"
+      ],
+      "satya, aetherflux genius": [
+        "M3C"
+      ],
+      "sauron, lord of the rings": [
+        "LTC"
+      ],
+      "scalding tarn": [
+        "MH2",
+        "SPG"
+      ],
+      "scapeshift": [
+        "M19",
+        "MOR",
+        "SPG"
+      ],
+      "scion of draco": [
+        "MH2"
+      ],
+      "secluded courtyard": [
+        "FDN",
+        "NEO",
+        "SPG"
+      ],
+      "seething song": [
+        "MRD"
+      ],
+      "shadowspear": [
+        "PZA",
+        "THB"
+      ],
+      "shard of broken glass": [
+        "SOI"
+      ],
+      "shiko and narset, unified": [
+        "TDC"
+      ],
+      "show and tell": [
+        "MAR",
+        "SPG"
+      ],
+      "silverclad ferocidons": [
+        "PZA",
+        "RIX"
+      ],
+      "skysovereign, consul flagship": [
+        "KLR",
+        "SPG"
+      ],
+      "slimefoot and squee": [
+        "MOC"
+      ],
+      "slippery bogle": [
+        "SPG"
+      ],
+      "sliver overlord": [
+        "SPG"
+      ],
+      "sneak attack": [
+        "USG",
+        "WOT"
+      ],
+      "snuff out": [
+        "GVL"
+      ],
+      "solitude": [
+        "SPG"
+      ],
+      "sorin markov": [
+        "M12"
+      ],
+      "soul warden": [
+        "HA1",
+        "SPG"
+      ],
+      "sphinxs tutelage": [
+        "PIO",
+        "SPG"
+      ],
+      "spirit of the hearth": [
+        "EVE"
+      ],
+      "splinter twin": [
+        "SPG"
+      ],
+      "stoneforge mystic": [
+        "SPG",
+        "WWK"
+      ],
+      "strip mine": [
+        "EOS",
+        "VMA"
+      ],
+      "sublime epiphany": [
+        "FIC",
+        "M21",
+        "SPG"
+      ],
+      "subtlety": [
+        "SPG"
+      ],
+      "survival of the fittest": [
+        "EXO"
+      ],
+      "sword of fire and ice": [
+        "HA7",
+        "MAR",
+        "SPG"
+      ],
+      "sword of sinew and steel": [
+        "PZA"
+      ],
+      "swords to plowshares": [
+        "FIC",
+        "J21",
+        "LTC",
+        "SPG",
+        "STA"
+      ],
+      "sylvan library": [
+        "SPG"
+      ],
+      "sylvan tutor": [
+        "SPG"
+      ],
+      "szarel, genesis shepherd": [
+        "EOC"
+      ],
+      "talisman of dominance": [
+        "AA1"
+      ],
+      "talisman of hierarchy": [
+        "AA1"
+      ],
+      "talisman of indulgence": [
+        "AA1"
+      ],
+      "talisman of progress": [
+        "AA1"
+      ],
+      "tarfire": [
+        "LRW"
+      ],
+      "tataru taru": [
+        "FIC"
+      ],
+      "teleportation circle": [
+        "AFR",
+        "PZA"
+      ],
+      "temmet, naktamuns will": [
+        "DRC"
+      ],
+      "temporal manipulation": [
+        "SPG"
+      ],
+      "terra, herald of hope": [
+        "FIC"
+      ],
+      "teval, the balanced scale": [
+        "TDC"
+      ],
+      "the gitrog monster": [
+        "BLC",
+        "PANA"
+      ],
+      "the reaper, king no more": [
+        "ECC"
+      ],
+      "thought-knot seer": [
+        "EA2",
+        "SPG"
+      ],
+      "thoughtcast": [
+        "J25",
+        "SPG"
+      ],
+      "thousand-year elixir": [
+        "LRW",
+        "SPG"
+      ],
+      "through the breach": [
+        "CHK"
+      ],
+      "tidehollow sculler": [
+        "ALA"
+      ],
+      "tidus, yunas guardian": [
+        "FIC"
+      ],
+      "tifa, martial artist": [
+        "FIC"
+      ],
+      "timeless dragon": [
+        "MH2"
+      ],
+      "tireless tracker": [
+        "EA1",
+        "FIC",
+        "J25",
+        "SIR",
+        "SPG"
+      ],
+      "titania, protector of argoth": [
+        "MH2"
+      ],
+      "torsten, founder of benalia": [
+        "DMC"
+      ],
+      "toski, bearer of secrets": [
+        "KHM",
+        "SPG"
+      ],
+      "tourach, dread cantor": [
+        "MH2"
+      ],
+      "tragic slip": [
+        "J25",
+        "SIS",
+        "SPG"
+      ],
+      "treacherous terrain": [
+        "C16"
+      ],
+      "triton shorestalker": [
+        "JOU",
+        "PA1"
+      ],
+      "trouble in pairs": [
+        "PZA"
+      ],
+      "ulalek, fused atrocity": [
+        "M3C"
+      ],
+      "umezawas jitte": [
+        "AA3",
+        "PZA"
+      ],
+      "undercity sewers": [
+        "MKM",
+        "PZA"
+      ],
+      "underworld breach": [
+        "PZA",
+        "THB"
+      ],
+      "unexpectedly absent": [
+        "C13"
+      ],
+      "unholy heat": [
+        "J21",
+        "SPG"
+      ],
+      "unmarked grave": [
+        "MH2"
+      ],
+      "upheaval": [
+        "MH2",
+        "ODY"
+      ],
+      "ureni of the unwritten": [
+        "TDC"
+      ],
+      "urzas bauble": [
+        "ANA"
+      ],
+      "vampire hexmage": [
+        "ZEN"
+      ],
+      "vengeant vampire": [
+        "G18"
+      ],
+      "verdant catacombs": [
+        "MH2",
+        "SPG"
+      ],
+      "victimize": [
+        "MH3",
+        "SPG"
+      ],
+      "vindicate": [
+        "APC",
+        "MH2"
+      ],
+      "wakka, devoted guardian": [
+        "FIC"
+      ],
+      "wanderwine prophets": [
+        "LRW",
+        "SPG"
+      ],
+      "warping wail": [
+        "OGW",
+        "PA1",
+        "SPG"
+      ],
+      "waves of aggression": [
+        "PZA"
+      ],
+      "whir of invention": [
+        "KLR",
+        "SPG"
+      ],
+      "winds of abandon": [
+        "ANA",
+        "SOA"
+      ],
+      "woodfall primus": [
+        "SHM"
+      ],
+      "xolatoyac, the smiling flood": [
+        "LCC"
+      ],
+      "yshtola, nights blessed": [
+        "FIC"
+      ],
+      "yuffie, materia hunter": [
+        "FIC"
+      ],
+      "yuma, proud protector": [
+        "OTC"
+      ],
+      "yuna, grand summoner": [
+        "FIC"
+      ],
+      "zuran orb": [
+        "MH2"
+      ],
+      "zurgo stormrender": [
+        "TDC"
+      ]
+    },
+    "review": {},
+    "unknown": [
+      "OMB"
+    ],
+    "protected": [
+      "adrix and nev, twincasters",
+      "akromas memorial",
+      "archaeomancer",
+      "archmage emeritus",
+      "arid mesa",
+      "austere command",
+      "baloth prime",
+      "bitterblossom",
+      "blightsteel colossus",
+      "bloom tender",
+      "bone miser",
+      "brain freeze",
+      "brazen borrower",
+      "burgeoning",
+      "carnage interpreter",
+      "cavalier of dawn",
+      "chandras ignition",
+      "chrome mox",
+      "coalition relic",
+      "codie, vociferous codex",
+      "collected company",
+      "comet, stellar pup",
+      "condemn",
+      "consider",
+      "consign to memory",
+      "coveted jewel",
+      "crashing footfalls",
+      "dack fayden",
+      "damnation",
+      "darkness",
+      "daze",
+      "deafening silence",
+      "death-greeters champion",
+      "deceiver exarch",
+      "desert",
+      "desertion",
+      "devoted druid",
+      "dismember",
+      "dolmen gate",
+      "door of destinies",
+      "dress down",
+      "drown in the loch",
+      "dualcaster mage",
+      "echo of eons",
+      "eerie ultimatum",
+      "embercleave",
+      "emergent ultimatum",
+      "endurance",
+      "expressive iteration",
+      "expropriate",
+      "eye of ugin",
+      "fabricate",
+      "faerie macabre",
+      "field of the dead",
+      "fiend artisan",
+      "figure of destiny",
+      "fire covenant",
+      "fireblast",
+      "flametongue kavu",
+      "flesh duplicate",
+      "force of will",
+      "frogmite",
+      "fury",
+      "galvanic blast",
+      "gamble",
+      "genesis ultimatum",
+      "ghostly prison",
+      "glimmer lens",
+      "goblin bushwhacker",
+      "goblin chieftain",
+      "goblin sharpshooter",
+      "gravecrawler",
+      "green suns zenith",
+      "grief",
+      "grim haruspex",
+      "grim tutor",
+      "guardian scalelord",
+      "hallowed haunting",
+      "heat shimmer",
+      "helix pinnacle",
+      "hero of bladehold",
+      "hexdrinker",
+      "hymn to tourach",
+      "idyllic tutor",
+      "inspired ultimatum",
+      "jacked rabbit",
+      "kiki-jiki, mirror breaker",
+      "kindred charge",
+      "kinsbaile cavalier",
+      "leaf-crowned visionary",
+      "ledger shredder",
+      "leovold, emissary of trest",
+      "library of alexandria",
+      "lord of the undead",
+      "lose focus",
+      "maddening hex",
+      "magus of the library",
+      "magus of the moon",
+      "manamorphose",
+      "marsh flats",
+      "mind twist",
+      "mine collapse",
+      "mistbind clique",
+      "misty rainforest",
+      "morbid opportunist",
+      "murmuring mystic",
+      "myr battlesphere",
+      "mystic snake",
+      "natures lore",
+      "necrodominance",
+      "nexus of fate",
+      "notion thief",
+      "noxious revival",
+      "occult epiphany",
+      "painters servant",
+      "paradise druid",
+      "paradox haze",
+      "parallax wave",
+      "pathbreaker ibex",
+      "pentad prism",
+      "persist",
+      "phantasmal image",
+      "port razer",
+      "preordain",
+      "prismatic ending",
+      "prismatic vista",
+      "pyrokinesis",
+      "qasali pridemage",
+      "rat colony",
+      "regal force",
+      "relentless rats",
+      "risen reef",
+      "robe of stars",
+      "root maze",
+      "ruinous ultimatum",
+      "sacrifice",
+      "scalding tarn",
+      "scapeshift",
+      "scion of draco",
+      "secluded courtyard",
+      "seething song",
+      "show and tell",
+      "skysovereign, consul flagship",
+      "slippery bogle",
+      "sliver overlord",
+      "snuff out",
+      "solitude",
+      "soul warden",
+      "sphinxs tutelage",
+      "splinter twin",
+      "stoneforge mystic",
+      "sublime epiphany",
+      "subtlety",
+      "survival of the fittest",
+      "sword of fire and ice",
+      "swords to plowshares",
+      "sylvan library",
+      "sylvan tutor",
+      "temporal manipulation",
+      "thought-knot seer",
+      "thoughtcast",
+      "thousand-year elixir",
+      "through the breach",
+      "tireless tracker",
+      "titania, protector of argoth",
+      "torsten, founder of benalia",
+      "toski, bearer of secrets",
+      "tourach, dread cantor",
+      "tragic slip",
+      "unexpectedly absent",
+      "unholy heat",
+      "unmarked grave",
+      "upheaval",
+      "urzas bauble",
+      "vampire hexmage",
+      "verdant catacombs",
+      "victimize",
+      "vindicate",
+      "wanderwine prophets",
+      "warping wail",
+      "whir of invention",
+      "winds of abandon",
+      "woodfall primus",
+      "zuran orb"
+    ],
+    "reclassified": [
+      "ancient tomb",
+      "arcbound ravager",
+      "ashcoat of the shadow swarm",
+      "broadside bombardiers",
+      "conquerors flail",
+      "cryptic command",
+      "cytoplast manipulator",
+      "dark depths",
+      "doomed necromancer",
+      "grave titan",
+      "griselbrand",
+      "inferno titan",
+      "mana leak",
+      "metallic mimic",
+      "plague of vermin",
+      "ponder",
+      "strip mine",
+      "sword of sinew and steel",
+      "talisman of dominance",
+      "talisman of hierarchy",
+      "talisman of indulgence",
+      "talisman of progress",
+      "trouble in pairs",
+      "umezawas jitte",
+      "waves of aggression"
+    ]
   }
 }

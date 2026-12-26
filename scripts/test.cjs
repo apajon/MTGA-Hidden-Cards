@@ -83,3 +83,26 @@ test('Dictionnaire français hors ligne, Cube et Hors série',()=>{
  assert.equal(names.daze,'Hébétude')
  assert(Object.keys(names).length>15000)
 })
+
+test('The two catalogues remain independent and a visible reprint wins',()=>{
+ const d=require('../dist/catalog.json')
+ const v=d.discovery
+ assert(v && Object.keys(v.extra).length>0)
+ const registry=require('./arena_sets.json').sets
+ const protectedNames=new Set(v.protected)
+ for(const [k,c] of Object.entries(v.extra)){
+  assert.equal(atlas.key(c.name),k)
+  assert(!d.items[k]&&!d.guests.results[k]&&!v.regular[k])
+  assert(v.sources[k].length && v.sources[k].every(s=>registry[s].status==='hidden'))
+ }
+ for(const k of v.reclassified){
+  assert(v.regular[k] && !protectedNames.has(k))
+  assert(v.sources[k].some(s=>registry[s].status==='visible'))
+ }
+ for(const k of Object.keys(v.review))assert(!v.extra[k])
+})
+test('Android filters distinguish anthologies, Commander sets and Special Guests',()=>{
+ const sets=require('./arena_sets.json').sets
+ for(const s of ['AA3','HA3','SOC','PZA'])assert.equal(sets[s].status,'visible')
+ assert.equal(sets.SPG.status,'special')
+})
