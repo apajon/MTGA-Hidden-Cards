@@ -182,3 +182,28 @@ test('Alphabetical order uses the translated caption',()=>{
  for(const [lang,mode,first] of [['fr','az','b'],['fr','za','a'],['en','az','a']])
  assert.equal([...cards].sort(order.compare(mode,lang,c=>c[lang]))[0][0],first)
 })
+
+const scryfall=require('./scryfall.cjs')
+test('429 respects Retry-After and renews the timeout',async()=>{
+ const waits=[],signals=[]
+ const client=scryfall(async (_,opts)=>{
+  signals.push(opts.signal)
+  return signals.length===1?new Response(null,{status:429,headers:{'Retry-After':'55'}}):new Response()
+ },async ms=>waits.push(ms),()=>{})
+ assert.equal((await client('test')).status,200)
+ assert.deepEqual(waits,[55000])
+ assert.notEqual(signals[0],signals[1])
+})
+test('Repeated throttling stops after three retries and blocks further queries',async()=>{
+ const waits=[]
+ let count=0
+ const client=scryfall(async()=>{count++;return new Response(null,{status:429})},async ms=>waits.push(ms),()=>{})
+ await assert.rejects(client('test'),/429/)
+ await assert.rejects(client('next'),/429/)
+ assert.equal(count,4)
+ assert.deepEqual(waits,[15000,30000,60000])
+})
+test('Long server cooldown aborts instead of retrying early',async()=>{
+ const client=scryfall(async()=>new Response(null,{status:429,headers:{'Retry-After':'600'}}),assert.fail)
+ await assert.rejects(client('test'),/429/)
+})
