@@ -34,7 +34,11 @@ if(english){
 const $=id=>document.getElementById(id),get=k=>JSON.parse(localStorage.getItem(k)||'{}'),put=(k,x)=>localStorage.setItem(k,JSON.stringify(x)),cards=new Map(),fav=get('stars'),seen=get('seen'),initial=!Object.keys(seen).length
 const commonSets={}
 let sources={}
-function visible(k){return tab===5?!!commonSets[k]:tab===4||!commonSets[k]}
+const pendingCards=new Set()
+function visible(k){
+ if(pendingCards.has(k))return tab===4
+ return tab===5?!!commonSets[k]:tab===4||!commonSets[k]
+}
 const translations=get('atlasFR2')
 const fr=Object.assign(Object.create(null),translations.names,globalThis.atlasNames)
 const fold=s=>key(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'')
@@ -118,6 +122,7 @@ const caption=()=>{
 captions.push(caption);caption()
 link.children[2].textContent=[c.cost==="Terrain"?t("Terrain","Land"):c.cost,(english?{rare:'Rare',mythic:'Mythic',common:'Common',uncommon:'Uncommon'}:{rare:'Rare',mythic:'Mythique',common:'Commune',uncommon:'Unco'})[c.r]||t('Rareté à vérifier','Unknown rarity')].filter(Boolean).join(' · ')
 link.children[3].textContent=c.spg?((AtlasSync.recentGuest(c)?t('Nouveau · ','New · '):'')+'SPG #'+c.collector_number+' · '+c.date):commonSets[k]?t('Déjà disponible · ','Already available · ')+commonSets[k]:(fresh(k)?t('Nouveau · ','New · '):'')+(english&&c.group==='Hors série'?'Special releases':c.group)+(c.date?' · '+c.date:'')
+if(pendingCards.has(k))link.children[3].textContent=t('Édition à vérifier','Set under review')
 if(!c.spg&&!commonSets[k]&&sources[k]?.length)link.children[3].textContent+=' · '+sources[k].join(', ')
 link.children[4].textContent=t('Brawl compétitif · ','Competitive Brawl · ')+(english?{legal:'legal',not_legal:'not legal',banned:'banned'}:{legal:'légal',not_legal:'non légal',banned:'banni'})[c.legal]
 if(!['legal','not_legal','banned'].includes(c.legal))link.children[4].textContent=t('Brawl compétitif à vérifier','Competitive Brawl legality unknown')
@@ -168,6 +173,11 @@ async function start(){
  for(const {c,cube,extra} of Object.values(data.items||get('cards')))ingest(c,cube,extra)
  for(const c of Object.values(overlay?.filtered||{}))ingest(c,false,true)
  for(const c of Object.values(overlay?.extra||{}))ingest(c,false,true)
+ pendingCards.clear()
+ for(const [k,c] of Object.entries(overlay?.pendingCards||{})){
+   ingest(c,false,true)
+   pendingCards.add(k)
+ }
  sources=overlay?.sources||{}
  mark();draw();translate()
  }

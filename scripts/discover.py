@@ -8,7 +8,7 @@ def lines():
     if len(sys.argv)>1:
         with gzip.open(sys.argv[1]) as stream: yield from stream
         return
-    with fetch('https://api.scryfall.com/bulk-data/default-cards') as f: meta=json.load(f)
+    with fetch('https://api.scryfall.com/bulk-data/default_cards') as f: meta=json.load(f)
     url=meta.get('jsonl_download_uri') or meta['download_uri']
     with fetch(url) as r,tempfile.TemporaryFile() as tmp:
         shutil.copyfileobj(r,tmp)
@@ -59,9 +59,10 @@ def compact(c):
                 scryfall_uri=c['scryfall_uri'])
 
 extra,regular,sources,review={},{},{},{}
-# Keep both generations so a reprint remains available on later runs.
+# Retain V2 metadata across every transition, including unresolved reprints.
 previous=d.get('discovery') or {}
-published={**previous.get('filtered',{}),**previous.get('extra',{})}
+published={**previous.get('pendingCards',{}),**previous.get('filtered',{}),**previous.get('extra',{})}
+pending_cards={}
 filtered={}
 unknown=set()
 for k,prints in sorted(groups.items()):
@@ -81,6 +82,11 @@ for k,prints in sorted(groups.items()):
         regular[k]=', '.join(sorted(mapped))
         sources[k]=sorted(codes)
         continue
+    if pending and k in published:
+        pending_cards[k]=published[k]
+        review[k]=sorted(pending)
+        sources[k]=sorted(codes)
+        continue
     valid=[c for c in prints if playable(c)]
     if mapped or not valid or k.startswith('a-'):
         continue
@@ -90,7 +96,7 @@ for k,prints in sorted(groups.items()):
     extra[k]=compact(max(valid,key=lambda c:c['released_at']))
     sources[k]=sorted(codes)
 
-result=dict(extra=extra,filtered=filtered,regular=regular,sources=sources,review=review,
+result=dict(extra=extra,filtered=filtered,pendingCards=pending_cards,regular=regular,sources=sources,review=review,
             unknown=sorted(unknown),protected=sorted(guests|cube),
             reclassified=sorted(regular.keys()&visible))
 print(f'{len(groups)} Arena names, +{len(extra)} discoveries, {len(result["reclassified"])} reclassified',file=sys.stderr)

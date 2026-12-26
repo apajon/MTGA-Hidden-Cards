@@ -125,7 +125,7 @@ test('Bulk discovery keeps both faces and preserves reprints across weekly runs'
     .filter(x=>x&&!x.startsWith('#')).map(x=>JSON.stringify({...base,name:x.split('|')[0]}))
  function run(discovery,reprint){
   const printings=[split,{...base,name:'Original',oracle_text:'Full rules',card_faces:split.card_faces}]
-  if(reprint)printings.push({...split,set:'fdn'})
+  if(reprint)printings.push({...split,set:reprint===true?'fdn':reprint})
   const lines=[padding,...seed,...printings.map(c=>JSON.stringify(c))]
   fs.writeFileSync(bulk,require('node:zlib').gzipSync(lines.join('\n')))
   return JSON.parse(execFileSync('python3',['scripts/discover.py',bulk],{
@@ -142,6 +142,16 @@ test('Bulk discovery keeps both faces and preserves reprints across weekly runs'
   assert.equal(current.regular.breaking,'FDN')
   assert.deepEqual(current.filtered.breaking,first.extra.breaking)
  }
+ const pending=run(first,'test-unmapped')
+ const repeated=run(pending,'test-unmapped')
+ for(const snapshot of [pending,repeated,run(second,'test-unmapped')]){
+  assert.deepEqual(snapshot.pendingCards.breaking,first.extra.breaking)
+  assert.deepEqual(snapshot.review.breaking,['TEST-UNMAPPED'])
+  assert(!snapshot.extra.breaking && !snapshot.filtered.breaking && !snapshot.regular.breaking)
+ }
+ assert(!run(undefined,'test-unmapped').pendingCards.breaking)
+ assert.deepEqual(run(repeated,true).filtered.breaking,first.extra.breaking)
+ assert.deepEqual(run(repeated,false).extra.breaking,first.extra.breaking)
  const restored=run(second,false)
  assert(!restored.filtered.breaking && restored.extra.breaking)
 })
