@@ -23,7 +23,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test scripts/test.cjs
+      - run: node scripts/filter.cjs
+      - run: node --test scripts/test.cjs scripts/review.test.cjs
       - name: Check browser scripts
         run: |
           for file in dist/*.js; do node --check "$file"; done
@@ -36,6 +37,8 @@ jobs:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      report: ${{ steps.scan.outputs.report }}
     permissions:
       contents: write
     steps:
@@ -43,13 +46,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Audit Arena codes and cache the bulk snapshot
+        id: scan
+        run: |
+          python3 scripts/arena_bulk.py "$RUNNER_TEMP/arena.gz" > "$RUNNER_TEMP/report.json"
+          echo "report=$(cat "$RUNNER_TEMP/report.json")" >> "$GITHUB_OUTPUT"
+          node scripts/review-sets.cjs "$RUNNER_TEMP/report.json" >> "$GITHUB_STEP_SUMMARY"
       - name: Actualiser les noms français
         continue-on-error: true
         run: |
           set -o pipefail
           curl -fsSL --retry 3 https://mtgjson.com/api/v5/AtomicCards.json.xz | xz -dc | python3 scripts/french.py
       - run: node scripts/update.cjs
-      - run: node --test scripts/test.cjs
+        env:
+          SCRYFALL_BULK: ${{ runner.temp }}/arena.gz
+      - run: node --test scripts/test.cjs scripts/review.test.cjs
       - name: Conserver le catalogue
         run: |
           git config user.name "github-actions[bot]"
@@ -61,6 +72,32 @@ jobs:
         if: vars.PUBLISH_PAGES == 'true'
         with:
           path: dist
+  review:
+    needs: sync
+    if: >-
+      !cancelled() && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') &&
+      needs.sync.outputs.report != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Maintain Arena review issue and proposal
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT: ${{ needs.sync.outputs.report }}
+        run: |
+          printf '%s' "$REPORT" > "$RUNNER_TEMP/report.json"
+          node scripts/review-sets.cjs "$RUNNER_TEMP/report.json" --publish
   pages:
     needs: [check, sync]
     if: >-
