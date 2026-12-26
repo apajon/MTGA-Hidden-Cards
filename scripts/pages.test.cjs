@@ -11,7 +11,7 @@ test('Without a site token, Pages keeps the original catalogue and no beacon',t=
  const dir=target(t)
  build('dist',dir)
  const html=fs.readFileSync(dir+'/index.html','utf8')
- assert.equal(html,fs.readFileSync('dist/index.html','utf8'))
+ assert.equal(html.replace(/\.js\?v=[a-f0-9]{16}/g,'.js'),fs.readFileSync('dist/index.html','utf8'))
  assert.doesNotMatch(html,/cloudflareinsights/)
  assert.doesNotMatch(fs.readFileSync(dir+'/go/reddit/index.html','utf8'),/data-cf-beacon/)
 })
@@ -32,4 +32,29 @@ test('Reject malformed configuration before creating any artifact',t=>{
  const dir=target(t)
  assert.throws(()=>build('dist',dir,'<script>'),/site token/)
  assert(!fs.existsSync(dir))
+})
+test('Only modified scripts change URL across deployments and all entry points',t=>{
+ const source=target(t)
+ fs.cpSync('dist',source,{recursive:true})
+ function versions(token){
+  const dir=target(t)
+  build(source,dir,token)
+  const expected={}
+  for(const name of ['app.js','fr.js','sync.js','order.js']){
+   expected[name]=require('node:crypto').createHash('sha256')
+    .update(fs.readFileSync(path.join(dir,name))).digest('hex').slice(0,16)
+  }
+  for(const route of ['','go/brawl-hub','go/mtg-fr','go/reddit']){
+   const html=fs.readFileSync(path.join(dir,route,'index.html'),'utf8')
+   for(const [name,hash] of Object.entries(expected))assert.ok(html.includes('src="'+name+'?v='+hash+'"'))
+   assert(!html.includes('beacon.min.js?v='))
+  }
+  return expected
+ }
+ const first=versions()
+ assert.deepEqual(versions('ab'.repeat(16)),first)
+ fs.appendFileSync(path.join(source,'app.js'),'\n// Changed script\n')
+ const next=versions()
+ assert.notEqual(next['app.js'],first['app.js'])
+ assert.deepEqual(next,{...first,'app.js':next['app.js']})
 })

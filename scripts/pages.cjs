@@ -1,6 +1,7 @@
 // Only the deployment artifact contains analytics. Never modify the tracked site.
 const fs = require('node:fs')
 const path = require('node:path')
+const {createHash} = require('node:crypto')
 const channels = ['brawl-hub', 'mtg-fr', 'reddit']
 
 function build(source, output, token = '') {
@@ -10,6 +11,11 @@ function build(source, output, token = '') {
   let html = fs.readFileSync(path.join(source, 'index.html'), 'utf8')
   if (!html.includes('</footer>') || !html.includes('</html>') || !html.includes('<style>') ||
       /<base\b|data-cf-beacon/i.test(html)) throw Error('Check the Pages HTML template')
+  // Use the same content-based URLs for the homepage and all campaign links.
+  html = html.replace(/(<script\b[^>]*?\bsrc=["'])([\w.-]+\.js)(?=["'])/gi, (_, prefix, file) => {
+    const hash = createHash('sha256').update(fs.readFileSync(path.join(source, file))).digest('hex')
+    return prefix + file + '?v=' + hash.slice(0, 16)
+  })
   if (key) {
     const notice = '<small><a href="https://www.cloudflare.com/web-analytics/" rel="noopener noreferrer">Cloudflare Web Analytics</a> · Statistiques sans cookies / Cookie-free traffic statistics</small>'
     const beacon = `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${key}"}'></script>`
