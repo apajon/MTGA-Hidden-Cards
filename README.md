@@ -252,6 +252,8 @@ Your preferences are stored locally in your browser, including:
 
 No MTG Arena credentials are required.
 
+When enabled, [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) measures page traffic and performance without analytics cookies. The catalogue does not send favourites, language preferences or card searches as custom events. Shared campaign links identify which link was used. Visits are not a count of distinct people.
+
 The website uses external services to retrieve public card information and artwork.
 
 Clearing your browser's local storage will reset your saved preferences.
@@ -372,7 +374,7 @@ cd MTGA-Hidden-Cards
 
 ```bash
 node scripts/filter.cjs
-node --test scripts/test.cjs scripts/review.test.cjs
+node --test scripts/test.cjs scripts/review.test.cjs scripts/pages.test.cjs
 ```
 
 ### Update the catalogue
@@ -401,6 +403,12 @@ Open http://localhost:8000 in your browser.
 | `catalog.yml` | Every Wednesday or manual execution on main | Refresh data and translations, validate, commit and publish. |
 
 Select GitHub Actions as the Pages source and set the repository variable `PUBLISH_PAGES` to `true`. Merges publish automatically. Run `catalog.yml` manually on main to refresh the catalogue between scheduled updates.
+
+### Optional traffic measurement
+
+In Cloudflare Web Analytics add the hostname `apajon.github.io` for manual JavaScript installation. In GitHub Actions repository variables, set `CF_WEB_ANALYTICS_TOKEN` to the public site token from the snippet. Never use an API token. Set the variable before deploying. Deleting it and redeploying disables the beacon. A variable change alone does not redeploy the site.
+
+The push and sync jobs build a temporary Pages artifact. The source under `dist/` stays uninstrumented. In Cloudflare filter by the path under `/MTGA-Hidden-Cards/`. Use `go/brawl-hub/`, `go/mtg-fr/` and `go/reddit/` under that path to compare shared links. Forwarded links still count toward the original path.
 
 ### Reviewing new Arena sets
 
