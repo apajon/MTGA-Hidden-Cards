@@ -322,8 +322,7 @@ MTGA-Hidden-Cards/
 ├── .github/
 │   ├── FUNDING.yml
 │   └── workflows/
-│       ├── catalog.yml
-│       └── pages.yml
+│       └── catalog.yml
 ├── dist/
 │   ├── index.html
 │   ├── app.js
@@ -333,6 +332,8 @@ MTGA-Hidden-Cards/
 │   ├── catalog.json
 │   └── MTGJSON-LICENSE.txt
 ├── scripts/
+│   ├── arena_sets.json
+│   ├── discover.py
 │   ├── update.cjs
 │   ├── test.cjs
 │   └── french.py
@@ -383,10 +384,15 @@ Open http://localhost:8000 in your browser.
 
 | Workflow | Trigger | Purpose |
 |---|---|---|
-| `pages.yml` | Push to main or manual execution | Test and deploy the website. |
 | `catalog.yml` | Every Wednesday or manual execution | Update card data and translations, then trigger deployment. |
 
-GitHub Pages must be configured to use GitHub Actions as its publishing source.
+Select GitHub Actions as the Pages source and set the repository variable `PUBLISH_PAGES` to `true`. Run `catalog.yml` manually after merging to publish immediately.
+
+### How discovery works
+
+The targeted scan tracks known releases and Cube rewards. A second pass groups Scryfall Arena printings by card name and checks all their sets against the Android filter registry in `scripts/arena_sets.json`. Cards with a mapped printing move to the filtered tab. Cube and Special Guests keep dedicated coverage. Unknown set codes trigger a workflow warning and new unresolved cards stay under review until the registry is updated. The registry records observed filters, not a guarantee of craftability.
+
+Both passes run before replacing the catalogue. The browser reloads the published result without downloading the bulk data. To test the second pass with an existing snapshot, run `SCRYFALL_BULK=/path/to/default-cards.jsonl.gz node scripts/update.cjs --reuse-targeted`.
 
 </details>
 

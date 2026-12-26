@@ -1,0 +1,1073 @@
+{
+  "date": "2026-12-26",
+  "locale": "fr",
+  "scope": "Android · Toutes les extensions. Hidden = aucun filtre dédié repéré. Les codes sont déduits des libellés. OMB possible correspondance avec MAR.",
+  "sets": {
+    "2X2": {
+      "name": "Double Masters 2022",
+      "status": "hidden",
+      "capture": null
+    },
+    "2XM": {
+      "name": "Double Masters",
+      "status": "hidden",
+      "capture": null
+    },
+    "5DN": {
+      "name": "Fifth Dawn",
+      "status": "hidden",
+      "capture": null
+    },
+    "AA1": {
+      "name": "Arena Anthology 1",
+      "status": "visible",
+      "capture": 13
+    },
+    "AA2": {
+      "name": "Arena Anthology 2",
+      "status": "visible",
+      "capture": 13
+    },
+    "AA3": {
+      "name": "Arena Anthology 3",
+      "status": "visible",
+      "capture": 13
+    },
+    "AA4": {
+      "name": "Arena Anthology 4",
+      "status": "visible",
+      "capture": 13
+    },
+    "AER": {
+      "name": "Aether Revolt",
+      "status": "hidden",
+      "capture": null
+    },
+    "AFR": {
+      "name": "Adventures in the Forgotten Realms",
+      "status": "visible",
+      "capture": 9
+    },
+    "AJMP": {
+      "name": "Jumpstart Arena Exclusives",
+      "status": "hidden",
+      "capture": null
+    },
+    "AKH": {
+      "name": "Amonkhet",
+      "status": "hidden",
+      "capture": null
+    },
+    "AKR": {
+      "name": "Amonkhet Remastered",
+      "status": "visible",
+      "capture": 10
+    },
+    "ALA": {
+      "name": "Shards of Alara",
+      "status": "hidden",
+      "capture": null
+    },
+    "ANA": {
+      "name": "Arena New Player Experience",
+      "status": "hidden",
+      "capture": null
+    },
+    "ANB": {
+      "name": "Arena Beginner Set",
+      "status": "visible",
+      "capture": 14
+    },
+    "APC": {
+      "name": "Apocalypse",
+      "status": "hidden",
+      "capture": null
+    },
+    "ARB": {
+      "name": "Alara Reborn",
+      "status": "hidden",
+      "capture": null
+    },
+    "BFZ": {
+      "name": "Battle for Zendikar",
+      "status": "hidden",
+      "capture": null
+    },
+    "BIG": {
+      "name": "The Big Score",
+      "status": "visible",
+      "capture": 6
+    },
+    "BLB": {
+      "name": "Bloomburrow",
+      "status": "visible",
+      "capture": 5
+    },
+    "BLC": {
+      "name": "Bloomburrow Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "BRO": {
+      "name": "The Brothers' War",
+      "status": "visible",
+      "capture": 7
+    },
+    "BRR": {
+      "name": "The Brothers' War Retro Artifacts",
+      "status": "visible",
+      "capture": 12
+    },
+    "C13": {
+      "name": "Commander 2013",
+      "status": "hidden",
+      "capture": null
+    },
+    "C16": {
+      "name": "Commander 2016",
+      "status": "hidden",
+      "capture": null
+    },
+    "C18": {
+      "name": "Commander 2018",
+      "status": "hidden",
+      "capture": null
+    },
+    "C21": {
+      "name": "Commander 2021",
+      "status": "hidden",
+      "capture": null
+    },
+    "CHK": {
+      "name": "Champions of Kamigawa",
+      "status": "hidden",
+      "capture": null
+    },
+    "CLB": {
+      "name": "Commander Legends: Battle for Baldur's Gate",
+      "status": "hidden",
+      "capture": null
+    },
+    "CLU": {
+      "name": "Ravnica: Clue Edition",
+      "status": "hidden",
+      "capture": null
+    },
+    "CMM": {
+      "name": "Commander Masters",
+      "status": "hidden",
+      "capture": null
+    },
+    "CMR": {
+      "name": "Commander Legends",
+      "status": "hidden",
+      "capture": null
+    },
+    "DDL": {
+      "name": "Duel Decks: Heroes vs. Monsters",
+      "status": "hidden",
+      "capture": null
+    },
+    "DDU": {
+      "name": "Duel Decks: Elves vs. Inventors",
+      "status": "hidden",
+      "capture": null
+    },
+    "DFT": {
+      "name": "Aetherdrift",
+      "status": "visible",
+      "capture": 4
+    },
+    "DGM": {
+      "name": "Dragon's Maze",
+      "status": "hidden",
+      "capture": null
+    },
+    "DIS": {
+      "name": "Dissension",
+      "status": "hidden",
+      "capture": null
+    },
+    "DKA": {
+      "name": "Dark Ascension",
+      "status": "hidden",
+      "capture": null
+    },
+    "DMC": {
+      "name": "Dominaria United Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "DMR": {
+      "name": "Dominaria Remastered",
+      "status": "hidden",
+      "capture": null
+    },
+    "DMU": {
+      "name": "Dominaria United",
+      "status": "visible",
+      "capture": 8
+    },
+    "DOM": {
+      "name": "Dominaria",
+      "status": "visible",
+      "capture": 11
+    },
+    "DRC": {
+      "name": "Aetherdrift Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "DSK": {
+      "name": "Duskmourn: House of Horror",
+      "status": "visible",
+      "capture": 5
+    },
+    "DTK": {
+      "name": "Dragons of Tarkir",
+      "status": "hidden",
+      "capture": null
+    },
+    "EA1": {
+      "name": "Explorer Anthology 1",
+      "status": "visible",
+      "capture": 12
+    },
+    "EA2": {
+      "name": "Explorer Anthology 2",
+      "status": "visible",
+      "capture": 12
+    },
+    "EA3": {
+      "name": "Explorer Anthology 3",
+      "status": "visible",
+      "capture": 12
+    },
+    "ECC": {
+      "name": "Lorwyn Eclipsed Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "ECL": {
+      "name": "Lorwyn Eclipsed",
+      "status": "visible",
+      "capture": 3
+    },
+    "ELD": {
+      "name": "Throne of Eldraine",
+      "status": "visible",
+      "capture": 10
+    },
+    "EOC": {
+      "name": "Edge of Eternities Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "EOE": {
+      "name": "Edge of Eternities",
+      "status": "visible",
+      "capture": 4
+    },
+    "EOS": {
+      "name": "Edge of Eternities: Stellar Sights",
+      "status": "visible",
+      "capture": 3
+    },
+    "EVE": {
+      "name": "Eventide",
+      "status": "hidden",
+      "capture": null
+    },
+    "EXO": {
+      "name": "Exodus",
+      "status": "hidden",
+      "capture": null
+    },
+    "FCA": {
+      "name": "Final Fantasy: Through the Ages",
+      "status": "visible",
+      "capture": 4
+    },
+    "FDC": {
+      "name": "Foundations Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "FDN": {
+      "name": "Foundations",
+      "status": "visible",
+      "capture": 5
+    },
+    "FEM": {
+      "name": "Fallen Empires",
+      "status": "hidden",
+      "capture": null
+    },
+    "FIC": {
+      "name": "Final Fantasy Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "FIN": {
+      "name": "Final Fantasy",
+      "status": "visible",
+      "capture": 4
+    },
+    "FRA": {
+      "name": "Reality Fracture",
+      "status": "visible",
+      "capture": 1
+    },
+    "FRC": {
+      "name": "Reality Fracture Commander",
+      "status": "visible",
+      "capture": 1
+    },
+    "FUT": {
+      "name": "Future Sight",
+      "status": "hidden",
+      "capture": null
+    },
+    "G18": {
+      "name": "M19 Gift Pack",
+      "status": "hidden",
+      "capture": null
+    },
+    "GRN": {
+      "name": "Guilds of Ravnica",
+      "status": "visible",
+      "capture": 10
+    },
+    "GTC": {
+      "name": "Gatecrash",
+      "status": "hidden",
+      "capture": null
+    },
+    "GVL": {
+      "name": "Duel Decks Anthology: Garruk vs. Liliana",
+      "status": "hidden",
+      "capture": null
+    },
+    "HA1": {
+      "name": "Historic Anthology 1",
+      "status": "visible",
+      "capture": 13
+    },
+    "HA2": {
+      "name": "Historic Anthology 2",
+      "status": "visible",
+      "capture": 13
+    },
+    "HA3": {
+      "name": "Historic Anthology 3",
+      "status": "visible",
+      "capture": null,
+      "evidence": "Confirmation directe du joueur dans le client Android"
+    },
+    "HA4": {
+      "name": "Historic Anthology 4",
+      "status": "visible",
+      "capture": 12
+    },
+    "HA5": {
+      "name": "Historic Anthology 5",
+      "status": "visible",
+      "capture": 12
+    },
+    "HA6": {
+      "name": "Historic Anthology 6",
+      "status": "visible",
+      "capture": 12
+    },
+    "HA7": {
+      "name": "Historic Anthology 7",
+      "status": "visible",
+      "capture": 12
+    },
+    "HBG": {
+      "name": "Alchemy Horizons: Baldur's Gate",
+      "status": "visible",
+      "capture": 8
+    },
+    "HOB": {
+      "name": "The Hobbit",
+      "status": "visible",
+      "capture": 1
+    },
+    "HOC": {
+      "name": "The Hobbit Eternal",
+      "status": "visible",
+      "capture": 1
+    },
+    "HOU": {
+      "name": "Hour of Devastation",
+      "status": "hidden",
+      "capture": null
+    },
+    "ICE": {
+      "name": "Ice Age",
+      "status": "hidden",
+      "capture": null
+    },
+    "IKO": {
+      "name": "Ikoria: Lair of Behemoths",
+      "status": "visible",
+      "capture": 10
+    },
+    "IMA": {
+      "name": "Iconic Masters",
+      "status": "hidden",
+      "capture": null
+    },
+    "ISD": {
+      "name": "Innistrad",
+      "status": "hidden",
+      "capture": null
+    },
+    "J21": {
+      "name": "Jumpstart: Historic Horizons",
+      "status": "visible",
+      "capture": 13
+    },
+    "J25": {
+      "name": "Foundations Jumpstart",
+      "status": "visible",
+      "capture": 13
+    },
+    "JMP": {
+      "name": "Jumpstart",
+      "status": "visible",
+      "capture": 14
+    },
+    "JOU": {
+      "name": "Journey into Nyx",
+      "status": "hidden",
+      "capture": null
+    },
+    "KHM": {
+      "name": "Kaldheim",
+      "status": "visible",
+      "capture": 9
+    },
+    "KLD": {
+      "name": "Kaladesh",
+      "status": "hidden",
+      "capture": null
+    },
+    "KLR": {
+      "name": "Kaladesh Remastered",
+      "status": "visible",
+      "capture": 9
+    },
+    "KTK": {
+      "name": "Khans of Tarkir",
+      "status": "visible",
+      "capture": 6
+    },
+    "LCC": {
+      "name": "The Lost Caverns of Ixalan Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "LCI": {
+      "name": "The Lost Caverns of Ixalan",
+      "status": "visible",
+      "capture": 6
+    },
+    "LRW": {
+      "name": "Lorwyn",
+      "status": "hidden",
+      "capture": null
+    },
+    "LTC": {
+      "name": "Tales of Middle-earth Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "LTR": {
+      "name": "The Lord of the Rings: Tales of Middle-earth",
+      "status": "visible",
+      "capture": 7
+    },
+    "M11": {
+      "name": "Magic 2011",
+      "status": "hidden",
+      "capture": null
+    },
+    "M12": {
+      "name": "Magic 2012",
+      "status": "hidden",
+      "capture": null
+    },
+    "M13": {
+      "name": "Magic 2013",
+      "status": "hidden",
+      "capture": null
+    },
+    "M14": {
+      "name": "Magic 2014",
+      "status": "hidden",
+      "capture": null
+    },
+    "M19": {
+      "name": "Core Set 2019",
+      "status": "visible",
+      "capture": 11
+    },
+    "M20": {
+      "name": "Core Set 2020",
+      "status": "visible",
+      "capture": 10
+    },
+    "M21": {
+      "name": "Core Set 2021",
+      "status": "visible",
+      "capture": 10
+    },
+    "M3C": {
+      "name": "Modern Horizons 3 Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "MAR": {
+      "name": "Marvel Universe",
+      "status": "visible",
+      "capture": 3
+    },
+    "MAT": {
+      "name": "March of the Machine: The Aftermath",
+      "status": "visible",
+      "capture": 7
+    },
+    "MBS": {
+      "name": "Mirrodin Besieged",
+      "status": "hidden",
+      "capture": null
+    },
+    "MDD": {
+      "name": "Marvel: Darkhold Destiny",
+      "status": "hidden",
+      "capture": null
+    },
+    "MH1": {
+      "name": "Modern Horizons",
+      "status": "hidden",
+      "capture": null
+    },
+    "MH2": {
+      "name": "Modern Horizons 2",
+      "status": "hidden",
+      "capture": null
+    },
+    "MH3": {
+      "name": "Modern Horizons 3",
+      "status": "visible",
+      "capture": 5
+    },
+    "MID": {
+      "name": "Innistrad: Midnight Hunt",
+      "status": "visible",
+      "capture": 9
+    },
+    "MIR": {
+      "name": "Mirage",
+      "status": "hidden",
+      "capture": null
+    },
+    "MKM": {
+      "name": "Murders at Karlov Manor",
+      "status": "visible",
+      "capture": 6
+    },
+    "MOC": {
+      "name": "March of the Machine Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "MOM": {
+      "name": "March of the Machine",
+      "status": "visible",
+      "capture": 7
+    },
+    "MOR": {
+      "name": "Morningtide",
+      "status": "hidden",
+      "capture": null
+    },
+    "MRD": {
+      "name": "Mirrodin",
+      "status": "hidden",
+      "capture": null
+    },
+    "MSC": {
+      "name": "Marvel Super Heroes Commander",
+      "status": "visible",
+      "capture": 2
+    },
+    "MSH": {
+      "name": "Marvel Super Heroes",
+      "status": "visible",
+      "capture": 2
+    },
+    "MUL": {
+      "name": "Multiverse Legends",
+      "status": "visible",
+      "capture": 11
+    },
+    "NAU": {
+      "name": "Nauctis: The Sunken Realm",
+      "status": "hidden",
+      "capture": null
+    },
+    "NEM": {
+      "name": "Nemesis",
+      "status": "hidden",
+      "capture": null
+    },
+    "NEO": {
+      "name": "Kamigawa: Neon Dynasty",
+      "status": "visible",
+      "capture": 8
+    },
+    "NPH": {
+      "name": "New Phyrexia",
+      "status": "hidden",
+      "capture": null
+    },
+    "OANA": {
+      "name": "Arena New Player Experience Cards",
+      "status": "hidden",
+      "capture": null
+    },
+    "ODY": {
+      "name": "Odyssey",
+      "status": "hidden",
+      "capture": null
+    },
+    "OGW": {
+      "name": "Oath of the Gatewatch",
+      "status": "hidden",
+      "capture": null
+    },
+    "OMB": {
+      "name": "Through the Omenpaths Bonus Sheet",
+      "status": "unknown",
+      "capture": null
+    },
+    "ONC": {
+      "name": "Phyrexia: All Will Be One Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "ONE": {
+      "name": "Phyrexia: All Will Be One",
+      "status": "visible",
+      "capture": 7
+    },
+    "ONS": {
+      "name": "Onslaught",
+      "status": "hidden",
+      "capture": null
+    },
+    "ORI": {
+      "name": "Magic Origins",
+      "status": "hidden",
+      "capture": null
+    },
+    "OTC": {
+      "name": "Outlaws of Thunder Junction Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "OTJ": {
+      "name": "Outlaws of Thunder Junction",
+      "status": "visible",
+      "capture": 5
+    },
+    "OTP": {
+      "name": "Breaking News",
+      "status": "visible",
+      "capture": 11
+    },
+    "P02": {
+      "name": "Portal Second Age",
+      "status": "hidden",
+      "capture": null
+    },
+    "PA1": {
+      "name": "Pioneer Anthology 1",
+      "status": "hidden",
+      "capture": null
+    },
+    "PANA": {
+      "name": "MTG Arena Promos",
+      "status": "hidden",
+      "capture": null
+    },
+    "PDOM": {
+      "name": "Dominaria Promos",
+      "status": "hidden",
+      "capture": null
+    },
+    "PIO": {
+      "name": "Pioneer Masters",
+      "status": "visible",
+      "capture": 5
+    },
+    "PLS": {
+      "name": "Planeshift",
+      "status": "hidden",
+      "capture": null
+    },
+    "PZA": {
+      "name": "Teenage Mutant Ninja Turtles Source Material",
+      "status": "visible",
+      "capture": 3
+    },
+    "RAV": {
+      "name": "Ravnica: City of Guilds",
+      "status": "hidden",
+      "capture": null
+    },
+    "REX": {
+      "name": "Jurassic World Collection",
+      "status": "hidden",
+      "capture": null
+    },
+    "RIX": {
+      "name": "Rivals of Ixalan",
+      "status": "visible",
+      "capture": 11
+    },
+    "RNA": {
+      "name": "Ravnica Allegiance",
+      "status": "visible",
+      "capture": 10
+    },
+    "RTR": {
+      "name": "Return to Ravnica",
+      "status": "hidden",
+      "capture": null
+    },
+    "SCG": {
+      "name": "Scourge",
+      "status": "hidden",
+      "capture": null
+    },
+    "SDS": {
+      "name": "Stardates",
+      "status": "visible",
+      "capture": 1
+    },
+    "SHM": {
+      "name": "Shadowmoor",
+      "status": "hidden",
+      "capture": null
+    },
+    "SIR": {
+      "name": "Shadows over Innistrad Remastered",
+      "status": "visible",
+      "capture": 7
+    },
+    "SIS": {
+      "name": "Shadows of the Past",
+      "status": "visible",
+      "capture": 11
+    },
+    "SNC": {
+      "name": "Streets of New Capenna",
+      "status": "visible",
+      "capture": 8
+    },
+    "SOA": {
+      "name": "Secrets of Strixhaven Mystical Archive",
+      "status": "visible",
+      "capture": 2
+    },
+    "SOC": {
+      "name": "Secrets of Strixhaven Commander",
+      "status": "visible",
+      "capture": 2
+    },
+    "SOI": {
+      "name": "Shadows over Innistrad",
+      "status": "hidden",
+      "capture": null
+    },
+    "SOK": {
+      "name": "Saviors of Kamigawa",
+      "status": "hidden",
+      "capture": null
+    },
+    "SOM": {
+      "name": "Scars of Mirrodin",
+      "status": "hidden",
+      "capture": null
+    },
+    "SOS": {
+      "name": "Secrets of Strixhaven",
+      "status": "visible",
+      "capture": 2
+    },
+    "SPG": {
+      "name": "Special Guests",
+      "status": "special",
+      "capture": 11
+    },
+    "SPM": {
+      "name": "Marvel's Spider-Man",
+      "status": "visible",
+      "capture": 3
+    },
+    "STA": {
+      "name": "Strixhaven Mystical Archive",
+      "status": "visible",
+      "capture": 12
+    },
+    "STX": {
+      "name": "Strixhaven: School of Mages",
+      "status": "visible",
+      "capture": 9
+    },
+    "TDC": {
+      "name": "Tarkir: Dragonstorm Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "TDM": {
+      "name": "Tarkir: Dragonstorm",
+      "status": "visible",
+      "capture": 4
+    },
+    "TDSK": {
+      "name": "Duskmourn: House of Horror Tokens",
+      "status": "hidden",
+      "capture": null
+    },
+    "TEOE": {
+      "name": "Edge of Eternities Tokens",
+      "status": "hidden",
+      "capture": null
+    },
+    "TFIC": {
+      "name": "Final Fantasy Commander Tokens",
+      "status": "hidden",
+      "capture": null
+    },
+    "THB": {
+      "name": "Theros Beyond Death",
+      "status": "visible",
+      "capture": 10
+    },
+    "TLA": {
+      "name": "Avatar: The Last Airbender",
+      "status": "visible",
+      "capture": 3
+    },
+    "TLE": {
+      "name": "Avatar: The Last Airbender Eternal",
+      "status": "visible",
+      "capture": 3
+    },
+    "TMC": {
+      "name": "Teenage Mutant Ninja Turtles Eternal",
+      "status": "visible",
+      "capture": 2
+    },
+    "TMT": {
+      "name": "Teenage Mutant Ninja Turtles",
+      "status": "visible",
+      "capture": 2
+    },
+    "TRC": {
+      "name": "Star Trek Commander",
+      "status": "visible",
+      "capture": 1
+    },
+    "TRIX": {
+      "name": "Rivals of Ixalan Tokens",
+      "status": "hidden",
+      "capture": null
+    },
+    "TRK": {
+      "name": "Star Trek",
+      "status": "visible",
+      "capture": 1
+    },
+    "TSOS": {
+      "name": "Secrets of Strixhaven Tokens",
+      "status": "hidden",
+      "capture": null
+    },
+    "ULG": {
+      "name": "Urza's Legacy",
+      "status": "hidden",
+      "capture": null
+    },
+    "UMA": {
+      "name": "Ultimate Masters",
+      "status": "hidden",
+      "capture": null
+    },
+    "UNF": {
+      "name": "Unfinity",
+      "status": "hidden",
+      "capture": null
+    },
+    "USG": {
+      "name": "Urza's Saga",
+      "status": "hidden",
+      "capture": null
+    },
+    "VMA": {
+      "name": "Vintage Masters",
+      "status": "hidden",
+      "capture": null
+    },
+    "VOC": {
+      "name": "Crimson Vow Commander",
+      "status": "hidden",
+      "capture": null
+    },
+    "VOW": {
+      "name": "Innistrad: Crimson Vow",
+      "status": "visible",
+      "capture": 9
+    },
+    "WAR": {
+      "name": "War of the Spark",
+      "status": "visible",
+      "capture": 10
+    },
+    "WOE": {
+      "name": "Wilds of Eldraine",
+      "status": "visible",
+      "capture": 6
+    },
+    "WOT": {
+      "name": "Wilds of Eldraine: Enchanting Tales",
+      "status": "visible",
+      "capture": 11
+    },
+    "WTH": {
+      "name": "Weatherlight",
+      "status": "hidden",
+      "capture": null
+    },
+    "WWK": {
+      "name": "Worldwake",
+      "status": "hidden",
+      "capture": null
+    },
+    "XANA": {
+      "name": "Arena New Player Experience Extras",
+      "status": "hidden",
+      "capture": null
+    },
+    "XLN": {
+      "name": "Ixalan",
+      "status": "visible",
+      "capture": 11
+    },
+    "YBLB": {
+      "name": "Alchemy: Bloomburrow",
+      "status": "visible",
+      "capture": 5
+    },
+    "YBRO": {
+      "name": "Alchemy: The Brothers' War",
+      "status": "visible",
+      "capture": 8
+    },
+    "YDFT": {
+      "name": "Alchemy: Aetherdrift",
+      "status": "visible",
+      "capture": 4
+    },
+    "YDMU": {
+      "name": "Alchemy: Dominaria",
+      "status": "visible",
+      "capture": 8
+    },
+    "YDSK": {
+      "name": "Alchemy: Duskmourn",
+      "status": "visible",
+      "capture": 5
+    },
+    "YECL": {
+      "name": "Alchemy: Lorwyn Eclipsed",
+      "status": "visible",
+      "capture": 3
+    },
+    "YEOE": {
+      "name": "Alchemy: Edge of Eternities",
+      "status": "visible",
+      "capture": 4
+    },
+    "YFRA": {
+      "name": "Alchemy: Reality Fracture",
+      "status": "visible",
+      "capture": 1
+    },
+    "YLCI": {
+      "name": "Alchemy: Ixalan",
+      "status": "visible",
+      "capture": 6
+    },
+    "YMID": {
+      "name": "Alchemy: Innistrad",
+      "status": "visible",
+      "capture": 9
+    },
+    "YMKM": {
+      "name": "Alchemy: Murders at Karlov Manor",
+      "status": "visible",
+      "capture": 6
+    },
+    "YNEO": {
+      "name": "Alchemy: Kamigawa",
+      "status": "visible",
+      "capture": 8
+    },
+    "YONE": {
+      "name": "Alchemy: Phyrexia",
+      "status": "visible",
+      "capture": 7
+    },
+    "YOTJ": {
+      "name": "Alchemy: Outlaws of Thunder Junction",
+      "status": "visible",
+      "capture": 6
+    },
+    "YSNC": {
+      "name": "Alchemy: New Capenna",
+      "status": "visible",
+      "capture": 8
+    },
+    "YSOS": {
+      "name": "Alchemy: Secrets of Strixhaven",
+      "status": "visible",
+      "capture": 2
+    },
+    "YTDM": {
+      "name": "Alchemy: Tarkir",
+      "status": "visible",
+      "capture": 4
+    },
+    "YWOE": {
+      "name": "Alchemy: Wilds of Eldraine",
+      "status": "visible",
+      "capture": 7
+    },
+    "ZEN": {
+      "name": "Zendikar",
+      "status": "hidden",
+      "capture": null
+    },
+    "ZNR": {
+      "name": "Zendikar Rising",
+      "status": "visible",
+      "capture": 9
+    }
+  }
+}
