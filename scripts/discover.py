@@ -1,21 +1,8 @@
 """Build the discovery overlay without feeding new entries into the targeted scan."""
-import gzip, json, sys, tempfile, shutil, urllib.request
+import json, sys
 from collections import defaultdict
 from pathlib import Path
-def fetch(url):
-    return urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'MTGAHiddenCards/2 (+https://github.com/apajon/MTGA-Hidden-Cards)','Accept':'*/*'}),timeout=150)
-def lines():
-    if len(sys.argv)>1:
-        with gzip.open(sys.argv[1]) as stream: yield from stream
-        return
-    with fetch('https://api.scryfall.com/bulk-data/default_cards') as f: meta=json.load(f)
-    url=meta.get('jsonl_download_uri') or meta['download_uri']
-    with fetch(url) as r,tempfile.TemporaryFile() as tmp:
-        shutil.copyfileobj(r,tmp)
-        tmp.seek(0)
-        compressed=tmp.read(2)==b'\x1f\x8b'
-        tmp.seek(0)
-        yield from (gzip.GzipFile(fileobj=tmp) if compressed else tmp)
+from arena_bulk import cards
 def key(n):return n.split(' // ')[0].lower().replace("'","").replace('’','')
 d=json.load(sys.stdin)
 v1=set(d['items'])|{key(l.split('|')[0]) for l in Path('dist/cards.txt').read_text().splitlines() if l and not l.startswith('#')}
@@ -29,12 +16,8 @@ cube={k for k,x in d['items'].items() if x.get('cube')}
 seed=Path('dist/cards.txt').read_text()
 cube.update(key(l.split('|')[0]) for l in seed.split('# Hors série')[0].splitlines() if l and not l.startswith('#'))
 groups=defaultdict(list)
-for raw in lines():
-    if b'"arena"' not in raw:
-        continue
-    c=json.loads(raw.strip().rstrip(b','))
-    if 'arena' in c.get('games',[]):
-        groups[key(c['name'])].append(c)
+for c in cards(sys.argv[1] if len(sys.argv)>1 else None):
+    groups[key(c['name'])].append(c)
 if len(groups)<15000 or len(seen&groups.keys())<0.9*len(seen):
     raise ValueError('Bulk data incomplete. Keep previous catalogue.')
 

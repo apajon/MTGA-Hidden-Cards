@@ -336,6 +336,11 @@ MTGA-Hidden-Cards/
 │   └── MTGJSON-LICENSE.txt
 ├── scripts/
 │   ├── arena_sets.json
+│   ├── arena_bulk.py
+│   ├── review-sets.cjs
+│   ├── review.test.cjs
+│   ├── filter.cjs
+│   ├── scryfall.cjs
 │   ├── discover.py
 │   ├── update.cjs
 │   ├── test.cjs
@@ -363,7 +368,8 @@ cd MTGA-Hidden-Cards
 ### Run the tests
 
 ```bash
-node --test scripts/test.cjs
+node scripts/filter.cjs
+node --test scripts/test.cjs scripts/review.test.cjs
 ```
 
 ### Update the catalogue
@@ -392,6 +398,23 @@ Open http://localhost:8000 in your browser.
 | `catalog.yml` | Every Wednesday or manual execution on main | Refresh data and translations, validate, commit and publish. |
 
 Select GitHub Actions as the Pages source and set the repository variable `PUBLISH_PAGES` to `true`. Merges publish automatically. Run `catalog.yml` manually on main to refresh the catalogue between scheduled updates.
+
+### Reviewing new Arena sets
+
+Enable Issues and **Settings → Actions → General → Workflow permissions → Allow GitHub Actions to create and approve pull requests**. The workflow uses the built-in token and never approves or merges a PR. GitHub may require a maintainer to start the checks on a bot-created PR.
+
+Wednesday and manual runs on main share one Scryfall bulk download between the audit and discovery. The audit can still run if a later targeted search fails. The bot maintains one open tracking issue for unresolved codes. It creates a proposal branch only for codes missing from the registry and appends new codes to an existing open proposal. Keep the generated headings intact and use comments for discussion.
+
+1. Compare each proposed code with the Arena expansion filters. Alchemy sets and large core or expansion sets (at least 100 names, at least 80% Standard legal) are suggested as visible. This is a heuristic. Other new codes default to unknown.
+2. Edit `scripts/arena_sets.json` in the PR if needed. Use `visible` for a filter, `hidden` for a confirmed absence, or `unknown` to defer. Special Guests retain their dedicated status. Existing registry entries are never overwritten by the bot.
+3. Merge after review. CI regenerates the exclusion query for Pages from the registry. The next successful sync persists the query in Git and updates card classifications. Run the workflow manually on main to refresh sooner. Historical Arena release dates still require independent documentation.
+
+To preview locally using an existing Scryfall snapshot without publishing anything:
+
+```bash
+python3 scripts/arena_bulk.py /tmp/arena.gz /path/to/default-cards.jsonl.gz > /tmp/sets.json
+node scripts/review-sets.cjs /tmp/sets.json
+```
 
 ### How discovery works
 
