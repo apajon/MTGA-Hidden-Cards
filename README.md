@@ -1,6 +1,4 @@
 # MTGA Hidden Cards
-
-[![Deploy](https://github.com/apajon/MTGA-Hidden-Cards/actions/workflows/pages.yml/badge.svg)](https://github.com/apajon/MTGA-Hidden-Cards/actions/workflows/pages.yml)
 [![Catalogue Update](https://github.com/apajon/MTGA-Hidden-Cards/actions/workflows/catalog.yml/badge.svg)](https://github.com/apajon/MTGA-Hidden-Cards/actions/workflows/catalog.yml)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Website-2ea44f?logo=github)](https://apajon.github.io/MTGA-Hidden-Cards/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://apajon.github.io/MTGA-Hidden-Cards/)
