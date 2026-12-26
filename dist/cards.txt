@@ -1,0 +1,65 @@
+# Cube | Historique |
+Brain Freeze|U|1U
+Carnage Interpreter|BR|1BR
+Coalition Relic|C|3
+Comet, Stellar Pup|RW|2RW|2026-09-08
+Coveted Jewel|C|6
+Dack Fayden|UR|1UR
+Daze|U|1U
+Death-Greeter's Champion|R|2R
+Dress Down|U|1U
+Echo of Eons|U|4UU
+Figure of Destiny|RW|{R/W}
+Fireblast|R|4RR
+Fire Covenant|BR|1BR
+Force of Will|U|3UU
+Glimmer Lens|W|1W
+Hymn to Tourach|B|BB|2026-09-08|uncommon
+Leovold, Emissary of Trest|BUG|BGU
+Library of Alexandria|C|Terrain
+Mine Collapse|R|3R
+Myr Battlesphere|C|7
+Parallax Wave|W|2WW
+Pentad Prism|C|2
+Preordain|U|U
+Pyrokinesis|R|4RR
+Seething Song|R|2R
+Snuff Out|B|3B
+Survival of the Fittest|G|1G
+Titania, Protector of Argoth|G|3GG
+Torsten, Founder of Benalia|GW|5GW
+Tourach, Dread Cantor|B|1B
+Unexpectedly Absent|W|XWW
+Unmarked Grave|B|1B
+Upheaval|U|4UU
+Urza's Bauble|C|0|2026-09-08
+Vampire Hexmage|B|BB
+Vindicate|WB|1WB
+Winds of Abandon|W|1W
+Woodfall Primus|G|5GGG
+Zuran Orb|C|0
+# Cube | Décembre 2026 |2026-12-08
+Baloth Prime|G|3G
+Blightsteel Colossus|C|12
+Hexdrinker|G|G
+Jacked Rabbit|W|X1W
+Occult Epiphany|U|XU
+Scion of Draco|C|12
+# Hors série | Exports Arena |
+Mind Twist|B|XB
+Chrome Mox|C|0
+Temporal Manipulation|U|3UU
+Talisman of Dominance|C|2
+Talisman of Progress|C|2
+Talisman of Hierarchy|C|2
+Talisman of Indulgence|C|2
+Sneak Attack|R|3R
+Griselbrand|B|4BBBB
+Doomed Necromancer|B|2B
+Dragon Mage|R|5RR
+Inferno Titan|R|4RR
+Grave Titan|B|4BB
+Bloodghast|B|BB
+Broadside Bombardiers|R|2R
+Mana Leak|U|1U
+Ponder|U|U

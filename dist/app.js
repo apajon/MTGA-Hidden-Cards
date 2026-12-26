@@ -1,0 +1,183 @@
+const english=localStorage.getItem('atlasLanguage')==='en'
+const t=(fr,en)=>english?en:fr
+const language=document.getElementById('lang')
+language.value=english?'en':'fr'
+language.onchange=()=>{
+ localStorage.setItem('atlasLanguage',language.value)
+ sessionStorage.setItem('atlasView',JSON.stringify([tab,$('search').value,$('color').value,$('rar').value]))
+ location.reload()
+}
+if(english){
+ document.documentElement.lang='en'
+ document.title='MTGA Hidden Cards · Special releases in MTG Arena'
+ function labels(selector,...labels){document.querySelectorAll(selector).forEach((el,i)=>el.textContent=labels[i])}
+ labels('#refresh','Refresh')
+ labels('h1','Special releases')
+ labels('h1 + p','Arena cards that are easy to miss. Open a card to read its rules and see its printings.')
+ labels('#color option','All colours','White','Blue','Black','Red','Green','Colourless','Lands','Multicolour / Gold')
+ labels('#rar option','All rarities','Common','Uncommon','Rare','Mythic','Unknown')
+ labels('#tabs button','All','Cube','Special releases','New arrivals','★ Favourites','Also in regular sets','Special Guests')
+ labels('#guestStatus','Syncing…')
+ labels('#guestsInfo a','View on Scryfall')
+ labels('summary','Sources and limitations')
+ labels('details p',
+ 'Special Guests (SPG) are sorted by printing date, including reprints. New arrivals includes SPG releases from the last 30 days. Arena availability may differ. Each week on opening, the catalogue checks Scryfall for Cube prizes and 17 older or special sets (VMA, EMA, VIS, USG, FEM, 2XM, 2X2, IMA, UMA, MMA, MM2, MM3, DDD, DDL, PZA, STH and EXO). Check these printings in Arena. Other entries come from Wizards announcements or Arena exports. Coverage outside Cube is partial. Anthologies and Commander products visible in Arena are not tracked systematically.',
+ 'Dates indicate documented arrivals or prize waves, which may be later than first availability. After your first visit, newly discovered cards are marked for 30 days. Favourites and history stay on this device.',
+ 'Cards found in regular sets since Ixalan and selected bonus sheets are grouped separately, including alternate artwork. Detection is partial and does not check your collection. Filters use card colours. Lands include cards with a land face. Artwork loads automatically and may use other printings. Images and rarity may differ from Arena. Check wildcard costs and any missing Competitive Brawl legality in the client. Cube draft availability alone does not qualify a card for inclusion.')
+ labels('details a','Prizes on Scryfall','Wizards announcements','Arena sets','MTGJSON (MIT)')
+ labels('#copy','Copy filtered list')
+ labels('#coffee','☕ Buy me a coffee')
+ labels('#credits','Independent catalogue · Artwork © Wizards of the Coast and respective artists · Data from Scryfall, MTGJSON and Wizards of the Coast. Unaffiliated with Wizards.')
+ document.querySelector('#search').placeholder='EN / FR name or English rules text'
+ for(const [id,label] of Object.entries({search:'Search',color:'Colour or land',rar:'Rarity'}))document.getElementById(id).setAttribute('aria-label',label)
+}
+const $=id=>document.getElementById(id),get=k=>JSON.parse(localStorage.getItem(k)||'{}'),put=(k,x)=>localStorage.setItem(k,JSON.stringify(x)),cards=new Map(),fav=get('stars'),seen=get('seen'),initial=!Object.keys(seen).length
+const commonSets={...get('commonSets')}
+function classify(c){
+let name=c.name.split(' // ')[0],k=key(name)
+commonSets[k]=c.set.toUpperCase()
+}
+function visible(k){return tab===5?!!commonSets[k]:tab===4||!commonSets[k]}
+const translations=get('atlasFR2')
+const fr=Object.assign(Object.create(null),translations.names,globalThis.atlasNames)
+const fold=s=>key(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+const title=c=>english?c.name:fr[AtlasSync.key(c.name)]||c.name
+let timer,working=false,pending=false
+function translate(){
+ clearTimeout(timer)
+ timer=setTimeout(async()=>{
+  if(working){pending=true;return}
+  working=true
+  const saved=translations.names||{}
+  const batch=[...new Map([...cards,...guests])].filter(([k])=>!fr[k])
+  try{
+   for(let i=0;i<batch.length;i+=10){
+    const part=batch.slice(i,i+10)
+    let names
+    try{names=await AtlasSync.french(part.map(([,c])=>c))}
+    catch(error){if(/429|403/.test(error.message))break;continue}
+    Object.assign(fr,names)
+    Object.assign(saved,names)
+    try{put('atlasFR2',{names:saved})}catch{}
+    if(Object.keys(names).length){
+     if($('search').value)draw()
+     else for(const update of captions)update()
+    }
+   }
+  }catch{}finally{working=false;if(pending){pending=false;translate()}}
+ },500)
+}
+let captions=[]
+let guests=new Map()
+let tab=0,list=[],busy=false
+const key=s=>s.toLowerCase().replace(/[’']/g,''),api='https://api.scryfall.com/cards/',enc=encodeURIComponent
+function seed(s){
+let group,source,date
+for(let row of s.trim().split('\n')){
+if(!row.trim())continue
+if(row.startsWith('#')){[group,source,date]=row.slice(1).split('|').map(x=>x.trim());continue}
+let [name,col,cost,d,r]=row.split('|'),k=key(name)
+col=cost==="Terrain"?"L":col.length>1?"M":col
+cards.set(k,{name,col,cost,date:d||date,r,group,source})
+}}
+function ingest(c,cube=false,extra=false){
+let name=c.name.split(' // ')[0],k=key(name),legal=Object.entries(c.legalities||{}).find(([x])=>/comp.*brawl|brawl.*comp/i.test(x))?.[1]
+if(!cards.has(k)&&!cube&&!extra)return
+let old=cards.get(k)||{name,group:'Hors série',source:'Scryfall'}
+cards.set(k,{...old,oracle_id:c.oracle_id,...(cube?{group:'Cube',source:old.source||'Scryfall'}:{}),col:c.category||old.col||'?',r:old.r||c.rarity,cost:c.mana_cost?.replace(/[{}]/g,'')||old.cost,text:c.oracle_text,images:c.images,img:c.image_uris?.normal||c.card_faces?.[0]?.image_uris?.normal,legal,uri:c.scryfall_uri})
+}
+function mark(){
+for(let k of cards.keys())seen[k]??=initial?0:Date.now()
+try{put('seen',seen)}catch{}}
+function fresh(k){return Date.now()-seen[k]<2592000000}
+function draw(){
+captions=[];let q=fold($('search').value.trim()),col=$('color').value,r=$('rar').value
+$('guestsInfo').hidden=tab!==6
+let pool=new Map(cards)
+if(tab===6)pool=new Map(guests)
+else if([0,3,4].includes(tab))for(const [k,c] of guests){
+ if(tab===3&&AtlasSync.recentGuest(c)||!pool.has(k))pool.set(k,c)
+}
+list=[...pool].filter(([k,c])=>(tab===6||tab===3&&c.spg||visible(k))&&(!tab||[false,c.group==='Cube',c.group!=='Cube',c.spg?AtlasSync.recentGuest(c):fresh(k),fav[k],true,true][tab])&&(!col||c.col===col)&&(!r||r===(c.r||'unknown'))&&fold(c.name+' '+(fr[k]||'')+' '+(c.text||'')).includes(q)).sort(([i,a],[j,b])=>(tab===6?(b.date||'').localeCompare(a.date||''):(seen[j]-seen[i]))||(b.date||'').localeCompare(a.date||'')||a.name.localeCompare(b.name))
+$('count').textContent=list.length+t(' CARTES · ',' CARDS · ')+[...cards.keys()].filter(k=>commonSets[k]).length+t(' EN ÉDITION COURANTE',' IN REGULAR SETS')
+Array.from($('tabs').children).forEach((b,i)=>b.setAttribute('aria-pressed',tab===i))
+let box=$('grid');box.replaceChildren()
+if(!list.length)box.textContent=tab===3?t('Aucune nouveauté détectée avec ces filtres.','No new arrivals match these filters.'):tab===4?t('Ajoute une carte avec son étoile.','Tap a star to add a favourite.'):t('Aucun résultat.','No results.')
+for(let [k,c] of list){
+let a=document.createElement('article')
+a.innerHTML='<a target="_blank" rel="noopener"><div></div><strong></strong><small></small><small></small><small></small></a><button></button>'
+let link=a.firstChild,frame=link.firstChild,star=a.lastChild
+link.href=c.uri||'https://scryfall.com/search?q='+enc('!"'+c.name+'"')
+let img=new Image();img.loading='lazy';img.alt=title(c)
+frame.append(img)
+AtlasSync.paint(img,c,()=>{frame.textContent=title(c)+' · '+t('Voir la fiche','View card')})
+const caption=()=>{
+ const label=title(c)
+ link.children[1].textContent=label
+ link.title=c.name
+ img.alt=label
+ star.setAttribute('aria-label',t('Favori ','Favourite ')+label)
+}
+captions.push(caption);caption()
+link.children[2].textContent=[c.cost==="Terrain"?t("Terrain","Land"):c.cost,(english?{rare:'Rare',mythic:'Mythic',common:'Common',uncommon:'Uncommon'}:{rare:'Rare',mythic:'Mythique',common:'Commune',uncommon:'Unco'})[c.r]||t('Rareté à vérifier','Unknown rarity')].filter(Boolean).join(' · ')
+link.children[3].textContent=c.spg?((AtlasSync.recentGuest(c)?t('Nouveau · ','New · '):'')+'SPG #'+c.collector_number+' · '+c.date):commonSets[k]?t('Déjà disponible · ','Already available · ')+commonSets[k]:(fresh(k)?t('Nouveau · ','New · '):'')+(english&&c.group==='Hors série'?'Special releases':c.group)+(c.date?' · '+c.date:'')
+link.children[4].textContent=t('Brawl compétitif · ','Competitive Brawl · ')+(english?{legal:'legal',not_legal:'not legal',banned:'banned'}:{legal:'légal',not_legal:'non légal',banned:'banni'})[c.legal]
+if(!['legal','not_legal','banned'].includes(c.legal))link.children[4].textContent=t('Brawl compétitif à vérifier','Competitive Brawl legality unknown')
+star.textContent=fav[k]?'★':'☆';star.setAttribute('aria-pressed',!!fav[k])
+star.onclick=()=>{fav[k]=!fav[k];put('stars',fav);if(tab===4)draw();else{star.textContent=fav[k]?'★':'☆';star.setAttribute('aria-pressed',!!fav[k])}}
+box.append(a)
+}}
+for(let i of ['search','color','rar'])$(i).oninput=draw
+Array.from($('tabs').children).forEach((b,i)=>b.onclick=()=>{tab=i;draw()})
+$('refresh').onclick=()=>location.reload()
+$('copy').onclick=async()=>{let payload=list.map(([,c])=>'1 '+c.name).join('\n');if(!payload)return;try{await navigator.clipboard.writeText(payload);$('copy').textContent=t('Liste copiée','List copied');setTimeout(()=>$('copy').textContent=t('Copier la liste filtrée','Copy filtered list'),1800)}catch{prompt(t('Liste à copier','Copy list'),payload)}}
+async function loadGuests(remote,forced){
+ const status=$('guestStatus')
+ let data=get('spg')
+ if(remote?.updated>(data.updated||0))data=remote
+ function display(){
+ guests=new Map(Object.entries(data.results||{}).map(([k,c])=>[k,{...c,spg:true,date:c.released_at,group:'SPG',col:c.category,r:c.rarity,cost:c.mana_cost?.replace(/[{}]/g,''),text:c.oracle_text,uri:c.scryfall_uri,legal:Object.entries(c.legalities||{}).find(([x])=>/comp.*brawl|brawl.*comp/i.test(x))?.[1]}]))
+ status.textContent=guests.size+t(' cartes · Dernière sortie ',' cards · Latest release ')+[...guests.values()].map(c=>c.date).sort().at(-1)
+ draw();translate()
+ }
+ if(data.results)display()
+ if(!forced&&Date.now()-data.updated<AtlasSync.week)return
+ try{data=await AtlasSync.guests();display();try{put('spg',data)}catch{}}
+ catch{status.textContent=guests.size?t('Synchronisation indisponible · Historique conservé','Sync unavailable · Saved data retained'):t('Invités indisponibles · Réessaie avec Actualiser','Special Guests unavailable · Try Refresh')}
+}
+async function start(){
+ const view=sessionStorage.getItem('atlasView')
+ if(view){
+  sessionStorage.removeItem('atlasView')
+  ;[tab,$('search').value,$('color').value,$('rar').value]=JSON.parse(view)
+ }
+ const msg=$('status')
+ const s=await fetch('cards.txt',{cache:'no-store'}).then(r=>r.text())
+ seed(s)
+ let data=get('weekly');
+ let remote=await fetch('catalog.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({}))
+ Object.assign(fr,remote.fr,globalThis.atlasNames)
+ if(remote.updated>(data.updated||0))data=remote
+ const apply=()=>{
+ Object.assign(commonSets,data.regular)
+ for(let {c,cube,extra} of Object.values(data.items||get('cards')))ingest(c,cube,extra)
+ mark();draw();translate()
+ }
+ const stamp=()=>data.updated?t('Catalogue du ','Catalogue updated ')+new Date(data.updated).toLocaleDateString(english?'en-CA':'fr-CA')+(data.warnings?.length?t(' · Sources indisponibles ',' · Sources unavailable ')+data.warnings.map(x=>english&&x==='Hors série'?'Special releases':x).join(', '):''):t('Index de départ','Initial index')
+ let forced=sessionStorage.getItem('force')
+ sessionStorage.removeItem('force')
+ apply()
+ loadGuests(remote.guests,forced).catch(()=>{})
+ if(!forced&&data.schema===3&&data.updated&&Date.now()-data.updated<AtlasSync.week){msg.textContent=stamp();return}
+ msg.textContent=t('Recherche des éditions et illustrations…','Looking up sets and artwork…')
+ $('refresh').disabled=true
+ try{
+ data=await AtlasSync.refresh([...cards.values()].map(c=>c.name),data)
+ apply()
+ msg.textContent=stamp()
+ try{localStorage.removeItem('cards');put('weekly',data)}catch{msg.textContent+=t(' · Stockage local saturé',' · Local storage full')}
+ }catch(error){draw();msg.textContent=stamp()+t(' · Actualisation indisponible, données conservées.',' · Refresh unavailable, saved data retained.')}
+ $('refresh').disabled=false
+}
+$('refresh').onclick=()=>{sessionStorage.setItem('force','1');location.reload()}
+start().catch(()=>$('status').textContent=t('Chargement interrompu. Recharge la page.','Loading interrupted. Reload the page.'))
