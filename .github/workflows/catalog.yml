@@ -1,15 +1,39 @@
 name: MTGA Hidden Cards
 on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
   schedule:
     - cron: '17 12 * * 3'
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: atlas-weekly
-  cancel-in-progress: false
+  group: atlas-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/test.cjs
+      - name: Check browser scripts
+        run: |
+          for file in dist/*.js; do node --check "$file"; done
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name == 'push' && vars.PUBLISH_PAGES == 'true'
+        with:
+          path: dist
   sync:
+    needs: check
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -24,8 +48,8 @@ jobs:
         run: |
           set -o pipefail
           curl -fsSL --retry 3 https://mtgjson.com/api/v5/AtomicCards.json.xz | xz -dc | python3 scripts/french.py
-      - run: node --test scripts/test.cjs
       - run: node scripts/update.cjs
+      - run: node --test scripts/test.cjs
       - name: Conserver le catalogue
         run: |
           git config user.name "github-actions[bot]"
@@ -38,8 +62,12 @@ jobs:
         with:
           path: dist
   pages:
-    needs: sync
-    if: vars.PUBLISH_PAGES == 'true'
+    needs: [check, sync]
+    if: >-
+      !cancelled() && vars.PUBLISH_PAGES == 'true' &&
+      needs.check.result == 'success' &&
+      (github.event_name == 'push' || needs.sync.result == 'success') &&
+      github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       pages: write

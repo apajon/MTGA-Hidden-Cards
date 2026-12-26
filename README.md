@@ -387,9 +387,11 @@ Open http://localhost:8000 in your browser.
 
 | Workflow | Trigger | Purpose |
 |---|---|---|
-| `catalog.yml` | Every Wednesday or manual execution | Update card data and translations, then trigger deployment. |
+| `catalog.yml` | Pull request to main | Run offline tests and browser script syntax checks with read-only permissions. |
+| `catalog.yml` | Push or merge to main | Validate and publish the committed site without fetching external card data. |
+| `catalog.yml` | Every Wednesday or manual execution on main | Refresh data and translations, validate, commit and publish. |
 
-Select GitHub Actions as the Pages source and set the repository variable `PUBLISH_PAGES` to `true`. Run `catalog.yml` manually after merging to publish immediately.
+Select GitHub Actions as the Pages source and set the repository variable `PUBLISH_PAGES` to `true`. Merges publish automatically. Run `catalog.yml` manually on main to refresh the catalogue between scheduled updates.
 
 ### How discovery works
 

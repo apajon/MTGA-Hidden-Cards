@@ -3,12 +3,14 @@ const {execFileSync}=require('node:child_process')
 const file='dist/catalog.json',old=JSON.parse(fs.readFileSync(file))
 const names=fs.readFileSync('dist/cards.txt','utf8').split('\n').filter(l=>l&&!l.startsWith('#')).map(l=>l.split('|')[0])
 async function targeted(){
- const guests=await atlas.guests()
- const data=await atlas.refresh(names,old)
+ const request=require("./scryfall.cjs")()
+ const pause=()=>new Promise(resolve=>setTimeout(resolve,500))
+ const guests=await atlas.guests(request,pause)
+ const data=await atlas.refresh(names,old,request,pause)
  data.guests=guests
  data.fr={...old.fr}
  const pool=[...Object.values(data.items).map(x=>x.c),...Object.values(guests.results)]
- try{Object.assign(data.fr,await atlas.french(pool))}catch(e){console.warn('FR',e.message)}
+ try{Object.assign(data.fr,await atlas.french(pool,request,pause))}catch(e){if(e.message.includes("429"))throw e;console.warn('FR',e.message)}
  if(Object.keys(data.items).length<names.length/2)throw Error('Données insuffisantes')
  return data
 }
