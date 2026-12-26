@@ -183,6 +183,7 @@ if(!['legal','not_legal','banned'].includes(c.legal))link.children[4].textConten
 star.textContent=fav[k]?'★':'☆';star.setAttribute('aria-pressed',!!fav[k])
 star.onclick=()=>{fav[k]=!fav[k];put('stars',fav);if(tab===4)draw();else{star.textContent=fav[k]?'★':'☆';star.setAttribute('aria-pressed',!!fav[k])}}
 showCost(a,costOf(c))
+a.append(star)
 box.append(a)
 }}
 for(let i of ['search','color','rar','wild'])$(i).oninput=draw
