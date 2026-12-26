@@ -1,31 +1,458 @@
 # MTGA Hidden Cards
 
-Discover overlooked cards on MTG Arena, including Cube Prize Packs, Special Guests and special releases. Search in English or French, save favourites and export filtered lists to Arena. Coverage is partial.
+[![Deploy](https://github.com/apajon/MTGA-Hidden-Cards/actions/workflows/pages.yml/badge.svg)](https://github.com/apajon/MTGA-Hidden-Cards/actions/workflows/pages.yml)
+[![Catalogue Update](https://github.com/apajon/MTGA-Hidden-Cards/actions/workflows/catalog.yml/badge.svg)](https://github.com/apajon/MTGA-Hidden-Cards/actions/workflows/catalog.yml)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Website-2ea44f?logo=github)](https://apajon.github.io/MTGA-Hidden-Cards/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://apajon.github.io/MTGA-Hidden-Cards/)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+[![Languages](https://img.shields.io/badge/Languages-English%20%7C%20Français-blue)](https://apajon.github.io/MTGA-Hidden-Cards/)
+[![GitHub last commit](https://img.shields.io/github/last-commit/apajon/MTGA-Hidden-Cards)](https://github.com/apajon/MTGA-Hidden-Cards/commits/main/)
+[![GitHub stars](https://img.shields.io/github/stars/apajon/MTGA-Hidden-Cards?style=flat)](https://github.com/apajon/MTGA-Hidden-Cards/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/apajon/MTGA-Hidden-Cards)](https://github.com/apajon/MTGA-Hidden-Cards/issues)
 
-Suggested repository name `mtga-hidden-cards`.
+![MTGA Player](https://img.shields.io/badge/MTGA-Lytha%2376438-9B59B6?style=flat)
+![Favourite Format](https://img.shields.io/badge/Favourite_Format-Brawl-E67E22?style=flat)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/adrienpajon)
 
-Le dossier dist est un site statique. Aucune image n’est intégrée au dépôt. Les illustrations proviennent des impressions Scryfall, avec un dernier recours vers Gatherer. La liste initiale est dans dist/cards.txt. Le cache des métadonnées et les favoris sont locaux au navigateur. Les nouvelles cartes viennent du filtre des récompenses du Cube et de 17 éditions spéciales. La couverture dépend des données de Scryfall.
+---
 
-## Installation GitHub
+<p align="center">
+  <a href="https://apajon.github.io/MTGA-Hidden-Cards/">
+    <img src="https://img.shields.io/badge/EXPLORE%20MTGA%20HIDDEN%20CARDS-2EA44F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Explore MTGA Hidden Cards" height="48">
+  </a>
+</p>
 
-Extraire cette archive et placer son contenu à la racine du dépôt, en incluant le dossier caché .github. Le workflow doit être sur la branche par défaut. Autoriser les Actions et l’écriture du GITHUB_TOKEN sur cette branche pour enregistrer dist/catalog.json. Aucun secret personnel à ajouter.
+<p align="center">
+  <strong>
+    <a href="https://apajon.github.io/MTGA-Hidden-Cards/">
+      https://apajon.github.io/MTGA-Hidden-Cards/
+    </a>
+  </strong>
+</p>
 
-Lancer Actions > MTGA Hidden Cards > Run workflow une première fois si souhaité. Ensuite, le mercredi à 12 h 17 UTC, la tâche vérifie le code, interroge Scryfall et enregistre le catalogue. En cas d’échec réseau, le dernier catalogue validé reste disponible. Les horaires GitHub peuvent être décalés.
+<p align="center">
+  🇬🇧 Available in English · 🇫🇷 Également disponible en français
+</p>
 
-Le site ChatGPT reste indépendant. Pour héberger aussi sur GitHub Pages, sélectionner GitHub Actions dans Settings > Pages, définir la variable de dépôt PUBLISH_PAGES à true et relancer le workflow. Vérifier la visibilité voulue avant activation. La publication Pages est désactivée par défaut.
+<p align="center">
+  Free to use · No registration · No installation · No subscription
+</p>
 
-## En local avec Node 22 ou plus récent
+---
 
-    node --test scripts/test.cjs
-    node scripts/update.cjs
-    python3 -m http.server 8000 --directory dist
+**Discover the Magic: The Gathering Arena cards you didn't even know were available.**
 
-Ouvrir http://localhost:8000. Sans tâche planifiée, le navigateur actualise le catalogue à la première ouverture après sept jours. Le bouton Actualiser force la synchronisation.
+A free catalogue dedicated to overlooked cards, unusual releases and additions to MTG Arena that are easy to miss through the in-game collection filters.
 
-## Invités spéciaux
+**Discover the Magic: The Gathering Arena cards you didn't even know were available.**
 
-L’onglet dédié recherche les impressions SPG sur Arena, conserve la plus récente pour chaque nom et trie par date décroissante. Les rééditions restent visibles dans cet onglet. Les sorties SPG des 30 derniers jours apparaissent aussi dans Nouveautés. Cette date est celle de l’impression fournie par Scryfall.
+A free catalogue dedicated to overlooked cards, unusual releases and additions to MTG Arena that are easy to miss through the in-game collection filters.
 
-## Support · Soutien
+## 🌐 [Explore MTGA Hidden Cards](https://apajon.github.io/MTGA-Hidden-Cards/)
 
-[☕ Buy me a coffee · M’offrir un café](https://buymeacoffee.com/adrienpajon)
+---
+
+## 🔍 Why this project exists
+
+Have you ever discovered that one of your favourite Magic cards was already available on Arena, without having any idea when or how it got there?
+
+That's exactly how this project started.
+
+While building a Brawl deck and searching for **Tourach, Dread Cantor**, I accidentally discovered that **Hymn to Tourach**, one of my favourite black cards since the late 1990s, was available on Arena.
+
+I had completely missed it.
+
+I've been playing Magic for nearly 30 years. I follow new releases, read card spoilers and spend a considerable amount of time building decks.
+
+And yet, somehow, I had missed one of my favourite cards.
+
+That discovery raised a simple question.
+
+> How many other cards am I missing simply because I don't know they're available?
+
+Even experienced Magic players who closely follow new releases can easily overlook cards introduced through Cube Prize Packs, bonus sheets, special releases and other distribution channels.
+
+MTGA Hidden Cards was created to make those discoveries easier.
+
+---
+
+## ✨ Features
+
+| Feature | Description |
+|---|---|
+| 🧊 **Cube Prize Packs** | Discover cards associated with Arena Cube rewards. |
+| 💎 **Special Releases** | Explore cards from unusual and easily overlooked releases. |
+| 🌟 **Special Guests** | Browse Special Guests cards available on Arena. |
+| 🆕 **New Arrivals** | Keep track of recently discovered cards and recent Special Guests releases. |
+| ⭐ **Favourites** | Save interesting cards for your next deckbuilding session. |
+| 🔍 **Search** | Search by English or French card name and English rules text. |
+| 🎨 **Colour Filters** | Filter by colour, multicolour, colourless or lands. |
+| 💠 **Rarity Filters** | Find cards according to their rarity and wildcard budget. |
+| 📋 **Arena Export** | Copy filtered card lists in an MTGA-compatible format. |
+| 🌍 **Multilingual Interface** | English and French support with persistent language preferences. |
+| 📱 **Mobile Friendly** | Browse the catalogue directly from your phone, tablet or desktop. |
+| 🔄 **Automatic Updates** | Scheduled weekly catalogue updates through GitHub Actions. |
+| 🔒 **Local Storage** | Keep your favourites and preferences directly on your device. |
+
+---
+
+## 🧙 Who is it for?
+
+MTGA Hidden Cards is particularly useful for players who enjoy exploring Arena's deeper card pool.
+
+- **Brawl** and **Competitive Brawl** players looking for new singleton options.
+- **Timeless** players searching for powerful historical cards.
+- **Historic** players exploring unconventional strategies.
+- **Deckbuilders** looking for unexpected synergies and alternatives.
+- **Collectors** interested in unusual card releases.
+- **Returning players** wondering which older Magic cards have made their way onto Arena.
+- **Free-to-play players** looking to make informed decisions about their precious wildcards.
+
+And, of course, anyone who enjoys discovering cards.
+
+---
+
+## 🃏 Did you know these cards were on Arena?
+
+Some of the cards that inspired this project include:
+
+| Card | Colour |
+|---|---|
+| Hymn to Tourach | ⚫ Black |
+| Mind Twist | ⚫ Black |
+| Grave Titan | ⚫ Black |
+| Force of Will | 🔵 Blue |
+| Daze | 🔵 Blue |
+| Brain Freeze | 🔵 Blue |
+| Survival of the Fittest | 🟢 Green |
+| Sneak Attack | 🔴 Red |
+| Fireblast | 🔴 Red |
+| Pyrokinesis | 🔴 Red |
+| Blightsteel Colossus | ⚙️ Colourless |
+| Chrome Mox | ⚙️ Colourless |
+| Library of Alexandria | 🏔️ Land |
+
+**[Discover more hidden cards →](https://apajon.github.io/MTGA-Hidden-Cards/)**
+
+Card availability, craftability and format legality may vary. Always verify them in the Arena client before spending wildcards.
+
+---
+
+## 🎯 Project philosophy
+
+Several excellent tools already exist for searching Magic cards, managing collections and building decks.
+
+MTGA Hidden Cards focuses on a specific problem.
+
+> **You can't search for a card if you don't know it's there.**
+
+The goal is to help players discover cards they wouldn't otherwise think to search for.
+
+Sometimes, a single forgotten card is enough to inspire an entirely new deck.
+
+The project prioritizes:
+
+- Simplicity.
+- Discoverability.
+- Accessibility.
+- Automated maintenance.
+- Free access for everyone.
+- Mobile-friendly navigation.
+- Community feedback.
+
+No premium features, advertisements or paid subscriptions.
+
+---
+
+## 📅 Keeping the catalogue up to date
+
+The catalogue is scheduled to update automatically every **Wednesday**, following the usual Tuesday MTG Arena update cycle.
+
+The update process checks for:
+
+- Newly identified Cube Prize Pack cards.
+- Additional cards from monitored special releases.
+- New Special Guests printings.
+- Updated card metadata and illustrations.
+- Updated French card names.
+- Cards already available through regular expansions.
+
+### New Arrivals
+
+The **New Arrivals** section uses a 30-day discovery window.
+
+| Category | Detection method |
+|---|---|
+| Cube Prize Packs | First detection on your device following your initial visit. |
+| Special Releases | First detection on your device following your initial visit. |
+| Special Guests | Printing release date within the last 30 days. |
+
+Your first visit establishes a local baseline for future discoveries.
+
+You can also manually refresh the catalogue at any time.
+
+---
+
+## 🌍 Language support
+
+The website currently supports two languages.
+
+| Feature | English | Français |
+|---|:---:|:---:|
+| User interface | ✅ | ✅ |
+| Card names | ✅ | ✅ |
+| Card name search | ✅ | ✅ |
+| Rules text search | ✅ | |
+| Persistent language preference | ✅ | ✅ |
+| Arena-compatible export | ✅ | |
+
+French card names are retrieved from MTGJSON and Scryfall whenever available.
+
+Cards without a known French translation retain their original English name.
+
+Card artwork may remain in English regardless of the selected interface language.
+
+Deck exports use English card names for Arena compatibility.
+
+---
+
+## ⚠️ Scope and limitations
+
+The catalogue is an ongoing project and does not guarantee exhaustive coverage of every card available on MTG Arena.
+
+- Some cards may already be available through regular expansions.
+- Reprints and alternative illustrations may occasionally appear.
+- Displayed artwork may differ from the Arena printing.
+- Displayed rarity may differ from the wildcard cost in Arena.
+- Some French translations may be unavailable.
+- Release dates may differ from the actual date of availability on Arena.
+- Card availability does not guarantee legality in a particular format.
+- The catalogue does not access or analyse your personal Arena collection.
+- Cards exclusively available during limited Cube events are outside the intended scope.
+- Data accuracy depends partly on external data providers.
+
+When in doubt, the MTG Arena client remains the final reference.
+
+---
+
+## 🔒 Privacy
+
+MTGA Hidden Cards is designed to work without a user account.
+
+Your preferences are stored locally in your browser, including:
+
+- Favourite cards.
+- Language preferences.
+- Discovery history.
+- Cached catalogue data.
+
+No MTG Arena credentials are required.
+
+The website uses external services to retrieve public card information and artwork.
+
+Clearing your browser's local storage will reset your saved preferences.
+
+---
+
+## 📚 Data sources
+
+This project relies on publicly available Magic: The Gathering resources.
+
+| Source | Purpose |
+|---|---|
+| [Scryfall](https://scryfall.com/) | Card metadata, artwork, printings and availability information. |
+| [MTGJSON](https://mtgjson.com/) | Multilingual card names and translation data. |
+| [Wizards of the Coast](https://magic.wizards.com/) | Official announcements and release information. |
+| [Gatherer](https://gatherer.wizards.com/) | Alternative card artwork retrieval. |
+| [MTG Arena](https://magic.wizards.com/mtgarena) | In-game verification and exported card references. |
+
+Special thanks to the people maintaining these resources and making their data available to the Magic community.
+
+---
+
+## 🤝 Contributing
+
+Found a card that should be included?
+
+Discovered an entire release that the catalogue is missing?
+
+Noticed an incorrect translation, rarity or card illustration?
+
+Contributions and feedback are welcome.
+
+### Report a missing card
+
+Please include as much information as possible:
+
+- English card name.
+- Arena set code, if available.
+- Collector number, if available.
+- How you discovered the card.
+- Arena export or screenshot, if possible.
+
+### Get involved
+
+- [Report a missing card](https://github.com/apajon/MTGA-Hidden-Cards/issues/new)
+- [Report a bug](https://github.com/apajon/MTGA-Hidden-Cards/issues/new)
+- [Suggest a feature](https://github.com/apajon/MTGA-Hidden-Cards/issues/new)
+- [Browse existing issues](https://github.com/apajon/MTGA-Hidden-Cards/issues)
+- [Submit a pull request](https://github.com/apajon/MTGA-Hidden-Cards/pulls)
+
+Every discovery helps improve the catalogue for other players.
+
+---
+
+## 🛠️ Technology
+
+MTGA Hidden Cards is built as a lightweight static website.
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages&logoColor=white)
+
+No dedicated application server or database is required.
+
+<details>
+<summary><strong>Repository structure</strong></summary>
+
+```text
+MTGA-Hidden-Cards/
+├── .github/
+│   ├── FUNDING.yml
+│   └── workflows/
+│       ├── catalog.yml
+│       └── pages.yml
+├── dist/
+│   ├── index.html
+│   ├── app.js
+│   ├── sync.js
+│   ├── fr.js
+│   ├── cards.txt
+│   ├── catalog.json
+│   └── MTGJSON-LICENSE.txt
+├── scripts/
+│   ├── update.cjs
+│   ├── test.cjs
+│   └── french.py
+└── README.md
+```
+
+</details>
+
+<details>
+<summary><strong>Local development</strong></summary>
+
+### Requirements
+
+- Node.js 22 or later
+- Python 3
+
+### Clone the repository
+
+```bash
+git clone https://github.com/apajon/MTGA-Hidden-Cards.git
+cd MTGA-Hidden-Cards
+```
+
+### Run the tests
+
+```bash
+node --test scripts/test.cjs
+```
+
+### Update the catalogue
+
+```bash
+node scripts/update.cjs
+```
+
+### Start a local web server
+
+```bash
+python3 -m http.server 8000 --directory dist
+```
+
+Open http://localhost:8000 in your browser.
+
+</details>
+
+<details>
+<summary><strong>Automated workflows</strong></summary>
+
+| Workflow | Trigger | Purpose |
+|---|---|---|
+| `pages.yml` | Push to main or manual execution | Test and deploy the website. |
+| `catalog.yml` | Every Wednesday or manual execution | Update card data and translations, then trigger deployment. |
+
+GitHub Pages must be configured to use GitHub Actions as its publishing source.
+
+</details>
+
+---
+
+## 👤 About the author
+
+**Adrien Pajon** · 🎮 **Lytha**
+
+Robotics and AI engineer, software developer and Magic: The Gathering player since the late 1990s.
+
+You may also know me by my gaming nickname, **Lytha**.
+
+I've always enjoyed brewing unconventional decks, exploring unexpected interactions and finding interesting ways to play overlooked cards.
+
+My favourite format is **Competitive Brawl**, where singleton deckbuilding leaves plenty of room for creativity, experimentation and a little surprise.
+
+### ⚔️ Fancy a game of Brawl?
+
+Feel free to add me on MTG Arena!
+
+**MTG Arena ID:** `Lytha#76438`
+
+I'm always happy to discover original decks, unexpected synergies and interesting matchups.
+
+Winning is nice. A memorable game is even better.
+
+### Find me elsewhere
+
+- [GitHub](https://github.com/apajon)
+- [Buy Me a Coffee](https://buymeacoffee.com/adrienpajon)
+
+---
+
+## ☕ Support the project
+
+MTGA Hidden Cards is a personal project developed in my spare time.
+
+It will remain free to use.
+
+If it helps you discover a forgotten favourite, find the perfect card for your next deck or simply enjoy another deckbuilding session, you can support my work by buying me a coffee.
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/adrienpajon)
+
+You can also support the project by starring the repository or sharing it with other Magic players.
+
+---
+
+## ⚖️ Disclaimer
+
+MTGA Hidden Cards is unofficial Fan Content permitted under the Wizards of the Coast Fan Content Policy. Not approved or endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. © Wizards of the Coast LLC.
+
+Magic: The Gathering, Magic: The Gathering Arena, card names, artwork, symbols and related materials are the property of Wizards of the Coast LLC and their respective owners.
+
+- [Wizards of the Coast Fan Content Policy](https://company.wizards.com/en/legal/fancontentpolicy)
+- [MTGJSON License](dist/MTGJSON-LICENSE.txt)
+- [Scryfall](https://scryfall.com/)
+
+---
+
+<p align="center">
+  <strong>What card surprised you the most when you discovered it was available on Arena?</strong>
+</p>
+
+<p align="center">
+  <a href="https://apajon.github.io/MTGA-Hidden-Cards/"><strong>Explore MTGA Hidden Cards</strong></a>
+</p>
