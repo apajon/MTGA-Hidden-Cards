@@ -155,3 +155,30 @@ test('Bulk discovery keeps both faces and preserves reprints across weekly runs'
  const restored=run(second,false)
  assert(!restored.filtered.breaking && restored.extra.breaking)
 })
+
+const order=require('../dist/order.js')
+test('Exclude filterable sets including anthologies and SPG, preserve hidden and unknown',()=>{
+ const query=require('./filter.cjs')()
+ assert.equal(query,require('../dist/catalog.json').exclusion)
+ const tokens=query.split(' ')
+ for(const code of ['aa3','ha3','spg','trk'])assert(tokens.includes('-e:'+code))
+ for(const code of ['lrw','lcc','omb'])assert(!tokens.includes('-e:'+code))
+ assert.equal(tokens.length,new Set(tokens).size)
+})
+test('Documented Arena waves sort in both directions, undated last',()=>{
+ const a={spg:true,date:'2024-02-09'},b={date:'2026-12-08'},c={spg:true,date:'2030-01-01'}
+ assert.equal(order.date(a),'2024-02-06')
+ assert.equal(order.date({wave:order.date(a)}),'2024-02-06')
+ assert(!order.recent(c,Date.parse('2030-01-02')))
+ assert(order.recent(b,Date.parse('2026-12-26')))
+ assert(!order.recent(b,Date.parse('2026-12-07')))
+ assert(!order.recent(b,Date.parse('2027-01-07')))
+ const sorted=mode=>[c,b,a].map(x=>['',x]).sort(order.compare(mode,'en',()=>'' )).map(x=>x[1])
+ assert.deepEqual(sorted('new'),[b,a,c])
+ assert.deepEqual(sorted('old'),[a,b,c])
+})
+test('Alphabetical order uses the translated caption',()=>{
+ const cards=[['a',{en:'Apple',fr:'Pomme'}],['b',{en:'Sword',fr:'Épée'}]]
+ for(const [lang,mode,first] of [['fr','az','b'],['fr','za','a'],['en','az','a']])
+ assert.equal([...cards].sort(order.compare(mode,lang,c=>c[lang]))[0][0],first)
+})

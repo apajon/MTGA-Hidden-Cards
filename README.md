@@ -1,4 +1,5 @@
 # MTGA Hidden Cards
+[![Latest Release](https://img.shields.io/github/v/release/apajon/MTGA-Hidden-Cards?color=blue&logo=github)](https://github.com/apajon/MTGA-Hidden-Cards/releases/latest)
 [![Catalogue Update](https://github.com/apajon/MTGA-Hidden-Cards/actions/workflows/catalog.yml/badge.svg)](https://github.com/apajon/MTGA-Hidden-Cards/actions/workflows/catalog.yml)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Website-2ea44f?logo=github)](https://apajon.github.io/MTGA-Hidden-Cards/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://apajon.github.io/MTGA-Hidden-Cards/)
@@ -87,6 +88,8 @@ MTGA Hidden Cards was created to make those discoveries easier.
 | 🎨 **Colour Filters** | Filter by colour, multicolour, colourless or lands. |
 | 💠 **Rarity Filters** | Find cards according to their rarity and wildcard budget. |
 | 📋 **Arena Export** | Copy filtered card lists in an MTGA-compatible format. |
+| **Sorting** | Sort by the displayed English or French name or by documented Arena release waves. Unknown dates stay last. |
+| **Arena exclusion filter** | Copy experimental search syntax generated from the Android filter registry. Verify client length limits and anthology aliases before interpreting results. |
 | 🌍 **Multilingual Interface** | English and French support with persistent language preferences. |
 | 📱 **Mobile Friendly** | Browse the catalogue directly from your phone, tablet or desktop. |
 | 🔄 **Automatic Updates** | Scheduled weekly catalogue updates through GitHub Actions. |

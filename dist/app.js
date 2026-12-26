@@ -16,15 +16,17 @@ if(english){
  labels('h1 + p','Arena cards that are easy to miss. Open a card to read its rules and see its printings.')
  labels('#color option','All colours','White','Blue','Black','Red','Green','Colourless','Lands','Multicolour / Gold')
  labels('#rar option','All rarities','Common','Uncommon','Rare','Mythic','Unknown')
- labels('#tabs button','All','Cube','Special releases','New arrivals','★ Favourites','Available via filters','Special Guests')
+ labels('#tabs button','All','Cube','Special releases','New to the atlas','★ Favourites','Available via filters','Special Guests','Arena arrivals · 30 days')
  labels('#guestStatus','Syncing…')
  labels('#guestsInfo a','View on Scryfall')
  labels('summary','Sources and limitations')
  labels('details p',
- 'Special Guests (SPG) are sorted by printing date, including reprints. New arrivals includes SPG releases from the last 30 days. Arena availability may differ. Each Wednesday, the targeted scan and the full Arena print index are checked against the Android set filters. Cube prizes and Special Guests keep their own tabs. Missing filters do not guarantee craftability. Refresh reloads the published data.',
+ 'Special Guests (SPG) are sorted by printing date, including reprints. Arena sorting uses documented waves, including reprints. Arena availability may differ. Each Wednesday, the targeted scan and the full Arena print index are checked against the Android set filters. Cube prizes and Special Guests keep their own tabs. Missing filters do not guarantee craftability. Refresh reloads the published data.',
  'Dates indicate documented arrivals or prize waves, which may be later than first availability. After your first visit, newly discovered cards are marked for 30 days. Favourites and history stay on this device.',
  'Cards found in accessible sets are grouped separately, including alternate artwork. Detection is partial and does not check your collection. Filters use card colours. Lands include cards with a land face. Artwork loads automatically and may use other printings. Images and rarity may differ from Arena. Check wildcard costs and any missing Competitive Brawl legality in the client. Cube draft availability alone does not qualify a card for inclusion.')
  labels('details a','Prizes on Scryfall','Wizards announcements','Arena sets','MTGJSON (MIT)')
+ labels('#order option','Default order','Name · A → Z','Name · Z → A','Arena · Newest first','Arena · Oldest first')
+ labels('#exclude','Copy Arena exclusion filter')
  labels('#copy','Copy filtered list')
  labels('#coffee','☕ Buy me a coffee')
  labels('#credits','Independent catalogue · Artwork © Wizards of the Coast and respective artists · Data from Scryfall, MTGJSON and Wizards of the Coast. Unaffiliated with Wizards.')
@@ -61,7 +63,7 @@ function translate(){
     Object.assign(saved,names)
     try{put('atlasFR2',{names:saved})}catch{}
     if(Object.keys(names).length){
-     if($('search').value)draw()
+     if($('search').value||$('order').value!=='auto')draw()
      else for(const update of captions)update()
     }
    }
@@ -87,6 +89,23 @@ if(!cards.has(k)&&!cube&&!extra)return
 let old=cards.get(k)||{name,group:'Hors série',source:'Scryfall'}
 cards.set(k,{...old,fullName:c.name,oracle_id:c.oracle_id,...(cube?{group:'Cube',source:old.source||'Scryfall'}:{}),col:c.category||old.col||'?',r:old.r||c.rarity,cost:c.mana_cost?.replace(/[{}]/g,'')||old.cost,text:c.oracle_text,images:c.images,img:c.image_uris?.normal||c.card_faces?.[0]?.image_uris?.normal,legal,uri:c.scryfall_uri})
 }
+const order=$('order')
+order.value=localStorage.getItem('atlasOrder')||'auto'
+if(!order.value)order.value='auto'
+order.onchange=()=>{localStorage.setItem('atlasOrder',order.value);draw()}
+$('exclude').onclick=async()=>{
+ const field=$('query')
+ const note=$('filterNote')
+ field.hidden=false
+ try{
+  await navigator.clipboard.writeText(field.value)
+  note.textContent=t('Filtre copié.','Filter copied.')
+ }catch{
+  field.focus();field.select()
+  note.textContent=t('Copie manuelle nécessaire.','Copy manually.')
+ }
+ note.textContent+=t(' Expérimental · Colle dans la recherche de la collection Arena. Vérifie la fin du texte et les codes des anthologies.',' Experimental · Paste into Arena collection search. Check for truncation and anthology codes.')
+}
 function mark(){
 for(let k of cards.keys())seen[k]??=initial?0:Date.now()
 try{put('seen',seen)}catch{}}
@@ -95,15 +114,21 @@ function draw(){
 captions=[];let q=fold($('search').value.trim()),col=$('color').value,r=$('rar').value
 $('guestsInfo').hidden=tab!==6
 let pool=new Map(cards)
+for(const [k,c] of guests)if(pool.has(k)&&!pool.get(k).date)pool.set(k,{...pool.get(k),wave:AtlasOrder.date(c)})
 if(tab===6)pool=new Map(guests)
-else if([0,3,4].includes(tab))for(const [k,c] of guests){
- if(tab===3&&AtlasSync.recentGuest(c)||!pool.has(k))pool.set(k,c)
+else if([0,3,4,7].includes(tab))for(const [k,c] of guests){
+ if(tab===7&&AtlasOrder.recent(c)||!pool.has(k))pool.set(k,c)
 }
-list=[...pool].filter(([k,c])=>(tab===6||tab===3&&c.spg||visible(k))&&(!tab||[false,c.group==='Cube',c.group!=='Cube',c.spg?AtlasSync.recentGuest(c):fresh(k),fav[k],true,true][tab])&&(!col||c.col===col)&&(!r||r===(c.r||'unknown'))&&fold((c.fullName||c.name)+' '+(fr[k]||'')+' '+(c.text||'')+' '+(sources[k]||[]).join(' ')).includes(q)).sort(([i,a],[j,b])=>(tab===6?(b.date||'').localeCompare(a.date||''):(seen[j]-seen[i]))||(b.date||'').localeCompare(a.date||'')||a.name.localeCompare(b.name))
+list=[...pool].filter(([k,c])=>(tab===6||[3,7].includes(tab)&&c.spg||visible(k))&&(!tab||[false,c.group==='Cube',c.group!=='Cube',fresh(k),fav[k],true,true,AtlasOrder.recent(c)][tab])&&(!col||c.col===col)&&(!r||r===(c.r||'unknown'))&&fold((c.fullName||c.name)+' '+(fr[k]||'')+' '+(c.text||'')+' '+(sources[k]||[]).join(' ')).includes(q)).sort(order.value!=='auto'||tab===7?AtlasOrder.compare(order.value,english?'en':'fr',title):([i,a],[j,b])=>(tab===6?(b.date||'').localeCompare(a.date||''):(seen[j]-seen[i]))||(b.date||'').localeCompare(a.date||'')||a.name.localeCompare(b.name))
+const dated=['new','old'].includes(order.value)||tab===7
+$('orderNote').textContent=[
+ tab===3?t('Découvertes sur cet appareil depuis 30 jours, même pour les cartes anciennes.','First detected on this device in the last 30 days, including older cards.'): '',
+ dated?t('Vagues Arena documentées, rééditions incluses. Dates inconnues en fin de liste.','Documented Arena waves, including reprints. Unknown dates last.'):''
+].filter(Boolean).join(' ')
 $('count').textContent=list.length+t(' CARTES · ',' CARDS · ')+[...cards.keys()].filter(k=>commonSets[k]).length+t(' VIA LES FILTRES',' IN FILTERED SETS')
 Array.from($('tabs').children).forEach((b,i)=>b.setAttribute('aria-pressed',tab===i))
 let box=$('grid');box.replaceChildren()
-if(!list.length)box.textContent=tab===3?t('Aucune nouveauté détectée avec ces filtres.','No new arrivals match these filters.'):tab===4?t('Ajoute une carte avec son étoile.','Tap a star to add a favourite.'):t('Aucun résultat.','No results.')
+if(!list.length)box.textContent=tab===7?t('Aucune arrivée documentée sur 30 jours avec ces filtres.','No documented arrivals in the last 30 days with these filters.'):tab===3?t('Aucune nouveauté détectée avec ces filtres.','No new arrivals match these filters.'):tab===4?t('Ajoute une carte avec son étoile.','Tap a star to add a favourite.'):t('Aucun résultat.','No results.')
 for(let [k,c] of list){
 let a=document.createElement('article')
 a.innerHTML='<a target="_blank" rel="noopener"><div></div><strong></strong><small></small><small></small><small></small></a><button></button>'
@@ -121,7 +146,8 @@ const caption=()=>{
 }
 captions.push(caption);caption()
 link.children[2].textContent=[c.cost==="Terrain"?t("Terrain","Land"):c.cost,(english?{rare:'Rare',mythic:'Mythic',common:'Common',uncommon:'Uncommon'}:{rare:'Rare',mythic:'Mythique',common:'Commune',uncommon:'Unco'})[c.r]||t('Rareté à vérifier','Unknown rarity')].filter(Boolean).join(' · ')
-link.children[3].textContent=c.spg?((AtlasSync.recentGuest(c)?t('Nouveau · ','New · '):'')+'SPG #'+c.collector_number+' · '+c.date):commonSets[k]?t('Déjà disponible · ','Already available · ')+commonSets[k]:(fresh(k)?t('Nouveau · ','New · '):'')+(english&&c.group==='Hors série'?'Special releases':c.group)+(c.date?' · '+c.date:'')
+link.children[3].textContent=c.spg?((fresh(k)?t('Nouveau · ','New · '):'')+'SPG #'+c.collector_number+' · '+c.date):commonSets[k]?t('Déjà disponible · ','Already available · ')+commonSets[k]:(fresh(k)?t('Nouveau · ','New · '):'')+(english&&c.group==='Hors série'?'Special releases':c.group)+(c.date?' · '+c.date:'')
+if(dated)link.children[3].textContent=(c.spg?'SPG #'+c.collector_number:'MTGA')+' · '+(AtlasOrder.date(c)||t('Date inconnue','Unknown date'))
 if(pendingCards.has(k))link.children[3].textContent=t('Édition à vérifier','Set under review')
 if(!c.spg&&!commonSets[k]&&sources[k]?.length)link.children[3].textContent+=' · '+sources[k].join(', ')
 link.children[4].textContent=t('Brawl compétitif · ','Competitive Brawl · ')+(english?{legal:'legal',not_legal:'not legal',banned:'banned'}:{legal:'légal',not_legal:'non légal',banned:'banni'})[c.legal]
@@ -140,6 +166,9 @@ async function loadGuests(remote,forced,published=false){
  if(published||remote?.updated>(data.updated||0))data=remote
  function display(){
  guests=new Map(Object.entries(data.results||{}).map(([k,c])=>[k,{...c,spg:true,date:c.released_at,group:'SPG',col:c.category,r:c.rarity,cost:c.mana_cost?.replace(/[{}]/g,''),text:c.oracle_text,uri:c.scryfall_uri,legal:Object.entries(c.legalities||{}).find(([x])=>/comp.*brawl|brawl.*comp/i.test(x))?.[1]}]))
+ const known=get('atlasGuestHistory')
+ for(const k of guests.keys())seen[k]??=known.ready?Date.now():0
+ try{put('seen',seen);put('atlasGuestHistory',{ready:true})}catch{}
  status.textContent=guests.size+t(' cartes · Dernière sortie ',' cards · Latest release ')+[...guests.values()].map(c=>c.date).sort().at(-1)
  draw();translate()
  }
@@ -167,6 +196,8 @@ async function start(){
    try{put('weekly',data)}catch{}
  }else if(!data.discovery && remote.updated>(data.updated||0))data=remote
  const apply=()=>{
+ $('query').value=data.exclusion||''
+ $('exclude').disabled=!data.exclusion
  const overlay=data.discovery
  Object.assign(commonSets,data.regular,overlay?.regular)
  for(const k of overlay?.protected||[])delete commonSets[k]

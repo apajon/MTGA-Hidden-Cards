@@ -14,6 +14,7 @@ async function targeted(){
 }
 async function build(){
  const data=process.argv.includes('--reuse-targeted')?old:await targeted()
+ data.exclusion=require("./filter.cjs")()
  const bulk=process.env.SCRYFALL_BULK
  data.discovery=JSON.parse(execFileSync('python3',['scripts/discover.py',...(bulk?[bulk]:[])],{
    input:JSON.stringify({...data,discovery:old.discovery}),maxBuffer:16*1024*1024,stdio:['pipe','pipe','inherit']
