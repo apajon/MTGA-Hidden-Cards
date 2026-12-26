@@ -81,7 +81,7 @@ MTGA Hidden Cards was created to make those discoveries easier.
 |---|---|
 | 🧊 **Cube Prize Packs** | Discover cards associated with Arena Cube rewards. |
 | 💎 **Special Releases** | Explore cards from unusual and easily overlooked releases. |
-| 🌟 **Special Guests** | Browse Special Guests cards available on Arena. |
+| 🌟 **Special Guests** | Browse Special Guests, including reprints. These cards are excluded from the default Hidden cards tab. |
 | 🆕 **New Arrivals** | Keep track of recently discovered cards and recent Special Guests releases. |
 | ⭐ **Favourites** | Save interesting cards for your next deckbuilding session. |
 | 🔍 **Search** | Search by English or French card name and English rules text. |

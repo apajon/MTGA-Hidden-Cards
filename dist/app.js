@@ -1,4 +1,4 @@
-const english=localStorage.getItem('atlasLanguage')==='en'
+const english=localStorage.getItem('atlasLanguage')!=='fr'
 const t=(fr,en)=>english?en:fr
 const language=document.getElementById('lang')
 language.value=english?'en':'fr'
@@ -19,7 +19,7 @@ if(english){
  labels('#craftHelp','Arena wildcard · Lowest rarity found for Arena. Estimates can differ from actual costs. Check the client before crafting.')
  document.getElementById('wild').setAttribute('aria-label','Arena wildcard')
  labels('#rar option','Reference rarity','Common','Uncommon','Rare','Mythic','Unknown')
- labels('#tabs button','All','Cube','Special releases','New to the atlas','★ Favourites','Available via filters','Special Guests','Arena arrivals · 30 days')
+ labels('#tabs button','Hidden cards','Cube','Special releases','New to the atlas','★ Favourites','Available via filters','Special Guests','Arena arrivals · 30 days')
  labels('#guestStatus','Syncing…')
  labels('#guestsInfo a','View on Scryfall')
  labels('summary','Sources and limitations')
@@ -141,7 +141,8 @@ $('guestsInfo').hidden=tab!==6
 let pool=new Map(cards)
 for(const [k,c] of guests)if(pool.has(k)&&!pool.get(k).date)pool.set(k,{...pool.get(k),wave:AtlasOrder.date(c)})
 if(tab===6)pool=new Map(guests)
-else if([0,3,4,7].includes(tab))for(const [k,c] of guests){
+else if(tab===0){for(const k of guests.keys())pool.delete(k)}
+else if([3,4,7].includes(tab))for(const [k,c] of guests){
  if(tab===7&&AtlasOrder.recent(c)||!pool.has(k))pool.set(k,c)
 }
 const wildcard=$('wild').value
