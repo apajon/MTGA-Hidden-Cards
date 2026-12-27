@@ -236,3 +236,34 @@ assert run({'Synthetic':[('mythic','source')]})['a']['cost']=='rare'
 `
  require('node:child_process').execFileSync('python3',['-c',sample],{cwd:__dirname})
 })
+
+test('Late additions use cumulative Arena history and exclude first waves and reprints',t=>{
+ const fs=require('node:fs'),path=require('node:path')
+ const dir=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'mtga-late-'))
+ t.after(()=>fs.rmSync(dir,{recursive:true,force:true}))
+ for(const folder of ['dist','scripts'])fs.cpSync(folder,path.join(dir,folder),{recursive:true})
+ const file=path.join(dir,'dist/catalog.json'),bulk=path.join(dir,'arena.jsonl')
+ fs.writeFileSync(file,JSON.stringify({items:{},regular:{},guests:{results:{}}}))
+ fs.rmSync(path.join(dir,'scripts/arena-history.json'),{force:true})
+ const card=(name,set='msc',oracle_id=name)=>({name,set,oracle_id,games:['arena'],collector_number:'1',
+  type_line:'Creature',rarity:'rare',scryfall_uri:'https://scryfall.com/',legalities:{historic:'legal'}})
+ const padding=Array.from({length:15000},(_,i)=>JSON.stringify({name:'Sample '+i,set:'fdn',games:['arena'],legalities:{}}))
+ const seeds=fs.readFileSync('dist/cards.txt','utf8').split('\n').filter(x=>x&&!x.startsWith('#')).map(x=>JSON.stringify(card(x.split('|')[0])))
+ function scan(...cards){
+  fs.writeFileSync(bulk,[...padding,...seeds,...cards.map(c=>JSON.stringify(c))].join('\n'))
+  require('node:child_process').execFileSync(process.execPath,['scripts/update.cjs','--offline','--reuse-targeted'],
+   {cwd:dir,env:{...process.env,SCRYFALL_BULK:bulk},stdio:'pipe'})
+  const result=JSON.parse(fs.readFileSync(file)).discovery
+  assert.equal(result.history,undefined)
+  return result.late
+ }
+ assert.deepEqual(scan(card('Existing','frc'),card('Another','fdn')),{})
+ const late=scan(card('First'),card('Second','frc'),card('Third','fdn'),card('New set','m21'),
+   card('Renamed','msc','Existing'),card('Another'),card('Guest','spg'),card('Guest'),
+   {...card('Paper'),legalities:{pioneer:'legal'}},card('A-Rebalanced'))
+ assert.deepEqual(Object.keys(late),['first','second','third'])
+ assert.match(late.first.detected,/^\d{4}-\d{2}-\d{2}$/)
+ assert.equal(late.second.set,'FRC')
+ assert.deepEqual(scan(card('Existing'),card('First')),late)
+ assert.deepEqual(scan(card('First'),card('First','fdn')),late)
+})

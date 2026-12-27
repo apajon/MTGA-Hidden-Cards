@@ -19,7 +19,7 @@ if(english){
  labels('#craftHelp','Arena wildcard · Lowest rarity found for Arena. Estimates can differ from actual costs. Check the client before crafting.')
  document.getElementById('wild').setAttribute('aria-label','Arena wildcard')
  labels('#rar option','Reference rarity','Common','Uncommon','Rare','Mythic','Unknown')
- labels('#tabs button','Hidden cards','Cube','Special releases','New to the atlas','★ Favourites','Available via filters','Special Guests','Arena arrivals · 30 days')
+ labels('#tabs button','Hidden cards','Cube','Special releases','New to the atlas','★ Favourites','Available via filters','Special Guests','Arena arrivals · 30 days','Late additions')
  labels('#guestStatus','Syncing…')
  labels('#guestsInfo a','View on Scryfall')
  labels('summary','Sources and limitations')
@@ -39,6 +39,7 @@ if(english){
 const $=id=>document.getElementById(id),get=k=>JSON.parse(localStorage.getItem(k)||'{}'),put=(k,x)=>localStorage.setItem(k,JSON.stringify(x)),cards=new Map(),fav=get('stars'),seen=get('seen'),initial=!Object.keys(seen).length
 const commonSets={}
 let sources={}
+const late=new Map()
 const pendingCards=new Set()
 function visible(k){
  if(pendingCards.has(k))return tab===4
@@ -55,7 +56,7 @@ function translate(){
   if(working){pending=true;return}
   working=true
   const saved=translations.names||{}
-  const batch=[...new Map([...cards,...guests])].filter(([k])=>!fr[k])
+  const batch=[...new Map([...cards,...guests,...late])].filter(([k])=>!fr[k])
   try{
    for(let i=0;i<batch.length;i+=10){
     const part=batch.slice(i,i+10)
@@ -86,11 +87,11 @@ let [name,col,cost,d,r]=row.split('|'),k=key(name)
 col=cost==="Terrain"?"L":col.length>1?"M":col
 cards.set(k,{name,col,cost,date:d||date,r,group,source})
 }}
-function ingest(c,cube=false,extra=false){
+function ingest(c,cube=false,extra=false,target=cards){
 let name=c.name.split(' // ')[0],k=key(name),legal=Object.entries(c.legalities||{}).find(([x])=>/comp.*brawl|brawl.*comp/i.test(x))?.[1]
-if(!cards.has(k)&&!cube&&!extra)return
-let old=cards.get(k)||{name,group:'Hors série',source:'Scryfall'}
-cards.set(k,{...old,fullName:c.name,oracle_id:c.oracle_id,...(cube?{group:'Cube',source:old.source||'Scryfall'}:{}),col:c.category||old.col||'?',r:old.r||c.rarity,cost:c.mana_cost?.replace(/[{}]/g,'')||old.cost,text:c.oracle_text,images:c.images,img:c.image_uris?.normal||c.card_faces?.[0]?.image_uris?.normal,legal,uri:c.scryfall_uri})
+if(!target.has(k)&&!cube&&!extra)return
+let old=target.get(k)||{name,group:'Hors série',source:'Scryfall'}
+target.set(k,{...old,fullName:c.name,oracle_id:c.oracle_id,...(cube?{group:'Cube',source:old.source||'Scryfall'}:{}),col:c.category||old.col||'?',r:old.r||c.rarity,cost:c.mana_cost?.replace(/[{}]/g,'')||old.cost,text:c.oracle_text,images:c.images,img:c.image_uris?.normal||c.card_faces?.[0]?.image_uris?.normal,legal,uri:c.scryfall_uri})
 }
 const order=$('order')
 order.value=localStorage.getItem('atlasOrder')||'auto'
@@ -145,13 +146,15 @@ else if(tab===0){for(const k of guests.keys())pool.delete(k)}
 else if([3,4,7].includes(tab))for(const [k,c] of guests){
  if(tab===7&&AtlasOrder.recent(c)||!pool.has(k))pool.set(k,c)
 }
+if(tab===8)pool=new Map(late)
+if(tab===4)for(const [k,c] of late)if(!pool.has(k))pool.set(k,c)
 const wildcard=$('wild').value
 const costOf=c=>wildcardIndex.cards?.[c.oracle_id]
-list=[...pool].filter(([k,c])=>(tab===6||[3,7].includes(tab)&&c.spg||visible(k))&&(!tab||[false,c.group==='Cube',c.group!=='Cube',fresh(k),fav[k],true,true,AtlasOrder.recent(c)][tab])&&(!col||c.col===col)&&(!wildcard||wildcard===(costOf(c)?.cost||'unknown'))&&(!r||r===(c.r||'unknown'))&&fold((c.fullName||c.name)+' '+(fr[k]||'')+' '+(c.text||'')+' '+(sources[k]||[]).join(' ')).includes(q)).sort(order.value!=='auto'||tab===7?AtlasOrder.compare(order.value,english?'en':'fr',title):([i,a],[j,b])=>(tab===6?(b.date||'').localeCompare(a.date||''):(seen[j]-seen[i]))||(b.date||'').localeCompare(a.date||'')||a.name.localeCompare(b.name))
+list=[...pool].filter(([k,c])=>(tab===8||tab===6||[3,7].includes(tab)&&c.spg||visible(k))&&(!tab||[false,c.group==='Cube',c.group!=='Cube',fresh(k),fav[k],true,true,AtlasOrder.recent(c),true][tab])&&(!col||c.col===col)&&(!wildcard||wildcard===(costOf(c)?.cost||'unknown'))&&(!r||r===(c.r||'unknown'))&&fold((c.fullName||c.name)+' '+(fr[k]||'')+' '+(c.text||'')+' '+(sources[k]||[]).join(' ')).includes(q)).sort(order.value!=='auto'||tab===7||tab===8?AtlasOrder.compare(order.value,english?'en':'fr',title):([i,a],[j,b])=>(tab===6?(b.date||'').localeCompare(a.date||''):(seen[j]-seen[i]))||(b.date||'').localeCompare(a.date||'')||a.name.localeCompare(b.name))
 const dated=['new','old'].includes(order.value)||tab===7
 $('orderNote').textContent=[
  tab===3?t('Découvertes sur cet appareil depuis 30 jours, même pour les cartes anciennes.','First detected on this device in the last 30 days, including older cards.'): '',
- dated?t('Vagues Arena documentées, rééditions incluses. Dates inconnues en fin de liste.','Documented Arena waves, including reprints. Unknown dates last.'):''
+ tab===8?t('Première détection dans une extension déjà filtrable. La date réelle d’arrivée sur Arena peut différer.', 'First detected in a previously filterable set. Actual Arena availability may differ.'):dated?t('Vagues Arena documentées, rééditions incluses. Dates inconnues en fin de liste.','Documented Arena waves, including reprints. Unknown dates last.'):''
 ].filter(Boolean).join(' ')
 $('count').textContent=list.length+t(' CARTES · ',' CARDS · ')+[...cards.keys()].filter(k=>commonSets[k]).length+t(' VIA LES FILTRES',' IN FILTERED SETS')
 Array.from($('tabs').children).forEach((b,i)=>b.setAttribute('aria-pressed',tab===i))
@@ -178,8 +181,10 @@ link.children[3].textContent=c.spg?((fresh(k)?t('Nouveau · ','New · '):'')+'SP
 if(dated)link.children[3].textContent=(c.spg?'SPG #'+c.collector_number:'MTGA')+' · '+(AtlasOrder.date(c)||t('Date inconnue','Unknown date'))
 if(pendingCards.has(k))link.children[3].textContent=t('Édition à vérifier','Set under review')
 if(!c.spg&&!commonSets[k]&&sources[k]?.length)link.children[3].textContent+=' · '+sources[k].join(', ')
+if(c.detected)link.children[3].textContent=c.source+t(' · Détectée le ',' · Detected ')+c.detected
 link.children[4].textContent=t('Brawl compétitif · ','Competitive Brawl · ')+(english?{legal:'legal',not_legal:'not legal',banned:'banned'}:{legal:'légal',not_legal:'non légal',banned:'banni'})[c.legal]
-if(!['legal','not_legal','banned'].includes(c.legal))link.children[4].textContent=t('Brawl compétitif à vérifier','Competitive Brawl legality unknown')
+if(!['legal','not_legal','banned'].includes(c.legal))if(c.detected)link.children[3].textContent=c.source+t(' · Détectée le ',' · Detected ')+c.detected
+link.children[4].textContent=t('Brawl compétitif à vérifier','Competitive Brawl legality unknown')
 star.textContent=fav[k]?'★':'☆';star.setAttribute('aria-pressed',!!fav[k])
 star.onclick=()=>{fav[k]=!fav[k];put('stars',fav);if(tab===4)draw();else{star.textContent=fav[k]?'★':'☆';star.setAttribute('aria-pressed',!!fav[k])}}
 showCost(a,costOf(c))
@@ -240,7 +245,15 @@ async function start(){
    ingest(c,false,true)
    pendingCards.add(k)
  }
- sources=overlay?.sources||{}
+ sources={...overlay?.sources}
+ late.clear()
+ for(const [k,entry] of Object.entries(overlay?.late||{})){
+   ingest(entry.card,false,true,late)
+   Object.assign(late.get(k),{date:entry.detected,detected:entry.detected,source:entry.set})
+   sources[k]??=[entry.set]
+ }
+ $('tabs').children[8].hidden=late.size===0
+ if(tab===8&&!late.size)tab=0
  mark();draw();translate()
  }
  const stamp=()=>data.updated?t('Catalogue du ','Catalogue updated ')+new Date(data.updated).toLocaleDateString(english?'en-CA':'fr-CA')+(data.warnings?.length?t(' · Sources indisponibles ',' · Sources unavailable ')+data.warnings.map(x=>english&&x==='Hors série'?'Special releases':x).join(', '):''):t('Index de départ','Initial index')

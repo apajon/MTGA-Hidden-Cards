@@ -70,7 +70,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f dist/catalog.json dist/fr.js
+          git add -f dist/catalog.json dist/fr.js scripts/arena-history.json
           git diff --cached --quiet || git commit -m "Actualiser le catalogue Arena"
           git push
       - name: Prepare GitHub Pages

@@ -499,3 +499,13 @@ Magic: The Gathering, Magic: The Gathering Arena, card names, artwork, symbols a
 <p align="center">
   <a href="https://apajon.github.io/MTGA-Hidden-Cards/"><strong>Explore MTGA Hidden Cards</strong></a>
 </p>
+
+### Late additions
+
+The **Late additions** tab appears automatically when the weekly scan first finds a new Arena card in a set previously observed with an in-game filter. This covers all registered filterable sets. Special Guests keep their own tab.
+
+The first successful sync establishes a baseline. Each subsequent scan checks names and Oracle IDs against all previously observed Arena printings, including cards from unfiltered sets. The first wave of a new set, reprints and rebalanced A- versions are excluded. A new card needs a legal or restricted status in at least one supported Arena constructed format.
+
+Dates indicate when the catalogue first detected a card in Scryfall's Arena data (UTC). Corrections to the feed can also appear as additions. Earlier waves cannot be reconstructed from the baseline. Entries do not expire after 30 days.
+
+The sync job commits the cumulative index in `scripts/arena-history.json` alongside the catalogue. Keep this file across builds. Only the detected entries are included in the published site.
