@@ -17,11 +17,18 @@ async function targeted(){
 async function build(){
  const data=process.argv.includes('--reuse-targeted')?old:await targeted()
  data.exclusion=require("./filter.cjs")()
+ const historyFile='scripts/arena-history.json'
+ const history=fs.existsSync(historyFile)?JSON.parse(fs.readFileSync(historyFile)):{}
  const bulk=process.env.SCRYFALL_BULK
  data.discovery=JSON.parse(execFileSync('python3',['scripts/discover.py',...(bulk?[bulk]:[])],{
-   input:JSON.stringify({...data,discovery:old.discovery,fetchWizardCosts:!process.argv.includes("--offline")}),maxBuffer:16*1024*1024,stdio:['pipe','pipe','inherit']
+   input:JSON.stringify({...data,history,discovery:old.discovery,fetchWizardCosts:!process.argv.includes("--offline")}),maxBuffer:16*1024*1024,stdio:['pipe','pipe','inherit']
  }))
+ const snapshot=data.discovery.history
+ delete data.discovery.history
+ // Only the sync job commits these two files together after validation.
+ fs.writeFileSync(historyFile+'.tmp',JSON.stringify(snapshot,null,1)+'\n')
  fs.writeFileSync(file+'.tmp',JSON.stringify(data,null,2)+'\n')
  fs.renameSync(file+'.tmp',file)
+ fs.renameSync(historyFile+'.tmp',historyFile)
 }
 build().catch(err=>{console.error(err.message);process.exitCode=1})

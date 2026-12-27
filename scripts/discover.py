@@ -1,5 +1,6 @@
 """Build the discovery overlay without feeding new entries into the targeted scan."""
 import json, sys
+from late import track
 from collections import defaultdict
 from pathlib import Path
 from arena_bulk import cards
@@ -86,6 +87,11 @@ result=dict(extra=extra,filtered=filtered,pendingCards=pending_cards,regular=reg
 catalogue = [x['c'] for x in d['items'].values()] + list(d['guests']['results'].values())
 for section in (extra, filtered, pending_cards):
     catalogue.extend(section.values())
+if 'history' in d:
+    visible_sets = {k for k,v in registry.items() if v['status']=='visible'}
+    result['late'], result['history'] = track(groups, visible_sets, d['history'],
+                                             previous.get('late', {}), compact)
+    catalogue.extend(entry['card'] for entry in result['late'].values())
 result['wildcards'] = index(groups, {c.get('oracle_id') for c in catalogue}, download() if d.get("fetchWizardCosts") else {})
 print(f'{len(groups)} Arena names, +{len(extra)} discoveries, {len(result["reclassified"])} reclassified',file=sys.stderr)
 if unknown:
