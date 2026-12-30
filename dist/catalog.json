@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "updated": 1798289198084,
+  "updated": 1798633553967,
   "items": {
     "baloth prime": {
       "cube": true,
@@ -5198,7 +5198,7 @@
   },
   "warnings": [],
   "guests": {
-    "updated": 1798289186722,
+    "updated": 1798633532443,
     "results": {
       "root maze": {
         "oracle_id": "2f4abc5e-5aad-455e-b1ec-137d7ac4a10c",
@@ -10904,6 +10904,7 @@
     "fabricate": "Fabrication",
     "ghostly prison": "Prison fantomale"
   },
+  "exclusion": "-e:aa1 -e:aa2 -e:aa3 -e:aa4 -e:afr -e:akr -e:anb -e:big -e:blb -e:bro -e:brr -e:dft -e:dmu -e:dom -e:dsk -e:ea1 -e:ea2 -e:ea3 -e:ecl -e:eld -e:eoe -e:eos -e:fca -e:fdn -e:fin -e:fra -e:frc -e:grn -e:ha1 -e:ha2 -e:ha3 -e:ha4 -e:ha5 -e:ha6 -e:ha7 -e:hbg -e:hob -e:hoc -e:iko -e:j21 -e:j25 -e:jmp -e:khm -e:klr -e:ktk -e:lci -e:ltr -e:m19 -e:m20 -e:m21 -e:mar -e:mat -e:mh3 -e:mid -e:mkm -e:mom -e:msc -e:msh -e:mul -e:neo -e:one -e:otj -e:otp -e:pio -e:pza -e:rix -e:rna -e:sds -e:sir -e:sis -e:snc -e:soa -e:soc -e:sos -e:spg -e:spm -e:sta -e:stx -e:tdm -e:thb -e:tla -e:tle -e:tmc -e:tmt -e:trc -e:trk -e:vow -e:war -e:woe -e:wot -e:xln -e:yblb -e:ybro -e:ydft -e:ydmu -e:ydsk -e:yecl -e:yeoe -e:yfra -e:ylci -e:ymid -e:ymkm -e:yneo -e:yone -e:yotj -e:ysnc -e:ysos -e:ytdm -e:ywoe -e:znr",
   "discovery": {
     "extra": {
       "academy manufactor": {
@@ -14487,6 +14488,7 @@
       "umezawas jitte",
       "waves of aggression"
     ],
+    "late": {},
     "wildcards": {
       "cards": {
         "008cb342-79f5-4df6-a6b7-0e9e22ed693f": {
@@ -16599,6 +16601,5 @@
         }
       }
     }
-  },
-  "exclusion": "-e:aa1 -e:aa2 -e:aa3 -e:aa4 -e:afr -e:akr -e:anb -e:big -e:blb -e:bro -e:brr -e:dft -e:dmu -e:dom -e:dsk -e:ea1 -e:ea2 -e:ea3 -e:ecl -e:eld -e:eoe -e:eos -e:fca -e:fdn -e:fin -e:fra -e:frc -e:grn -e:ha1 -e:ha2 -e:ha3 -e:ha4 -e:ha5 -e:ha6 -e:ha7 -e:hbg -e:hob -e:hoc -e:iko -e:j21 -e:j25 -e:jmp -e:khm -e:klr -e:ktk -e:lci -e:ltr -e:m19 -e:m20 -e:m21 -e:mar -e:mat -e:mh3 -e:mid -e:mkm -e:mom -e:msc -e:msh -e:mul -e:neo -e:one -e:otj -e:otp -e:pio -e:pza -e:rix -e:rna -e:sds -e:sir -e:sis -e:snc -e:soa -e:soc -e:sos -e:spg -e:spm -e:sta -e:stx -e:tdm -e:thb -e:tla -e:tle -e:tmc -e:tmt -e:trc -e:trk -e:vow -e:war -e:woe -e:wot -e:xln -e:yblb -e:ybro -e:ydft -e:ydmu -e:ydsk -e:yecl -e:yeoe -e:yfra -e:ylci -e:ymid -e:ymkm -e:yneo -e:yone -e:yotj -e:ysnc -e:ysos -e:ytdm -e:ywoe -e:znr"
+  }
 }
